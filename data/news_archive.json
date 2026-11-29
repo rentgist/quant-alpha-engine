@@ -2,6 +2,152 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+    "title_ko": "젤렌스키, 美에 푸틴 압박 촉구하며 트럼프의 '푸틴은 친구' 발언에 의문 제기",
+    "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+    "published": "Sat, 28 Nov 2026 22:40:57 GMT",
+    "fetched_at": "2026-11-29 17:13:12",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "항공/여행"
+    ],
+    "keywords": [
+      "젤렌스키",
+      "푸틴",
+      "트럼프",
+      "지정학적 리스크",
+      "우크라이나 전쟁"
+    ],
+    "reason": "이 뉴스는 우크라이나 전쟁 장기화와 서방 내 대러시아 정책 이견을 부각하며 글로벌 지정학적 리스크를 지속시키는 요인으로 작용할 것입니다. 이는 국제 유가 변동성 및 투자 심리 위축을 야기할 수 있습니다.",
+    "action_point": "방산 및 에너지 섹터 비중 유지 또는 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+    "title_ko": "워싱턴 포스트, 이란이 미군 공격에 일론 머스크의 스타링크를 사용했다고 보도",
+    "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+    "published": "Sat, 28 Nov 2026 23:25:57 GMT",
+    "fetched_at": "2026-11-29 17:13:21",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "위성통신"
+    ],
+    "keywords": [
+      "이란",
+      "스타링크",
+      "미국",
+      "지정학",
+      "중동",
+      "테크기업 리스크"
+    ],
+    "reason": "이란의 스타링크 무단 사용은 중동 지역의 지정학적 긴장을 고조시키며, 미국-이란 갈등 심화 가능성을 높인다. 이는 글로벌 에너지 시장에 불확실성을 가중시키고, 상업 위성 통신 기술의 이중 용도 리스크를 부각시킬 수 있다.",
+    "action_point": "중동 지정학적 리스크 심화에 대비하여 방산 섹터 비중 확대를 검토하고 유가 상승 가능성을 주시."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "엔비디아 주가 ‘롤러코스터’가 던진 경고…AI 붐 뒤엔 거시경제·지배구조 리스크 - 글로벌이코노믹",
+    "title_ko": "엔비디아 주가 ‘롤러코스터’가 던진 경고…AI 붐 뒤엔 거시경제·지배구조 리스크",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNtNGVUbzhaTHRFcW1YNnUycmlfc191ODU4bjNJczdYeEVoR09CMHdBVXhlMHZSSkRTVV9ZOGRaT3BETHpDRkJ5RGFLMXNuRl9VaDJRWi1CSDlackNFbEtPc1ZHZU9wOHpKVGQ5MU1NQVoxV01JbzdZOE9hU0REVWxhSm5vNHYt?oc=5",
+    "published": "Sun, 29 Nov 2026 06:17:06 GMT",
+    "fetched_at": "2026-11-29 17:13:36",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "기술"
+    ],
+    "keywords": [
+      "엔비디아",
+      "AI",
+      "주가 변동성",
+      "거시경제 리스크"
+    ],
+    "reason": "엔비디아 주가 변동성 확대는 AI 붐 전반의 과열 신호이자 거시경제 및 지배구조 리스크 노출 가능성을 시사하며, 고평가 기술주 전반의 조정 압력으로 작용할 수 있습니다.",
+    "action_point": "AI 및 반도체 섹터 내 고평가된 종목에 대한 비중 축소를 검토하고, 포트폴리오의 안정성 강화를 위해 분산 투자를 재점검하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\" - 연합뉴스TV",
+    "title_ko": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HUnM4LVFON1RVT09CcHlkamstNXA1MjJZUGxDdnBaWmVubW1pRGp3cVVveXFlMHpSeEpCaWdINkZPcTFFM2RqRFkzTnVKWTFvTTBqOWIzbWUzVXU4Z3c4SXdfdDdvNGc?oc=5",
+    "published": "Sun, 29 Nov 2026 07:37:00 GMT",
+    "fetched_at": "2026-11-29 17:13:48",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "부동산",
+      "건설"
+    ],
+    "keywords": [
+      "부동산",
+      "주택시장",
+      "전월세",
+      "경제정책"
+    ],
+    "reason": "대통령이 직접 핵심지 부동산 가격의 상당한 하락을 언급하며 국내 부동산 시장의 약세 추세를 공식적으로 확인했다. 이는 투자 심리에 부정적 영향을 미치고 향후 자산 재분배를 촉진할 수 있다.",
+    "action_point": "국내 부동산 관련 자산 비중 축소 및 신규 투자 신중론을 유지하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "K-beauty’s global boom draws investors — but can the growth last?",
+    "title_ko": "K-뷰티의 글로벌 인기, 투자자들을 끌어들이지만 성장세 지속 가능할까?",
+    "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+    "published": "Sun, 29 Nov 2026 06:00:02 GMT",
+    "fetched_at": "2026-11-29 17:12:58",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "화장품",
+      "소비재",
+      "유통"
+    ],
+    "keywords": [
+      "K-뷰티",
+      "화장품",
+      "글로벌 성장",
+      "투자"
+    ],
+    "reason": "이 기사는 K-뷰티 산업에 대한 글로벌 수요와 투자자들의 관심이 여전히 높음을 시사하며, 관련 기업들의 가치 상승 동력으로 작용할 수 있습니다. 다만, 성장 지속 가능성에 대한 질문은 장기적인 투자 관점에서 기업별 펀더멘털 분석의 중요성을 부각시킵니다.",
+    "action_point": "K-뷰티 관련 국내 상장 기업의 펀더멘털 및 장기적 성장 전략을 면밀히 재평가."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+    "title_ko": "AI, 헬스케어의 고질적인 직원 근무표 관리 문제 해결에 나선다",
+    "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+    "published": "Sun, 29 Nov 2026 06:00:02 GMT",
+    "fetched_at": "2026-11-29 17:13:06",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "헬스케어",
+      "기술",
+      "소프트웨어"
+    ],
+    "keywords": [
+      "AI",
+      "헬스케어",
+      "인력 관리",
+      "효율성",
+      "생산성"
+    ],
+    "reason": "AI의 헬스케어 인력 관리 적용은 해당 분야의 운영 효율성 및 비용 절감에 기여하며, 관련 AI 및 헬스케어 기술 기업의 성장을 견인할 수 있습니다.",
+    "action_point": "헬스케어 AI 솔루션 제공 기업 및 관련 기술주 비중 확대 검토."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
     "title_ko": "이란 전쟁 발발 시, 향후 유가 공급 과잉 기대 꺾일 가능성",
     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
@@ -2797,157 +2943,5 @@
     ],
     "reason": "존 윌리엄스 연은 총재의 발언은 연준이 인플레이션 대응을 위해 상당 기간 높은 금리를 유지할 가능성을 시사합니다. 이는 위험자산에 대한 투자심리를 위축시키고, 장기 고금리 환경으로 인해 성장주 및 부동산 시장에 부담으로 작용할 것입니다.",
     "action_point": "장기 고금리 환경 지속 가능성에 대비하여 성장주 투자 비중을 축소하고, 안정적 현금 흐름을 가진 가치주 및 단기 고금리 자산 보유를 고려하십시오."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-    "title_ko": "젠슨 황 엔비디아 복귀, 시장 매도세 일시 중단 및 바닥 형성 기대",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-    "published": "Mon, 23 Nov 2026 18:00:47 GMT",
-    "fetched_at": "2026-11-24 10:23:39",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "기술",
-      "반도체",
-      "인공지능"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "AI",
-      "반도체",
-      "기술주",
-      "시장 매도세"
-    ],
-    "reason": "젠슨 황 엔비디아 CEO의 복귀는 AI 관련 기술주 전반에 대한 투자 심리를 안정시키고, 최근 기술주 매도세를 일시적으로 진정시킬 수 있는 긍정적 신호로 해석됩니다. 이는 AI 산업의 견조한 성장세에 대한 신뢰를 재확인하는 계기가 될 것입니다.",
-    "action_point": "AI 및 반도체 섹터 내 리더 기업에 대한 비중 확대를 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia surge: What investors should do with the stock and the AI trade now",
-    "title_ko": "엔비디아 급등: 투자자들은 AI 관련 주식에 대해 어떻게 대응해야 하는가",
-    "link": "https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html",
-    "published": "Mon, 23 Nov 2026 22:43:38 GMT",
-    "fetched_at": "2026-11-24 10:23:48",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "기술",
-      "반도체",
-      "인공지능",
-      "클라우드 컴퓨팅"
-    ],
-    "keywords": [
-      "엔비디아",
-      "AI",
-      "인공지능",
-      "반도체",
-      "기술주"
-    ],
-    "reason": "엔비디아의 강세는 AI 기술 수요의 지속적인 확대를 보여주며 관련 섹터 전반에 긍정적인 투자 심리를 제공합니다. 다만, 시장과 규제 당국의 경계심은 과열 가능성과 잠재적 리스크 관리에 대한 중요성을 시사합니다.",
-    "action_point": "AI 관련 기술주에 대한 신규 진입 시 보수적 접근 및 기존 포트폴리오 내 비중 재조정 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump sealed deal for Nvidia to rehire Jensen Huang as CEO",
-    "title_ko": "트럼프, 엔비디아가 젠슨 황을 CEO로 재고용하도록 합의 도출",
-    "link": "https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html",
-    "published": "Mon, 23 Nov 2026 23:42:17 GMT",
-    "fetched_at": "2026-11-24 10:23:57",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "인공지능",
-      "기술"
-    ],
-    "keywords": [
-      "트럼프",
-      "엔비디아",
-      "젠슨 황",
-      "국가 안보",
-      "반도체"
-    ],
-    "reason": "트럼프 행정부가 엔비디아 CEO 젠슨 황에 대한 국가 안보 위협 우려를 해소하여 그의 리더십 연속성을 보장한 것은 엔비디아의 사업 안정성과 AI 주도권 유지에 긍정적입니다. 이는 장기적으로 엔비디아의 주가 및 관련 반도체 섹터 전반에 긍정적인 신호로 작용할 수 있습니다.",
-    "action_point": "엔비디아 및 AI 관련 반도체 섹터에 대한 투자 비중을 유지하거나 강화하는 것을 검토하십시오."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia partner and supplier stocks in Asia jump after Jensen Huang's return",
-    "title_ko": "엔비디아 젠슨 황 CEO 복귀 후 아시아 협력사 및 공급망 주식 급등",
-    "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-asia-chip-stocks.html",
-    "published": "Tue, 24 Nov 2026 00:53:29 GMT",
-    "fetched_at": "2026-11-24 10:24:04",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "인공지능(AI)",
-      "IT 하드웨어"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "반도체",
-      "인공지능",
-      "기술주",
-      "아시아 증시"
-    ],
-    "reason": "젠슨 황 엔비디아 CEO의 복귀 소식은 투자자들의 신뢰를 회복시키며, 아시아 지역 엔비디아 협력사 및 공급망 기업의 주가 상승을 견인하여 AI 및 반도체 섹터의 긍정적인 모멘텀을 강화할 것입니다.",
-    "action_point": "엔비디아 공급망 및 AI 관련 아시아 기술주에 대한 긍정적 시각을 유지하고 포트폴리오 내 비중 확대를 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures inch higher as traders see whether Nvidia can extend rally from Jensen Huang’s return: Live updates",
-    "title_ko": "엔비디아발 AI 랠리 지속 여부 주목하며 주식 선물 소폭 상승: 실시간 업데이트",
-    "link": "https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html",
-    "published": "Tue, 24 Nov 2026 00:42:24 GMT",
-    "fetched_at": "2026-11-24 10:24:14",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "인공지능(AI)",
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "엔비디아",
-      "AI 랠리",
-      "기술주",
-      "미국 증시"
-    ],
-    "reason": "이 뉴스는 엔비디아를 필두로 한 AI 섹터에 대한 투자자들의 강한 신뢰 회복을 보여주며, 주요 미국 기술 지수의 상승을 견인했습니다. 이는 성장주와 기술주에 대한 강세 심리가 지속될 수 있음을 시사합니다.",
-    "action_point": "AI 및 반도체 섹터 비중 유지 또는 확대 검토."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "속옷 치켜든 젠슨황, 한국 증시에 ‘121번째 사이드카’ 선물했다",
-    "title_ko": "젠슨 황의 영향력으로 한국 증시에 ‘매수 사이드카’ 발동",
-    "link": "https://www.mk.co.kr/news/stock/12216891",
-    "published": "Tue, 24 Nov 2026 10:17:55 +09:00",
-    "fetched_at": "2026-11-24 10:24:41",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "IT/기술주"
-    ],
-    "keywords": [
-      "젠슨 황",
-      "엔비디아",
-      "AI",
-      "반도체",
-      "코스피",
-      "사이드카"
-    ],
-    "reason": "젠슨 황 효과로 인한 엔비디아 및 AI/반도체 산업에 대한 강한 투자심리가 한국 증시 전반의 매수세 유입을 유발, 코스피 매수 사이드카 발동으로 이어졌음. 이는 AI 관련 기술주 강세가 지속될 것임을 시사한다.",
-    "action_point": "AI 및 고성능 반도체 관련 대형 기술주에 대한 비중 확대를 검토하라."
   }
 ]
