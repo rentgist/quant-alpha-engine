@@ -2,6 +2,248 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "title_ko": "사우디 주도 연합군, 후티 반군 주요 항구 공격 위협에 공습 감행",
+    "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+    "published": "Sun, 29 Nov 2026 14:28:45 GMT",
+    "fetched_at": "2026-11-30 02:18:52",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "해운/물류",
+      "방산"
+    ],
+    "keywords": [
+      "중동 지정학",
+      "후티 반군",
+      "홍해",
+      "유가",
+      "해상 운송 리스크"
+    ],
+    "reason": "중동 지역의 지정학적 긴장 고조는 국제 유가 상승 압력을 가하고, 홍해 해상 운송 리스크를 증대시켜 글로벌 공급망 불안정 및 인플레이션 압박을 심화시킬 것입니다.",
+    "action_point": "글로벌 공급망 및 유가 불안정성 확대를 감안하여 에너지 섹터 비중 확대를 검토하고, 홍해 해상 운송 리스크에 노출된 자산은 경계하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개? - YTN",
+    "title_ko": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개? - YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUk9ZR0FRRzNySllUT3dlOWpOZ01xQ01GT0hZNmdxcDVfX1N5bm1fUk1CMnR0NDlkajhlTnRmbF9tMWVHc3E5RTRZd0N1Sk04VWhmRDI3SWl3NEg0dnc?oc=5",
+    "published": "Sun, 29 Nov 2026 13:23:00 GMT",
+    "fetched_at": "2026-11-30 02:23:42",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "IT/반도체",
+      "자동차",
+      "화학",
+      "해운/물류"
+    ],
+    "keywords": [
+      "관세",
+      "무역 전쟁",
+      "미중 갈등",
+      "글로벌 공급망"
+    ],
+    "reason": "미중 간 관세 재부과 가능성이 제기되며 글로벌 무역 갈등 재점화 우려가 커지고 있습니다. 이는 세계 경제의 불확실성을 높이고 글로벌 공급망에 부담을 주어 수출 의존도가 높은 한국 경제 및 기업 실적에 부정적인 영향을 미 미칠 것입니다.",
+    "action_point": "미중 무역 갈등 심화 시 수출 비중이 높은 국내 기업들의 비중 축소를 검토하고, 안전자산 비중 확대를 고려하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정“ - 연합뉴스TV",
+    "title_ko": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정“ - 연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3bmRvTlZTY2tkSTlGODktZDFMTjBuOHF5V3Y3ZUJadWR4NlhwSXZSTGlmclpHdktucE5zR3ZFTkpyUU91b0NXUXNoN0pHNGFsUTRRSzNMVkRLUnNYWmdNWkNvQmJNbWM?oc=5",
+    "published": "Sun, 29 Nov 2026 08:03:00 GMT",
+    "fetched_at": "2026-11-30 02:23:56",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "부동산",
+      "건설",
+      "금융"
+    ],
+    "keywords": [
+      "부동산 가격",
+      "전월세",
+      "금리",
+      "주택 정책"
+    ],
+    "reason": "대통령의 핵심지 부동산 가격 하락 발언은 부동산 시장의 냉각을 공식화하며 건설 및 금융 섹터에 부정적 영향을 줄 수 있습니다. 전월세 안정화는 가계 부담을 줄일 수 있으나, 자산가치 하락에 따른 역자산 효과는 소비 위축으로 이어질 가능성도 있습니다.",
+    "action_point": "부동산 관련 직접 투자 및 건설/금융 섹터 익스포저를 점검하고 비중 축소를 검토하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "반도체는 호황, 서민은 한숨…두 얼굴의 대한민국 경제 - 용인신문",
+    "title_ko": "반도체는 호황, 서민은 한숨…두 얼굴의 대한민국 경제",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTUdWUHVGZGdPZ0xIZGN6QkFQYTNkZ3pHZmFsbkZGZVRaRnY4bG9pc0M5UDdabko1SkZWX3RoZllSRzF2LTM0dTNBRGlzaXA4YVdpMjJtNFZmeTctZDNHYlFCdFg?oc=5",
+    "published": "Sun, 29 Nov 2026 11:33:41 GMT",
+    "fetched_at": "2026-11-30 02:24:27",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT 하드웨어",
+      "소비재",
+      "유통"
+    ],
+    "keywords": [
+      "반도체",
+      "경제 양극화",
+      "내수 부진",
+      "수출 호조"
+    ],
+    "reason": "한국 경제의 수출-내수 간 양극화 심화는 반도체 등 수출 주도 기업의 실적 개선을 기대하게 하지만, 서민 경제의 어려움은 내수 소비 부진으로 이어져 전반적인 경제 성장 탄력을 제약할 수 있습니다.",
+    "action_point": "글로벌 경기 회복 수혜가 예상되는 수출주 비중을 유지하고, 국내 내수 경기 둔화에 대한 방어적 자산 배분을 고려하십시오."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "PHEV 탄소배출 규제강화 … EU, 3년 더 미루기로 합의",
+    "title_ko": "PHEV 탄소배출 규제강화 … EU, 3년 더 미루기로 합의",
+    "link": "https://www.mk.co.kr/news/world/12221231",
+    "published": "Sun, 29 Nov 2026 22:52:25 +09:00",
+    "fetched_at": "2026-11-30 02:24:45",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "자동차",
+      "친환경차"
+    ],
+    "keywords": [
+      "PHEV",
+      "탄소배출 규제",
+      "EU",
+      "자동차 산업"
+    ],
+    "reason": "EU의 PHEV 탄소배출 규제 강화 연기는 자동차 산업에 규제 부담 완화 효과를 주며, 하이브리드차 시장의 성장에 시간적 여유를 제공합니다. 이는 단기적으로 완전 전기차 전환 속도를 늦출 수 있습니다.",
+    "action_point": "유럽 시장에서 PHEV 생산 및 판매 비중이 높은 자동차 제조사 및 관련 부품 기업 주시."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "방한객 3000만 시대, 호텔 지을 시간 없다…해법은 모텔",
+    "title_ko": "방한객 3000만 시대, 호텔 지을 시간 없다…해법은 모텔",
+    "link": "https://www.mk.co.kr/news/culture/12221227",
+    "published": "Sun, 29 Nov 2026 22:26:08 +09:00",
+    "fetched_at": "2026-11-30 02:24:58",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "호텔/숙박업",
+      "관광",
+      "건설/인테리어",
+      "유통"
+    ],
+    "keywords": [
+      "방한객",
+      "관광",
+      "숙박시설",
+      "모텔",
+      "정부 정책"
+    ],
+    "reason": "정부의 방한 외국인 관광객 3000만명 목표와 기존 숙박시설 개선 정책은 관광 산업 전반에 긍정적이며, 특히 모텔 리모델링 및 운영 관련 기업에 새로운 사업 기회를 제공할 것입니다. 이는 관광 활성화와 내수 진작 효과를 가져올 것으로 예상됩니다.",
+    "action_point": "모텔 리모델링 및 관광객 유치 수혜를 받는 숙박/관광 관련주 비중 확대를 검토."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stocks have struggled in November. History shows these names could do well in December",
+    "title_ko": "11월 부진했던 증시, 역사적으로 12월에 강세를 보인 종목들은?",
+    "link": "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html",
+    "published": "Sun, 29 Nov 2026 12:28:36 GMT",
+    "fetched_at": "2026-11-30 02:19:02",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "건설/자재",
+      "금융",
+      "항공우주/방산"
+    ],
+    "keywords": [
+      "12월",
+      "주식",
+      "계절성",
+      "역사적 성과"
+    ],
+    "reason": "이 기사는 특정 종목들의 12월 역사적 강세 경향을 분석하여, 시장 전반의 흐름보다는 개별 종목의 단기적인 계절성 투자를 위한 정보를 제공합니다. 거시경제적 영향보다는 개별 투자 전략에 유용한 정보입니다.",
+    "action_point": "역사적으로 12월에 강세를 보인 개별 종목들을 발굴하여 단기 포트폴리오 편입 가능성을 검토하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것” - 경향신문",
+    "title_ko": "한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것”",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQTM2MDI4Z0hqbmFpRDdUOXp3Yi14amdfSVU2ZVI5WllBck9UMHV0Y0Zkd1gyXzUwLVJWY0pwWGdHLTZ2X19FcTF0T0RXcFhVUGpkRU01aGZTZ9IBX0FVX3lxTE9ONF9wSHM4LVVrdGc1S191ZE1uQkNpU2JuWTY2X29mS2lOX3N3THlvWENSYk1sckpUV0x1RmlZSHYzVzhqWjZtOTNsUGdWQkNyYi13UmthaEQwRGw3bHpB?oc=5",
+    "published": "Sun, 29 Nov 2026 05:24:00 GMT",
+    "fetched_at": "2026-11-30 02:24:10",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [],
+    "keywords": [
+      "한동훈",
+      "국민의힘",
+      "제명",
+      "정치",
+      "내부 갈등"
+    ],
+    "reason": "국내 여당의 내부 정치 갈등으로, 단기적으로 시장의 심리에 영향을 줄 수 있으나, 거시 경제 지표나 주요 자산군의 펀더멘털에 직접적인 영향을 미치기 어렵습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "수십억 대치동 아파트에 스프링클러 없었다…비극 부른 노후아파트",
+    "title_ko": "수십억 대치동 아파트에 스프링클러 없었다…비극 부른 노후아파트",
+    "link": "https://www.mk.co.kr/news/society/12221232",
+    "published": "Sun, 29 Nov 2026 22:55:04 +09:00",
+    "fetched_at": "2026-11-30 02:24:40",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "부동산",
+      "건설",
+      "안전설비"
+    ],
+    "keywords": [
+      "대치동 아파트",
+      "화재",
+      "노후 아파트",
+      "스프링클러",
+      "안전규제"
+    ],
+    "reason": "강남 노후 아파트 화재 사고는 재건축 추진이 지연되거나 안전 관리가 미흡한 고가 주택의 잠재적 위험을 부각시킵니다. 이는 향후 노후 주택의 안전 규제 강화 및 투자 가치 평가에 영향을 미칠 수 있습니다.",
+    "action_point": "보유 중인 노후 주택 자산의 안전설비 현황을 점검하고, 신규 부동산 투자 시 건축 연한 및 안전 기준을 주요 고려 요소로 삼아라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
+    "title_ko": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
+    "link": "https://www.mk.co.kr/news/business/12221230",
+    "published": "Sun, 29 Nov 2026 22:33:03 +09:00",
+    "fetched_at": "2026-11-30 02:24:51",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "음식료",
+      "소비재"
+    ],
+    "keywords": [
+      "K-푸드",
+      "중남미",
+      "수출 증가",
+      "삼양식품",
+      "농심"
+    ],
+    "reason": "중남미 시장에서 K-푸드(특히 라면)의 폭발적인 성장은 관련 국내 음식료 기업들의 실적 개선과 해외 시장 다변화에 긍정적인 영향을 미칠 것입니다.",
+    "action_point": "해외 수출 비중이 높은 음식료 섹터, 특히 K-푸드 관련 기업 비중 확대를 검토하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
     "title_ko": "젤렌스키, 美에 푸틴 압박 촉구하며 트럼프의 '푸틴은 친구' 발언에 의문 제기",
     "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
@@ -2702,246 +2944,5 @@
     ],
     "reason": "엔비디아가 창립자 젠슨 황에 대한 과도한 의존도를 드러내며, 지배구조 투명성 및 후계자 리스크에 대한 우려를 증폭시켜 장기적 기업 안정성에 대한 불확실성을 가중시킨다.",
     "action_point": "엔비디아의 지배구조 리스크를 감안하여 포트폴리오 내 해당 기업 및 관련 섹터 비중을 재검토하고 리스크 분산 전략을 고려하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years",
-    "title_ko": "제약사 인스메드, 사노피 인수 합의 후 주가 14% 급등…3년 내 최대 규모 제약 M&A",
-    "link": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html",
-    "published": "Tue, 24 Nov 2026 10:50:26 GMT",
-    "fetched_at": "2026-11-24 20:50:01",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "제약바이오"
-    ],
-    "keywords": [
-      "M&A",
-      "제약바이오",
-      "사노피",
-      "인스메드",
-      "특허 만료",
-      "신약 개발"
-    ],
-    "reason": "이 뉴스는 글로벌 제약사 사노피의 대규모 M&A를 통해 특허 만료에 대비한 신약 파이프라인 확보 경쟁이 심화되고 있음을 보여줍니다. 이는 제약바이오 섹터 내 구조조정 및 성장 동력 확보 움직임을 가속화할 수 있습니다.",
-    "action_point": "글로벌 제약바이오 섹터의 M&A 활성화 추세에 주목하여 관련 투자 기회를 모색하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks",
-    "title_ko": "Signal, 고객 위험으로 인해 AI 에이전트 제한에 유나이티드항공, 은행들과 합류",
-    "link": "https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-    "published": "Tue, 24 Nov 2026 07:25:41 GMT",
-    "fetched_at": "2026-11-24 20:50:10",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "기술 (AI/소프트웨어)",
-      "금융 서비스",
-      "항공",
-      "사이버 보안"
-    ],
-    "keywords": [
-      "AI 에이전트",
-      "고객 위험",
-      "개인정보 보호",
-      "AI 규제",
-      "기술 기업"
-    ],
-    "reason": "대형 금융사 및 항공사 등 주요 기업들이 고객 관련 AI 에이전트 도입에 신중한 태도를 보이며 잠재적 위험 관리에 나서는 추세다. 이는 AI 기술의 무분별한 확산에 대한 경고음이자, 향후 AI 관련 규제 강화 가능성을 시사한다.",
-    "action_point": "고객 데이터 민감도가 높은 산업(금융, 항공 등) 내 AI 솔루션 적용 기업의 리스크 관리 역량을 면밀히 재평가하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "“기업 분쟁 조정으로”… 한중일 국제상사조정네트워크 출범 - 법률신문",
-    "title_ko": "“기업 분쟁 조정으로”… 한중일 국제상사조정네트워크 출범",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lSk5id2hlRGRETTdXSTk3RS1Cek5kajhqYXNvVld2X0JXWXBnX1djUHJPR2IzQzEycDByTW5BRUZ3S0FLcFpCYWNIUXdFdDFhR2tPbUZydlNVekxVVm5BQVgyTVdnM0xaSUZoaG1n0gFyQVVfeXFMTm9ub0NVcElvQk1haUpBODJ0M0dDNS1MTGctTTBTbHFjQ1pJdGU2dm9yaFd4OERFek9OMnNxTDdmWTBYTmlBc0VYYTdncjgtMGFPbU1NamsyUkk0anhTczFZVnpDT2xrMXZHbF94aFVsR1VR?oc=5",
-    "published": "Tue, 24 Nov 2026 09:04:45 GMT",
-    "fetched_at": "2026-11-24 20:50:17",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "수출입",
-      "무역",
-      "제조업",
-      "물류",
-      "법률서비스"
-    ],
-    "keywords": [
-      "한중일",
-      "국제상사조정네트워크",
-      "기업 분쟁 조정",
-      "무역",
-      "상사분쟁"
-    ],
-    "reason": "한중일 3국 간 기업 분쟁 조정 시스템 구축은 역내 상거래의 불확실성을 낮추고 거래 비용을 절감하여 무역 및 투자 활성화에 기여할 수 있습니다. 이는 관련 기업들의 사업 안정성 및 투자 매력을 증대시키는 요인으로 작용할 것입니다.",
-    "action_point": "한중일 무역 의존도가 높은 수출 기업 및 관련 산업의 장기적 안정성 증대 효과를 포트폴리오에 반영하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“당첨 땐 17억 번다”…잠래아 2가구 줍줍에 5만3447명 몰려",
-    "title_ko": "“당첨 땐 17억 번다”…잠래아 2가구 줍줍에 5만3447명 몰려",
-    "link": "https://www.mk.co.kr/news/realestate/12217460",
-    "published": "Tue, 24 Nov 2026 20:01:45 +09:00",
-    "fetched_at": "2026-11-24 20:51:59",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "부동산",
-      "건설",
-      "금융"
-    ],
-    "keywords": [
-      "부동산",
-      "주택시장",
-      "시세차익",
-      "서울",
-      "청약경쟁"
-    ],
-    "reason": "서울 핵심 지역 주택의 높은 시세차익 기대감과 풍부한 유동성이 결합하여 초고가 주택 청약 경쟁률이 과열되고 있음을 보여주며, 이는 부동산 시장의 양극화를 심화시킬 수 있습니다.",
-    "action_point": "서울 핵심 입지 우량 부동산 자산 보유 비중을 유지하고, 추가 선별적 매수 기회를 주시하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "제주도, ‘기후경제수도' 전략 수립 시동…정책자문단 출범 - 헤드라인제주",
-    "title_ko": "제주도, ‘기후경제수도' 전략 수립 시동…정책자문단 출범",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mazNQdTI1Q0FPUmp0SGdsN2RBcWhnTVJwTzNzaFYtQVE4ZnlJWXhPMkI5cHMzekw3UFFkUElZZE9WbW45dkxZVHJMU0R1ZnRzTHpydDlLYnFIZmxfemRuTGVJdHhUTGtjR21EaWxWMWdfSk0?oc=5",
-    "published": "Tue, 24 Nov 2026 08:05:00 GMT",
-    "fetched_at": "2026-11-24 20:50:35",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "재생에너지",
-      "친환경 관광",
-      "지방 건설"
-    ],
-    "keywords": [
-      "제주도",
-      "기후경제수도",
-      "재생에너지",
-      "탄소중립"
-    ],
-    "reason": "제주도의 '기후경제수도' 전략은 장기적인 지역 발전 방향을 제시하며, 재생에너지 및 친환경 산업 육성을 목표로 합니다. 다만, 이는 지역 단위의 정책으로 국내 전체 주식 시장이나 거시 경제 지표에 미치는 즉각적인 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "정부, 내년 경제 양극화 완화에 중점…국민 삶의 질 지표 개발(종합) - 연합뉴스",
-    "title_ko": "정부, 내년 경제 양극화 완화에 중점…국민 삶의 질 지표 개발(종합)",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YWEJsWjZ5bG04cDM5anlmX05yY0hPUklneHdjXzVHanpFV1h5S2I2MXhKd05DSzRrMVdBSkI5QkNDVUNKUW0yUkIwUE5HR0FjUWdMM0FBbmMzOFHSAWBBVV95cUxNUm1KVzUyTVR3blU3UUxlT0Jpbml4RU1zUFBxamVVY01WMjNLNTBqR0xwbDdzVjFpUzN1dFN1TFFjZGRCYnBuNjZCSEpFYU9nTEw1UFZmWkxKUGFkcWlKZ3Q?oc=5",
-    "published": "Tue, 24 Nov 2026 06:18:12 GMT",
-    "fetched_at": "2026-11-24 20:50:55",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "내수"
-    ],
-    "keywords": [
-      "경제 양극화",
-      "삶의 질",
-      "정부 정책",
-      "사회 통합"
-    ],
-    "reason": "이 뉴스는 정부의 내년 주요 정책 방향이 경제 양극화 완화 및 국민 삶의 질 향상에 있음을 시사합니다. 단기적인 시장 영향은 제한적이나, 장기적으로는 관련 사회복지 예산 증액이나 내수 소비 패턴 변화에 영향을 줄 수 있습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "정부, 내년 경제 양극화 완화에 중점‥'국민 삶의 질 지표' 마련 - MBC 뉴스",
-    "title_ko": "정부, 내년 경제 양극화 완화에 중점‥'국민 삶의 질 지표' 마련",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ULTJzTGF5UTFYQjduY3BIRWxnRlhPMnZTdldwWWl5Zjd4cFhKekJkSXhqYlVDa1ZQWE9YakZCYTVqdXEtbDZkbGFkOUF6dzBXMjc0UmhrRE5uZ0hsWTMyTkNFbWFjcDFUcTlLbzRrbUZiNHZa0gF0QVVfeXFMTUpRMWc1ZmR2UVBKcU1lc2ZaY3BxS0d3OTVIN0hTZm03QVhjdTZUZFdEYW9LYi1mSGhtUEhkWjFTd3o2R3RTV25KWHV0NUthMjF4LS1iU051QjBJUll6QnF1V0x0Q3huczRORWtfaldNcWV2M00?oc=5",
-    "published": "Tue, 24 Nov 2026 07:53:36 GMT",
-    "fetched_at": "2026-11-24 20:51:07",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "내수 소비재",
-      "서비스"
-    ],
-    "keywords": [
-      "정부 정책",
-      "경제 양극화",
-      "삶의 질 지표",
-      "내수 활성화"
-    ],
-    "reason": "정부가 내년 경제 양극화 완화와 국민 삶의 질 향상에 중점을 두는 정책 방향을 제시했으나, 구체적인 실행 방안이나 시장에 직접적인 영향을 미칠 조치는 아직 발표되지 않아 단기 시장 영향은 제한적입니다. 장기적으로는 내수 소비 활성화에 기여할 수 있습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“이통사가 국민 선정 맛집?”…이유 알고 보니 “그럴만하네”",
-    "title_ko": "“이통사가 국민 선정 맛집?”…이유 알고 보니 “그럴만하네”",
-    "link": "https://www.mk.co.kr/news/business/12217484",
-    "published": "Tue, 24 Nov 2026 20:27:29 +09:00",
-    "fetched_at": "2026-11-24 20:51:25",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "통신"
-    ],
-    "keywords": [
-      "SK텔레콤",
-      "AI",
-      "사회공헌"
-    ],
-    "reason": "SK텔레콤의 AI 기반 사회공헌 활동이 대국민 투표로 인정받았다는 소식으로, 기업 이미지 제고에는 긍정적이나 시장의 매크로 투자 자산에 미칠 실질적인 영향은 미미합니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "정부부처 등 31개 기관 세종행 확정…인권위는 청사 신축 후 이전",
-    "title_ko": "정부부처 등 31개 기관 세종행 확정…인권위는 청사 신축 후 이전",
-    "link": "https://www.mk.co.kr/news/politics/12217482",
-    "published": "Tue, 24 Nov 2026 20:19:40 +09:00",
-    "fetched_at": "2026-11-24 20:51:37",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "건설"
-    ],
-    "keywords": [
-      "세종시",
-      "정부기관 이전",
-      "지역균형발전",
-      "부동산"
-    ],
-    "reason": "정부기관의 세종시 이전은 해당 지역의 인구 유입과 주택, 상업용 부동산 수요를 증가시켜 세종 및 충청권 부동산 시장과 건설 경기 활성화에 기여할 것입니다. 이는 지역 경제 전반에 긍정적인 영향을 미칠 수 있습니다.",
-    "action_point": "세종시 및 충청권 부동산 또는 건설 관련 자산 편입 검토."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-    "title_ko": "연준 존 윌리엄스 총재, 인플레이션 대응 위해 '장기적으로' 고금리 유지 시사",
-    "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-    "published": "Mon, 23 Nov 2026 21:02:17 GMT",
-    "fetched_at": "2026-11-24 10:23:31",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "성장주",
-      "기술주",
-      "부동산",
-      "채권"
-    ],
-    "keywords": [
-      "연준",
-      "금리",
-      "인플레이션",
-      "통화정책",
-      "존 윌리엄스"
-    ],
-    "reason": "존 윌리엄스 연은 총재의 발언은 연준이 인플레이션 대응을 위해 상당 기간 높은 금리를 유지할 가능성을 시사합니다. 이는 위험자산에 대한 투자심리를 위축시키고, 장기 고금리 환경으로 인해 성장주 및 부동산 시장에 부담으로 작용할 것입니다.",
-    "action_point": "장기 고금리 환경 지속 가능성에 대비하여 성장주 투자 비중을 축소하고, 안정적 현금 흐름을 가진 가치주 및 단기 고금리 자산 보유를 고려하십시오."
   }
 ]
