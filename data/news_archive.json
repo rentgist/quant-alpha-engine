@@ -2,6 +2,134 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+    "title_ko": "OPEC+, 2027년 핵심 결정 진전 실패… 균열 심화",
+    "link": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+    "published": "Sun, 29 Nov 2026 20:09:11 GMT",
+    "fetched_at": "2026-11-30 08:30:53",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "항공",
+      "운송",
+      "화학"
+    ],
+    "keywords": [
+      "OPEC+",
+      "원유",
+      "생산량",
+      "지정학적 위험",
+      "유가 변동성"
+    ],
+    "reason": "OPEC+의 생산량 합의 실패와 내부 균열 심화는 유가 하방 압력으로 작용하며 글로벌 인플레이션 완화에 기여할 수 있지만, 이란 관련 지정학적 리스크는 유가 변동성을 확대시킬 것입니다.",
+    "action_point": "유가 하방 압력 및 변동성 확대 가능성에 대비하여 에너지 관련 자산 비중을 점진적으로 축소하고, 인플레이션 완화에 따른 성장주 투자를 고려."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+    "title_ko": "미국의 반도체 접근 제한으로 중국-미국 AI 격차 확대 가능성",
+    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "published": "Sun, 29 Nov 2026 23:03:44 GMT",
+    "fetched_at": "2026-11-30 08:31:03",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "인공지능 (AI)",
+      "기술",
+      "클라우드 컴퓨팅"
+    ],
+    "keywords": [
+      "미중 갈등",
+      "반도체 규제",
+      "AI 기술",
+      "기술 격차",
+      "공급망"
+    ],
+    "reason": "미국의 대중국 AI 반도체 규제 강화는 미중 기술 경쟁 심화를 의미하며, 글로벌 반도체 공급망 및 AI 산업 전반에 불확실성을 증대시킬 것입니다. 이는 지정학적 리스크를 높이고 관련 기술 기업들의 투자 심리에 부정적 영향을 줄 수 있습니다.",
+    "action_point": "미중 기술 경쟁 심화로 인한 반도체 공급망 재편 가능성에 대비, 국내 관련 섹터 포트폴리오의 지정학적 리스크 노출도를 점검."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OPEC+, 이란 전쟁 속 2027년 생산량·생산능력 결정 6월로 연기 - Investing.com 한국어",
+    "title_ko": "OPEC+, 이란 전쟁 속 2027년 생산량·생산능력 결정 6월로 연기",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Bc3ZpTjhRMklXdXVmRlpBeFRYVF9tUXJOUThQQWlfX2p2eDNlMEJwX3N3Z3BJRnhVNGVQWFF0dXpkMklHMXhlWFRWSXNhbElMZnV6REQxLVlQMG5JdnktUW13M0tHVlhyYmlMUGJNUQ?oc=5",
+    "published": "Sun, 29 Nov 2026 16:06:00 GMT",
+    "fetched_at": "2026-11-30 08:31:14",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "석유/가스",
+      "화학",
+      "운송",
+      "항공"
+    ],
+    "keywords": [
+      "OPEC+",
+      "원유 생산량",
+      "이란 전쟁",
+      "지정학적 리스크",
+      "에너지"
+    ],
+    "reason": "OPEC+의 장기 생산량 및 생산능력 결정 연기는 중동 지정학적 리스크(이란 전쟁)와 맞물려 글로벌 원유 시장의 불확실성을 가중시킨다. 이는 향후 유가 변동성 확대 및 에너지 관련 섹터 투자 심리에 영향을 미칠 수 있다.",
+    "action_point": "원유 관련 자산의 포트폴리오 비중을 점검하고, 유가 상승 압력 및 변동성 확대 가능성에 대비한 헤지 전략을 수립하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "이스라엘 \"'하마스 무장해제' 국제안정화군 가자지구 진입 허용\" - 연합뉴스",
+    "title_ko": "이스라엘 \"'하마스 무장해제' 국제안정화군 가자지구 진입 허용\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96dHhfbmNLdklrMEcxdEFKRl9oMXgtdUdLU1NaZHEzOXRobmxmSkN1ZnhmN2lPZnkyWkFnaHVoSXkyRkZLTkw1c3JUZi1NSm5zLVRpWmxjQVRCWXPSAWBBVV95cUxPTVc2aXJYY184OGtoNWd6MThVVGhnM05VSzJQYnVhZ05NcEdRME1WRHJtbThndnlMZ0dLRFNXUXVhSE1CQ19KUnZnMElwVHpkM0RfaDlXdGJlb0VmNURhQmc?oc=5",
+    "published": "Sun, 29 Nov 2026 20:24:28 GMT",
+    "fetched_at": "2026-11-30 08:31:23",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "국방",
+      "해운"
+    ],
+    "keywords": [
+      "이스라엘",
+      "하마스",
+      "가자지구",
+      "국제안정화군",
+      "지정학",
+      "중동"
+    ],
+    "reason": "이스라엘의 국제안정화군 가자지구 진입 허용은 중동 분쟁의 확전 가능성을 낮추고 안정화 기대를 높입니다. 이는 지정학적 불확실성을 완화하여 글로벌 유가 등 원자재 가격 안정화에 긍정적으로 작용할 수 있습니다.",
+    "action_point": "국제유가 안정화 기대로 에너지 관련 자산 비중 축소 또는 매수 포지션 재검토."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "미국 봉쇄에 이란 국민들 못살겠다…전기 아끼려고 대통령이 한일",
+    "title_ko": "미국 봉쇄에 이란 국민들 못살겠다…전기 아끼려고 대통령이 한일",
+    "link": "https://www.mk.co.kr/news/world/12221279",
+    "published": "Mon, 30 Nov 2026 08:07:17 +09:00",
+    "fetched_at": "2026-11-30 08:31:46",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "에너지/원유",
+      "방산"
+    ],
+    "keywords": [
+      "미국 제재",
+      "이란 경제난",
+      "인플레이션",
+      "지정학적 위험",
+      "중동"
+    ],
+    "reason": "미국의 이란 제재로 인한 이란의 경제난 심화는 중동 지역의 지정학적 불안정성을 강조하며, 글로벌 에너지 시장에 지속적인 리스크 프리미엄 요인으로 작용합니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
     "title_ko": "사우디 주도 연합군, 후티 반군 주요 항구 공격 위협에 공습 감행",
     "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
@@ -2817,132 +2945,5 @@
     ],
     "reason": "AI 산업의 성장 동력이 엔비디아와 젠슨 황 개인에 과도하게 집중되어 있어, 이들의 변동성이 전체 AI 생태계 및 관련 기술주에 시스템적 리스크로 작용할 수 있습니다. 이는 AI 관련 기업들의 밸류에이션에 불확실성을 가중시킬 수 있습니다.",
     "action_point": "AI 관련 특정 대장주에 대한 투자 집중도를 낮추고 포트폴리오 분산을 모색."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-    "title_ko": "Kalshi, 무기한 선물(perps) 일일 거래량이 예측 시장 거래량 추월 시작",
-    "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-    "published": "Tue, 24 Nov 2026 18:34:55 GMT",
-    "fetched_at": "2026-11-25 06:44:17",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "대체 투자 플랫폼",
-      "파생상품 시장"
-    ],
-    "keywords": [
-      "Kalshi",
-      "예측 시장",
-      "무기한 선물",
-      "거래량",
-      "대체 투자"
-    ],
-    "reason": "이 뉴스는 예측 시장 플랫폼인 Kalshi의 특정 파생상품 거래량이 기존 예측 시장을 넘어섰다는 내용으로, 대체 투자 및 파생상품 시장 내 특정 트렌드 변화를 시사하지만, 거시경제나 주요 투자 자산에 직접적인 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Treasury yields lower after inflation warning from New York Fed's Williams, investors await 5-year auction",
-    "title_ko": "뉴욕 연은 윌리엄스 총재의 인플레이션 경고 후 국채 수익률 하락, 투자자들은 5년물 국채 입찰 주시",
-    "link": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
-    "published": "Tue, 24 Nov 2026 10:51:07 GMT",
-    "fetched_at": "2026-11-24 20:49:41",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "채권",
-      "기술주",
-      "부동산",
-      "금융"
-    ],
-    "keywords": [
-      "국채 수익률",
-      "뉴욕 연은",
-      "인플레이션 경고",
-      "금리 전망"
-    ],
-    "reason": "뉴욕 연은 총재의 인플레이션 경고에도 불구하고 국채 수익률이 하락한 것은 시장이 금리 인상 사이클 종료 또는 경기 둔화 가능성을 반영하며 연준의 통화정책 경로에 대한 기대가 변화하고 있음을 시사한다.",
-    "action_point": "미국 장기 국채 및 금리 하락 수혜 성장주에 대한 투자 비중 확대를 검토하되, 인플레이션 압력 지속 가능성에 대한 대비책을 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Six key questions raised by Jensen Huang's return to Nvidia",
-    "title_ko": "젠슨 황의 엔비디아 복귀로 제기된 여섯 가지 핵심 질문",
-    "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
-    "published": "Tue, 24 Nov 2026 07:12:33 GMT",
-    "fetched_at": "2026-11-24 20:49:13",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "인공지능(AI)",
-      "기술주"
-    ],
-    "keywords": [
-      "젠슨 황",
-      "엔비디아",
-      "경영 불확실성",
-      "반도체",
-      "인공지능(AI)",
-      "지정학적 리스크"
-    ],
-    "reason": "젠슨 황의 복귀에도 불구하고 엔비디아의 경영 방향성과 미래 전략에 대한 불확실성이 부각되며, 특히 트럼프 연루 가능성은 지정학적 리스크로 확산될 수 있습니다.",
-    "action_point": "엔비디아 관련 투자 비중을 점검하고, 경영 불확실성과 잠재적 지정학적 리스크에 따른 변동성 확대에 대비."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia shares fall over 5% in premarket after Huang comeback rally",
-    "title_ko": "젠슨 황 CEO 복귀 이후 엔비디아 주가 개장 전 5% 이상 하락",
-    "link": "https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html",
-    "published": "Tue, 24 Nov 2026 10:45:52 GMT",
-    "fetched_at": "2026-11-24 20:49:28",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "기술",
-      "반도체",
-      "인공지능"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "CEO",
-      "주가 하락",
-      "리더십 리스크",
-      "AI"
-    ],
-    "reason": "엔비디아 CEO의 복귀에도 불구하고 주가가 하락한 것은 리더십의 안정성 및 기업 지배구조에 대한 시장의 우려가 반영된 것입니다. 이는 AI 및 반도체 섹터 전반의 투자 심리에도 단기적 영향을 줄 수 있습니다.",
-    "action_point": "엔비디아 및 AI/반도체 섹터 전반의 포트폴리오 비중 축소를 검토하고 시장 변동성 확대에 대비하십시오."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Jensen Huang is ‘too big to fire,’ putting Nvidia’s governance in focus: analysts",
-    "title_ko": "젠슨 황은 '해고하기엔 너무 거물', 엔비디아의 지배구조에 초점: 애널리스트들",
-    "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-governance.html",
-    "published": "Tue, 24 Nov 2026 10:56:56 GMT",
-    "fetched_at": "2026-11-24 20:49:51",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "인공지능(AI)",
-      "기술주"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "기업 지배구조",
-      "리더십 리스크",
-      "반도체"
-    ],
-    "reason": "엔비디아가 창립자 젠슨 황에 대한 과도한 의존도를 드러내며, 지배구조 투명성 및 후계자 리스크에 대한 우려를 증폭시켜 장기적 기업 안정성에 대한 불확실성을 가중시킨다.",
-    "action_point": "엔비디아의 지배구조 리스크를 감안하여 포트폴리오 내 해당 기업 및 관련 섹터 비중을 재검토하고 리스크 분산 전략을 고려하라."
   }
 ]
