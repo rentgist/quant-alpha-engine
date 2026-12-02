@@ -1,5 +1,329 @@
 [
   {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "title_ko": "투자계의 거물 억만장자 워런 버핏, 96세로 별세",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "published": "Wed, 02 Dec 2026 01:10:27 GMT",
+    "fetched_at": "2026-12-02 15:20:12",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "지주사",
+      "전체 자본시장"
+    ],
+    "keywords": [
+      "워런 버핏",
+      "버크셔 해서웨이",
+      "가치투자"
+    ],
+    "reason": "현대 가치투자의 거목인 워런 버핏의 부재는 버크셔 해서웨이의 향후 자본 배분 전략에 변화를 줄 수 있으나, 단기적인 글로벌 거시경제나 유동성 흐름에 미치는 직접적인 충격은 제한적이다.",
+    "action_point": "버크셔 해서웨이의 후계 구도 및 향후 현금 보유 전략 변화 모니터링 외 당장 포트폴리오 조정은 해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "title_ko": "미 하원의원, 젠슨 황 엔비디아 CEO의 반도체 수출 통제 및 국가 안보 관련 '고의적 눈감기' 지적",
+    "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+    "published": "Wed, 02 Dec 2026 03:32:08 GMT",
+    "fetched_at": "2026-12-02 15:20:19",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "테크",
+      "방산/안보"
+    ],
+    "keywords": [
+      "엔비디아",
+      "수출통제",
+      "미국 의회",
+      "반도체 규제"
+    ],
+    "reason": "미 의회의 엔비디아 대중국 수출 통제 위반 여부 조사는 빅테크 전반에 대한 규제 리스크를 높이고 지정학적 불확실성을 확대하여 반도체 섹터의 투자 심리에 악영향을 미칩니다.",
+    "action_point": "빅테크 및 반도체 섹터의 규제 리스크 모니터링 강화 및 변동성 대비 비중 조절 검토."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "AI 붐 꺼지면 세계 경제 휘청 - https://www.yonhapmidas.com/",
+    "title_ko": "AI 붐 꺼지면 세계 경제 휘청",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EY1VFT1VQS0J2ZDEzMXMxcDF6SHZsVkp6ZjV5ejhsVC1aM01WbXVpbzVZbGNtSTloanlseWtMUHRtcWtacW41bmRTbkZ0LW00V2xibUpzaVNiV3lKS3pQOVBaTTIzWVQyRDJqb2tB?oc=5",
+    "published": "Wed, 02 Dec 2026 05:37:26 GMT",
+    "fetched_at": "2026-12-02 15:20:37",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "인공지능",
+      "반도체",
+      "테크",
+      "금융"
+    ],
+    "keywords": [
+      "AI 붐",
+      "세계 경제",
+      "거품 경고"
+    ],
+    "reason": "AI 산업의 성장 둔화나 거품 붕괴가 현실화될 경우, 테크 섹터뿐만 아니라 글로벌 경제 전반에 큰 충격을 줄 수 있음을 경고하는 내용입니다.",
+    "action_point": "빅테크 및 AI 관련 주식의 밸류에이션 점검 및 포트폴리오 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "title_ko": "워런 버핏의 일본 투자, 200억 달러의 대성공으로 귀결되다",
+    "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+    "published": "Wed, 02 Dec 2026 04:21:06 GMT",
+    "fetched_at": "2026-12-02 15:20:17",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "상사/유통",
+      "일본 주식"
+    ],
+    "keywords": [
+      "워런 버핏",
+      "버크셔 해서웨이",
+      "일본 종합상사"
+    ],
+    "reason": "버크셔 해서웨이의 일본 5대 상사 투자 대성공은 글로벌 자본의 일본 가치주 및 주주환원 확대 기업에 대한 긍정적 시각을 재확인시켰습니다.",
+    "action_point": "일본 5대 상사 및 주주환원율이 높은 저평가 일본 우량주에 대한 비중 유지 또는 선별적 관심 지속"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "title_ko": "호주 3분기 GDP 성장률 1.9%로 1년여 만에 최저치 기록, 예상치 하회",
+    "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+    "published": "Wed, 02 Dec 2026 01:15:17 GMT",
+    "fetched_at": "2026-12-02 15:20:24",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "환율",
+      "채권",
+      "글로벌 증시"
+    ],
+    "keywords": [
+      "호주 경제성장률",
+      "기준금리",
+      "인플레이션",
+      "통화정책"
+    ],
+    "reason": "예상보다 부진한 호주 경제성장률로 인해 중앙은행의 추가 긴축 압박이 완화되어 금리 동결 또는 인하 기대감이 자극됨.",
+    "action_point": "오세아니아 지역 통화 매도 및 호주 국채 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "title_ko": "상원 은행위원장, 엔비디아 관련 증언 거부한 루트닉에 대한 강제 구인 준비",
+    "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+    "published": "Wed, 02 Dec 2026 04:20:11 GMT",
+    "fetched_at": "2026-12-02 15:20:31",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "엔비디아",
+      "루트닉",
+      "상원 은행위원회",
+      "반독점"
+    ],
+    "reason": "정치권의 빅테크 및 반도체 섹터에 대한 압박이 심화되며 규제 리스크가 부각되고 있습니다.",
+    "action_point": "엔비디아 및 관련 대형 기술주의 단기 변동성 확대에 따른 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+    "title_ko": "설문조사 결과, Z세대는 투자보다 스포츠 베팅에 더 많이 참여하는 것으로 나타나",
+    "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+    "published": "Tue, 01 Dec 2026 17:09:44 GMT",
+    "fetched_at": "2026-12-02 15:20:14",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "핀테크",
+      "증권",
+      "엔터테인먼트/도박"
+    ],
+    "keywords": [
+      "Z세대",
+      "스포츠 베팅",
+      "투자",
+      "금융 트렌드"
+    ],
+    "reason": "젊은 세대의 자본이 전통적 금융시장 대신 스포츠 베팅 등으로 분산될 수 있음을 시사하는 구조적 트렌드이나 단기 매크로 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
+    "title_ko": "S&P 500 선물 하락세, 증시의 12월 강세 출발 이후",
+    "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+    "published": "Wed, 02 Dec 2026 05:10:11 GMT",
+    "fetched_at": "2026-12-02 15:20:22",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "인공지능",
+      "대형주"
+    ],
+    "keywords": [
+      "S&P 500",
+      "AI 주식",
+      "증시 선물"
+    ],
+    "reason": "12월 증시가 AI 관련 주도하에 상승 출발한 이후, 차익 실현 매물과 함께 선물 지수가 소폭 조정을 받는 국면입니다.",
+    "action_point": "단기 변동성 확대에 대비하며 AI 섹터의 모멘텀 지속 여부를 주시하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "title_ko": "엔비디아 젠슨 황, 앨리스 황이 중국 스파이라는 사실을 믿지 않는다고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+    "published": "Wed, 02 Dec 2026 04:12:42 GMT",
+    "fetched_at": "2026-12-02 15:20:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "기술",
+      "반도체"
+    ],
+    "keywords": [
+      "엔비디아",
+      "젠슨 황",
+      "미중 갈등",
+      "지정학"
+    ],
+    "reason": "엔비디아 CEO의 미 하원 청문회 관련 발언으로 지정학적 노출이 부각되었으나 실적이나 펀더멘털에 직접적 타격은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+    "title_ko": "머스크의 스타링크 모바일 주파수 인수 추진, 우크라이나계 미국인들의 반대에 직면",
+    "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+    "published": "Tue, 01 Dec 2026 23:14:34 GMT",
+    "fetched_at": "2026-12-02 15:20:29",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "통신",
+      "우주항공"
+    ],
+    "keywords": [
+      "일론 머스크",
+      "스타링크",
+      "FCC",
+      "주파수",
+      "우크라이나"
+    ],
+    "reason": "우크라이나계 미국인 단체들의 FCC 청원 제기로 스타링크 모바일의 주파수 인수 절차가 지연될 수 있으나, 글로벌 매크로 시장이나 광범위한 자산 가격에 미치는 실질적 영향은 미미함.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[경제읽기] ’투자 전설’ 워런 버핏 별세…젠슨황 美의회 출석 - 연합뉴스TV",
+    "title_ko": "[경제읽기] '투자 전설' 워런 버핏 별세…젠슨황 美의회 출석",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sVW9WeHMzLVNRMmRZamdpSWMwc2ZGZDNoRDJaMHM2aklPaFBLQk9OUmpkdzhmUU5jWWlnUC1NWE5jaGJZM0Y2OUZpc1hpV1plM2lTVDJib3NQVXhEUjJoZExFYk1lZ1U?oc=5",
+    "published": "Wed, 02 Dec 2026 04:12:00 GMT",
+    "fetched_at": "2026-12-02 15:20:35",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "반도체"
+    ],
+    "keywords": [
+      "워런 버핏",
+      "젠슨황",
+      "버크셔해서웨이",
+      "미국 의회"
+    ],
+    "reason": "버런 버핏의 별세는 가치투자 철학에 상징적 의미가 있으나 시장 전반의 유동성이나 매크로 지표에 직접적인 타격을 주는 경제적 변수는 아니며, 젠슨황의 의회 출석은 반도체 섹터의 규제 리스크를 점검하는 요인임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "현대차그룹, 한·미 경제협력 공로…‘비즈니스 얼라이언스 어워드’ 수상 - 매일일보",
+    "title_ko": "현대차그룹, 한·미 경제협력 공로…‘비즈니스 얼라이언스 어워드’ 수상",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YeU9PSWFxZTRDblM1RjZHU2dLMnh0b2pzS1hrNUlqcmlIdnoycFVNZmdwUEIzMkpSM0NPaFRqOXV1RDU0bTVPaVB4b1RDeWh2WUZUdF8zSDhFMElTbFRZUE5DNDU?oc=5",
+    "published": "Wed, 02 Dec 2026 04:24:12 GMT",
+    "fetched_at": "2026-12-02 15:20:41",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "방산/조선"
+    ],
+    "keywords": [
+      "현대차",
+      "한미경제협력",
+      "비즈니스얼라이언스어워드"
+    ],
+    "reason": "한미 양국 간 경제동맹 강화 및 대외 신인도 제고는 현대차그룹의 미국 시장 내 입지와 브랜드 가치에 긍정적으로 작용합니다.",
+    "action_point": "자동차 섹터 보유 유지 및 대미 수출주 모니터링"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "국힘 박수영 “국채 5조 추가 상환도 12월 것을 내년으로 미룬 것”",
+    "title_ko": "국힘 박수영 “국채 5조 추가 상환도 12월 것을 내년으로 미룬 것”",
+    "link": "https://www.mk.co.kr/news/economy/12224003",
+    "published": "Wed, 02 Dec 2026 15:16:29 +09:00",
+    "fetched_at": "2026-12-02 15:20:49",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "채권",
+      "국내증시"
+    ],
+    "keywords": [
+      "국채 상환",
+      "예산안",
+      "국가채무"
+    ],
+    "reason": "국채 추가 상환이 실질적인 재정 건전성 개선이라기보다 시기 조정에 불과해 국채 시장과 금리에 미치는 실질적 충격은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "QAI, 한국생명공학연구원과 바이오 분야 양자 알고리즘 실증",
+    "title_ko": "QAI, 한국생명공학연구원과 바이오 분야 양자 알고리즘 실증",
+    "link": "https://www.mk.co.kr/news/it/12224000",
+    "published": "Wed, 02 Dec 2026 15:12:38 +09:00",
+    "fetched_at": "2026-12-02 15:20:52",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "바이오",
+      "양자컴퓨팅",
+      "인공지능"
+    ],
+    "keywords": [
+      "QAI",
+      "양자 알고리즘",
+      "한국생명공학연구원",
+      "유전자 네트워크"
+    ],
+    "reason": "양자컴퓨팅 기술이 바이오 R&D에 실증 적용되면서 관련 기술 상용화 기대감이 높아지고 있으나 단기 매크로 영향력은 제한적이다.",
+    "action_point": "국내 양자컴퓨팅 및 바이오 AI 관련주 모니터링"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "\"전쟁 막으려면 요구 받아들여라\"...이란, 트럼프에 최후통첩 [자막뉴스] - YTN",
@@ -2605,355 +2929,5 @@
     ],
     "reason": "가정용 로봇 상용화가 임박했음을 시사하며, 로봇 및 인공지능 관련 기업의 장기 성장 잠재력을 부각한다. 이는 미래 기술 투자 테마 강화로 이어질 수 있다.",
     "action_point": "로봇 및 인공지능 관련 성장주 포트폴리오 편입 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "The Nobel-winning science turning ‘water harvesting’ into a commercial race",
-    "title_ko": "노벨상 수상 과학기술, '공기 중 물 추출' 상업화 경쟁 촉발",
-    "link": "https://www.cnbc.com/atmospheric-water-harvesting-nobel-prize-atoco-ahbstra/",
-    "published": "Thu, 26 Nov 2026 11:01:13 GMT",
-    "fetched_at": "2026-11-27 01:30:17",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "기술혁신",
-      "수자원관리",
-      "유틸리티",
-      "데이터센터",
-      "지속가능성"
-    ],
-    "keywords": [
-      "물 부족",
-      "공기 중 물 추출",
-      "신기술",
-      "기후 변화",
-      "지속가능성",
-      "데이터센터"
-    ],
-    "reason": "이 기술은 물 부족 문제를 해결할 잠재력을 지니며, 데이터센터 등 물 소비가 많은 산업의 효율성을 높이고 새로운 시장을 창출할 수 있습니다. 장기적으로 기후 변화 관련 투자 테마를 강화할 가능성이 있습니다.",
-    "action_point": "물 관련 기술 및 지속가능성(ESG) 테마의 장기적 투자 기회를 모색하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "What is ‘texture-maxxing’? The food trend putting crunch on the menu",
-    "title_ko": "'텍스처-맥싱'이란 무엇인가? 바삭함을 메뉴에 올리는 새로운 식품 트렌드",
-    "link": "https://www.cnbc.com/2026/11/26/texture-maxxing-food-trends-gen-z.html",
-    "published": "Thu, 26 Nov 2026 13:34:51 GMT",
-    "fetched_at": "2026-11-27 01:30:38",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "식음료",
-      "소비재"
-    ],
-    "keywords": [
-      "식품 트렌드",
-      "텍스처-맥싱",
-      "소셜 미디어",
-      "소비자 선호도",
-      "식품 산업"
-    ],
-    "reason": "이 뉴스는 식음료 산업 내 소비자 기호 변화를 나타내며, 미각뿐 아니라 시각, 촉각 등 오감을 만족시키는 제품의 중요성이 커지고 있음을 시사합니다. 이는 식품 기업의 제품 개발 및 마케팅 전략에 영향을 줄 수 있습니다.",
-    "action_point": "식품 산업 내 경쟁 우위 확보를 위한 기업들의 신제품 개발 및 마케팅 전략 변화를 주시."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SpaceX, Musk pledge to donate a share each to active Trump Accounts",
-    "title_ko": "SpaceX와 머스크, 활성 트럼프 계정에 각각 1주씩 기부 약속",
-    "link": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
-    "published": "Thu, 26 Nov 2026 06:39:34 GMT",
-    "fetched_at": "2026-11-27 01:31:05",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [],
-    "keywords": [
-      "SpaceX",
-      "일론 머스크",
-      "트럼프",
-      "주식 기부",
-      "정치적 행동"
-    ],
-    "reason": "이는 비상장 기업 CEO의 정치적 성향을 드러내는 이벤트로, 광범위한 시장, 금리, 환율, 원자재, 부동산 등 투자 자산에 미칠 실질적인 영향은 미미합니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "이상일 용인특례시장 “반도체 클러스터 고도화...첨단산업 도시 만들것”",
-    "title_ko": "이상일 용인특례시장 “반도체 클러스터 고도화...첨단산업 도시 만들것”",
-    "link": "https://www.mk.co.kr/news/business/12219795",
-    "published": "Thu, 26 Nov 2026 22:50:04 +09:00",
-    "fetched_at": "2026-11-27 01:32:30",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "반도체",
-      "건설",
-      "부동산"
-    ],
-    "keywords": [
-      "용인",
-      "반도체 클러스터",
-      "첨단산업",
-      "지산학 협력",
-      "도시 개발"
-    ],
-    "reason": "용인시의 대규모 예산 증액을 통한 반도체 클러스터 고도화 계획은 국내 반도체 산업의 경쟁력 강화와 지역 경제 활성화에 기여하며 관련 기업들의 성장 기회를 확대할 것이다.",
-    "action_point": "용인 반도체 클러스터 관련 반도체 장비 및 소재 기업, 건설 섹터 투자 기회 모색"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-    "title_ko": "펀드 매니저들, 더 높은 상관관계에 유의하고 높은 미국 신용 수익률을 확보하라고 조언",
-    "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-    "published": "Thu, 26 Nov 2026 05:36:01 GMT",
-    "fetched_at": "2026-11-26 14:59:06",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "기술 (AI, 데이터센터)",
-      "부동산 (데이터센터)",
-      "금융 (채권)"
-    ],
-    "keywords": [
-      "AI",
-      "경기 침체",
-      "데이터센터",
-      "미국 채권",
-      "상관관계"
-    ],
-    "reason": "AI 기술 발전이 경기 침체를 유발할 수 있는 위험과 포트폴리오 자산 간 상관관계 확대를 경고하면서도, AI 인프라(데이터센터)와 미국 고수익 채권의 투자 매력을 제시함.",
-    "action_point": "AI 관련 경기 침체 가능성에 대비하며, 데이터센터 관련주 및 미국 고수익 채권 투자 기회를 적극적으로 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "How Trump’s latest tariff moves hand India an edge over rival Asian exporters",
-    "title_ko": "트럼프의 최신 관세 조치가 인도에 경쟁 아시아 수출국 대비 우위를 제공하는 방법",
-    "link": "https://www.cnbc.com/2026/11/26/trump-us-tariff-india-trade.html",
-    "published": "Thu, 26 Nov 2026 04:12:18 GMT",
-    "fetched_at": "2026-11-26 14:59:20",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "수출 제조업",
-      "해운/물류",
-      "의류/섬유"
-    ],
-    "keywords": [
-      "트럼프",
-      "관세",
-      "보호무역",
-      "글로벌 공급망",
-      "아시아 수출"
-    ],
-    "reason": "트럼프 행정부의 관세 부과 기조는 글로벌 보호무역주의 확산을 시사하며, 이는 아시아 주요 수출국들의 경쟁력 약화와 공급망 재편 압력으로 작용할 것입니다. 특정 국가(인도)에는 기회가 될 수 있으나, 전반적인 무역 불확실성을 증대시킵니다.",
-    "action_point": "관세 부과 대상 아시아 국가에 생산 기지를 둔 기업 및 해당 국가향 수출 의존도가 높은 기업 비중 축소를 검토하고, 잠재적 수혜국인 인도 관련 투자 기회를 모색하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "신현송 \"올해 반도체 영업이익 700조…결국 국민경제로 환원\"(종합) - 연합인포맥스",
-    "title_ko": "신현송 \"올해 반도체 영업이익 700조…결국 국민경제로 환원\"(종합)",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNmdqU2tEYzdKUlVOSTNRUk1WNUluN0hMRmlZQzU3OTZHeDltbnVmVGNMeXF3NHg3M2NqMlg0NDF0SXR3Wk9ra3dnekUySEg5WGxXcmRNQVpjcmoyeXVOXzZQREp2ejlpc0o0cHRuTUo?oc=5",
-    "published": "Thu, 26 Nov 2026 05:33:04 GMT",
-    "fetched_at": "2026-11-26 14:59:38",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "IT",
-      "수출",
-      "국내증시 전반"
-    ],
-    "keywords": [
-      "반도체",
-      "영업이익",
-      "국민경제",
-      "경제성장",
-      "수출"
-    ],
-    "reason": "한국 경제의 핵심인 반도체 산업이 올해 700조 원의 영업이익을 달성하며 국민경제 전반에 긍정적인 파급효과를 미칠 것이라는 전망입니다. 이는 국내 기업 실적 개선 및 국가 경제 성장을 견인할 강력한 신호입니다.",
-    "action_point": "반도체 및 관련 IT 섹터의 비중 확대를 검토하고, 국내 수출 중심 대형주에 대한 관심을 유지하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "이형일 부총리, “전략산업 육성이 우리 경제의 가장 중요한 과제”…피지컬 AI 상용화·에이전틱 AI 제도 정비 추진 - 인공지능신문",
-    "title_ko": "이형일 부총리, “전략산업 육성이 우리 경제의 가장 중요한 과제”…피지컬 AI 상용화·에이전틱 AI 제도 정비 추진",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrT2VpU015M1VRZzA5VzRVUkliS0VuQzNncGQ3Q2U0SmM4bHhXaDFwd0RqZVdTSnhDNlBGMF9aaUdjbC1fU3ZVODlPbnp0Tzlsb3FUM1dwVEh3WjRfN0NRRGd1Zm1hZTg?oc=5",
-    "published": "Thu, 26 Nov 2026 02:41:36 GMT",
-    "fetched_at": "2026-11-26 14:59:46",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "소프트웨어",
-      "로봇",
-      "자동화",
-      "IT 서비스"
-    ],
-    "keywords": [
-      "전략산업",
-      "AI",
-      "인공지능",
-      "정부정책",
-      "미래산업"
-    ],
-    "reason": "이 부총리의 발언은 AI를 포함한 전략산업 육성에 대한 정부의 강한 의지를 보여준다. 이는 관련 산업에 대한 투자 확대 및 제도적 지원으로 이어져 해당 섹터의 성장 기회를 높일 수 있다.",
-    "action_point": "정부의 AI 및 전략산업 육성 정책 수혜가 예상되는 관련 국내 기업에 대한 투자 비중 확대를 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-    "title_ko": "S&P, 엔비디아 신용등급 하향 경고: '증가하는' 경영 및 지배구조 리스크 우려",
-    "link": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-    "published": "Thu, 26 Nov 2026 03:19:44 GMT",
-    "fetched_at": "2026-11-26 14:59:13",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "S&P",
-      "엔비디아",
-      "신용등급",
-      "경영 리스크",
-      "지배구조"
-    ],
-    "reason": "S&P의 엔비디아 신용등급 하향 경고는 기업의 경영 및 지배구조 리스크 부각으로, 엔비디아 주가 및 전체 반도체 섹터의 투자 심리에 부정적 영향을 미칠 수 있습니다.",
-    "action_point": "엔비디아 및 고성장 기술주의 비중을 점검하고 포트폴리오 리스크 관리를 강화하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 민주당, 자당 몫 ‘조작기소 특검’ 후보에 검사 출신 이임성 변호사 추천 - KBS 뉴스",
-    "title_ko": "[속보] 민주당, 자당 몫 ‘조작기소 특검’ 후보에 검사 출신 이임성 변호사 추천 - KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRUlpT19Ocmp2VWNuSUxvZ1FsMUJDdW5mbEx1OGRUaXJrSkVvMDdYMDAtbkIwamp6V3dJVEZ5WllyODhtNVRmS3pkVnRwMk5QTHNDZGMzLXhWTzgxVU5GNlg1cjlGQQ?oc=5",
-    "published": "Thu, 26 Nov 2026 05:42:00 GMT",
-    "fetched_at": "2026-11-26 14:59:31",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "법률"
-    ],
-    "keywords": [
-      "민주당",
-      "특검",
-      "조작기소",
-      "정치적 불확실성"
-    ],
-    "reason": "특검 후보자 추천은 국내 정치적 논쟁과 사법 리스크가 지속됨을 시사합니다. 이는 단기적으로 국내 투자 심리에 미미한 영향을 줄 수 있으나, 거시 경제 펀더멘털에는 직접적인 영향을 미치지 않습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
-    "title_ko": "기술주 하락세 보였으나 저점 대비 낙폭 줄이며 마감, Anthropic은 IPO 가격 이상 회복에 고전",
-    "link": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-    "published": "Wed, 25 Nov 2026 21:04:57 GMT",
-    "fetched_at": "2026-11-26 08:54:27",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "기술",
-      "반도체",
-      "인공지능"
-    ],
-    "keywords": [
-      "기술주",
-      "AI",
-      "인플레이션",
-      "고금리"
-    ],
-    "reason": "인플레이션 및 고금리 리스크가 AI 투자 지출의 지속 가능성에 대한 우려를 증폭시키며 기술 및 AI 관련 성장주에 하방 압력으로 작용하고 있다.",
-    "action_point": "고금리 환경에 취약한 성장주, 특히 미국 기술 및 AI 섹터의 포트폴리오 비중 축소를 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Asia-Pacific markets set for subdued open as investors weigh fresh U.S. tariffs",
-    "title_ko": "아시아 태평양 시장, 미 신규 관세 부담에 신중한 개장 예상",
-    "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-    "published": "Wed, 25 Nov 2026 23:48:51 GMT",
-    "fetched_at": "2026-11-26 08:54:36",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "수출주",
-      "반도체",
-      "IT 하드웨어",
-      "자동차"
-    ],
-    "keywords": [
-      "미국 관세",
-      "아시아 시장",
-      "무역 분쟁",
-      "글로벌 공급망"
-    ],
-    "reason": "미국의 신규 관세 부과는 아시아 태평양 지역의 수출 의존 기업들에 원가 상승 및 수요 둔화 우려를 가중시켜, 전반적인 무역량 감소와 기업 실적 악화 가능성을 높인다.",
-    "action_point": "관세 부과 대상이 될 수 있는 아시아 수출 의존 기업 및 관련 섹터 비중 축소를 검토하라."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-    "title_ko": "예측 시장, OpenAI IPO 예상 시점을 2027년 이후로 미뤄",
-    "link": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-    "published": "Wed, 25 Nov 2026 17:08:03 GMT",
-    "fetched_at": "2026-11-26 08:54:13",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "인공지능(AI)",
-      "기술주",
-      "성장주"
-    ],
-    "keywords": [
-      "OpenAI",
-      "IPO",
-      "인공지능",
-      "기업 가치",
-      "투자 심리"
-    ],
-    "reason": "OpenAI IPO 지연은 AI 관련주 및 광범위한 기술 성장주의 약화된 투자 심리를 반영한다. 이는 고성장 기술 기업의 높은 밸류에이션에 대한 시장의 신중한 시각을 나타낼 수 있다.",
-    "action_point": "AI 및 고밸류에이션 성장주에 대한 투자 비중 재검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
-    "title_ko": "미국, 중국 및 EU 포함 14개 교역국에 대한 신규 관세 부과 제안",
-    "link": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-    "published": "Wed, 25 Nov 2026 13:37:35 GMT",
-    "fetched_at": "2026-11-26 00:11:00",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "수출주",
-      "글로벌 제조업",
-      "해운/물류",
-      "반도체",
-      "자동차"
-    ],
-    "keywords": [
-      "관세",
-      "무역 전쟁",
-      "미국 무역 정책",
-      "글로벌 공급망",
-      "수출"
-    ],
-    "reason": "미국의 신규 관세 부과 제안은 글로벌 무역 긴장을 고조시키고 공급망 불안정성을 증폭시켜, 전 세계 기업들의 비용 증가와 수익성 하락 압력으로 작용할 수 있습니다. 이는 거시경제 불확실성을 키워 주식 시장 전반에 부정적인 영향을 미칠 수 있습니다.",
-    "action_point": "글로벌 공급망에 노출된 수출주 비중 축소를 검토하고, 방어적 섹터 및 내수 중심 자산에 대한 관심을 확대하라."
   }
 ]
