@@ -1,5 +1,316 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+    "title_ko": "OECD, 세계 성장 전망 상향했으나 AI 매도세가 글로벌 성장을 저해할 수 있다고 경고",
+    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "published": "Fri, 04 Dec 2026 13:57:27 GMT",
+    "fetched_at": "2026-12-05 00:33:44",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "기술주",
+      "글로벌 증권",
+      "금융"
+    ],
+    "keywords": [
+      "OECD",
+      "세계 경제",
+      "AI 매도세",
+      "인플레이션",
+      "글로벌 성장"
+    ],
+    "reason": "OECD가 세계 성장률 전망을 상향했음에도 인플레이션과 높은 부채, 특히 AI 관련 시장의 충격이 취약해진 글로벌 경제의 완충력을 시험할 수 있다고 경고하여 변동성 확대가 우려됨.",
+    "action_point": "AI 및 고벨류에이션 기술주의 변동성 확대에 대비해 포트폴리오 리스크 관리 강화."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+    "title_ko": "나토의 화약고로 다시 부상한 러시아의 역외 영토 칼리닌그라드",
+    "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+    "published": "Fri, 04 Dec 2026 12:50:03 GMT",
+    "fetched_at": "2026-12-05 00:33:51",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "지정학 관련 자산"
+    ],
+    "keywords": [
+      "칼리닌그라드",
+      "나토",
+      "러시아",
+      "봉쇄",
+      "지정학적 리스크"
+    ],
+    "reason": "러시아와 유럽 간 지정학적 긴장이 고조되면서 지정학적 리스크 프리미엄이 확대되고 글로벌 안전자산 선호가 강화될 수 있습니다.",
+    "action_point": "방산 및 에너지 섹터 비중을 유지하고 지정학적 리스크에 대비한 안전자산 분산 투자를 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "title_ko": "WSJ, 오픈에어아이 4분기 매출 부진 보도에 네오클라우드 및 반도체주 급락",
+    "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "published": "Fri, 04 Dec 2026 10:35:14 GMT",
+    "fetched_at": "2026-12-05 00:33:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "클라우드",
+      "AI"
+    ],
+    "keywords": [
+      "OpenAI",
+      "매출 부진",
+      "반도체주",
+      "IPO"
+    ],
+    "reason": "오픈AI의 4분기 매출 목표 미달 소식은 AI 생태계 전반의 성장 둔화 우려를 자극해 관련 반도체 및 클라우드 주가에 하방 압력으로 작용합니다.",
+    "action_point": "AI 및 반도체 관련 성장주 비중 단기 축소 및 실적 검증 후 재진입 고려"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OECD, 세계 경제성장률 내년 3.3％ 회복 전망 - MBC 뉴스",
+    "title_ko": "OECD, 세계 경제성장률 내년 3.3％ 회복 전망",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoUEhnU2xnTGxVcl9nSFpiQi0wZTBYVWxoOU03eTQ3U09la3dvc2pIU2twX2NxN1NuZjhLSmVtVHFkXzZoUVJpaEQ3TXliX3prQm9UZXNZdE5TdDc5dWdHRE1id1BDOWMtNEdkM1V2WDQydWhz0gF0QVVfeXFMTzlUR2xnY0lfTUg4Zkt4V2daYndQNjAwektPTDJmZmhILU94VU9lZm4yZHluZGdvd1ByOHo0UFhPQ0U0MDQzWGNsbFNNMFdkYmJDS1VXbVFudkZDS1lqbmpkakxxUDdRMnc0amIxakh6S1FTQXA?oc=5",
+    "published": "Fri, 04 Dec 2026 10:28:21 GMT",
+    "fetched_at": "2026-12-05 00:34:00",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "글로벌 주식",
+      "원자재",
+      "경기민감주"
+    ],
+    "keywords": [
+      "OECD",
+      "세계 경제성장률",
+      "경제 회복"
+    ],
+    "reason": "OECD가 내년 세계 경제성장률의 반등을 전망함에 따라 글로벌 경기 침체 우려가 완화되고 위험자산 선호 심리가 강화될 것으로 분석됨.",
+    "action_point": "경기민감주 및 글로벌 주식형 자산의 비중을 유지 또는 확대 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망 - 연합뉴스",
+    "title_ko": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCU3JhaktseWhpNjlNR3g4LXB4X3dFWmdHWEcxaGwyb2xOQkYwei1Xd2U4TERxQlV4LVUtek5MeGI1NW9QU2Fkc3Iyenp3b2tmODJSOXhPaUdBUDTSAWBBVV95cUxOeFNJZE1oUGVVSWdtamJPWUp0dEZCaENkRVFYTFZESlR4UnJxR0xVbWFIbjJYN3lBaF9NaWFlSmRNM3d2WDdDQjNwRzI5WTl3RmZJbkdKZjZUaDhWa2pINHo?oc=5",
+    "published": "Fri, 04 Dec 2026 10:00:03 GMT",
+    "fetched_at": "2026-12-05 00:34:05",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "글로벌 주식",
+      "원자재",
+      "수출주"
+    ],
+    "keywords": [
+      "OECD",
+      "경제성장률",
+      "세계경제",
+      "전망"
+    ],
+    "reason": "OECD가 글로벌 경제성장률 상향 조정을 전망하며 연착륙 기대감이 높아져 위험자산 선호 심리가 강화될 것으로 보입니다.",
+    "action_point": "글로벌 경기 민감주 및 주식 자산 비중 유지 또는 확대 고려"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1% - 대한민국 정책브리핑",
+    "title_ko": "OECD, 올해 한국 경제 성장률 3.8%로 상향…내년엔 3.1%",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakdqRXI2MHF4UEJFeFVzckZ3RVdockJuR2Y4VWVmc2VtczhfcFBEUS1paDJVdVhFQ012WWdNUkV4OEdMajBlSWtMbVBWMWpBRlMwNVA4WUZGa2JJeUNiLVhUZXNYNXIyM3ItT0p5dkNiaGRVdm9XRi1Xd2FFZHJUaVd6T1FoQU1BY1NTVw?oc=5",
+    "published": "Fri, 04 Dec 2026 10:18:45 GMT",
+    "fetched_at": "2026-12-05 00:34:11",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "국내 경기민감주",
+      "금융",
+      "소비재"
+    ],
+    "keywords": [
+      "OECD",
+      "한국 경제성장률",
+      "경제전망"
+    ],
+    "reason": "OECD의 한국 경제 성장률 상향 조정은 국내 경기 회복 기대감을 높여 증시 전반에 긍정적인 모멘텀을 제공합니다.",
+    "action_point": "국내 경기민감주 및 수출 관련 섹터 비중 유지 또는 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각",
+    "title_ko": "비농업 일자리 예상 깨고 감소… 연준 추가 금리 인상 여부 촉각",
+    "link": "https://www.mk.co.kr/news/world/12226665",
+    "published": "Fri, 04 Dec 2026 23:22:38 +09:00",
+    "fetched_at": "2026-12-05 00:34:38",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "증권",
+      "은행",
+      "부동산",
+      "달러 자산"
+    ],
+    "keywords": [
+      "비농업 일자리",
+      "연방준비제도",
+      "금리 인상",
+      "인플레이션"
+    ],
+    "reason": "고용 지표의 둔화와 인플레이션 압력이 공존하면서 연준의 통화 정책 불확실성이 확대되고 있어 자산 시장의 변동성이 커질 전망이다.",
+    "action_point": "금리 민감도 높은 자산의 비중을 조절하고 채권 듀레이션을 축소하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "title_ko": "암호화폐 보안 우려 속 비트코인 급락 및 금 가격 3% 가까이 급등",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "published": "Thu, 03 Dec 2026 20:04:53 GMT",
+    "fetched_at": "2026-12-05 00:33:20",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "귀금속",
+      "암호화폐"
+    ],
+    "keywords": [
+      "금",
+      "비트코인",
+      "안전자산",
+      "암호화폐 보안"
+    ],
+    "reason": "암호화폐 보안 리스크 부각으로 비트코인에서 이탈한 자금이 전통 안전자산인 금으로 유입되며 금 가격이 강세를 보였다.",
+    "action_point": "안전자산 포트폴리오 내 금 비중 유지 및 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "\"하이닉스 450억弗 규모 뉴욕주 공장 계획 철회\"",
+    "title_ko": "하이닉스 450억弗 규모 뉴욕주 공장 계획 철회",
+    "link": "https://www.mk.co.kr/news/business/12226664",
+    "published": "Fri, 04 Dec 2026 23:22:16 +09:00",
+    "fetched_at": "2026-12-05 00:34:44",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "소부장",
+      "미국 테크"
+    ],
+    "keywords": [
+      "SK하이닉스",
+      "뉴욕주",
+      "투자 철회",
+      "낸드플래시",
+      "자본 효율성"
+    ],
+    "reason": "대규모 투자 계획 철회는 단기적으로 불확실성을 해소하고 과잉 투자 우려를 완화하여 재무 건전성 측면에서 긍정적으로 작용할 수 있습니다.",
+    "action_point": "SK하이닉스의 CAPEX(시설투자) 축소에 따른 재무 개선 효과를 점검하고 반도체 섹터의 설비투자 기조 변화를 주시하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[속보] 트럼프, 中·北 정상과 회담 질문에 “만나게 될 것”",
+    "title_ko": "[속보] 트럼프, 中·北 정상과 회담 질문에 “만나게 될 것”",
+    "link": "https://www.mk.co.kr/news/world/12226652",
+    "published": "Fri, 04 Dec 2026 22:49:58 +09:00",
+    "fetched_at": "2026-12-05 00:34:57",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "대북주",
+      "외교/지정학"
+    ],
+    "keywords": [
+      "트럼프",
+      "중국",
+      "북한",
+      "정상회담",
+      "지정학적 리스크"
+    ],
+    "reason": "트럼프 당선인의 북중 정상회담 가능성 시사는 향후 한반도 지정학적 리스크 완화 또는 미중 갈등 변곡점으로 작용할 수 있으나, 아직 원론적 발언으로 시장 영향력은 제한적임.",
+    "action_point": "지정학적 리스크 변화에 따른 방산 및 대북 테마주의 변동성 확대에 유의하며 추격 매수 자제."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회 <로이터>",
+    "title_ko": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
+    "link": "https://www.mk.co.kr/news/stock/12226648",
+    "published": "Fri, 04 Dec 2026 22:40:11 +09:00",
+    "fetched_at": "2026-12-05 00:35:02",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT장비"
+    ],
+    "keywords": [
+      "SK하이닉스",
+      "낸드공장",
+      "투자철회",
+      "설비투자"
+    ],
+    "reason": "대규모 자본적 지출(CAPEX) 계획의 철회는 단기적으로 재무 건전성 개선 및 잉여현금흐름(FCF) 증가 요인으로 작용하여 주가에 긍정적입니다.",
+    "action_point": "SK하이닉스의 CAPEX 축소에 따른 재무 구조 개선 효과를 확인하고 보유 비중을 유지하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로 - YTN",
+    "title_ko": "김정은, 중국 방문 마치고 귀국... 경제팀은 러시아로",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZkRYbTdvc0RGWTl5NXoxU1JVZVd6RmlIMnhwWWwwWXc0bmxTWTdNcnhWQnV4bW53RVZ3VkJ5NUVHUTlpTjJZa2dGcy0wOHRSekZkejhqMHZacGJJU3c?oc=5",
+    "published": "Fri, 04 Dec 2026 11:45:00 GMT",
+    "fetched_at": "2026-12-05 00:34:23",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "남북경협"
+    ],
+    "keywords": [
+      "김정은",
+      "중국",
+      "러시아",
+      "경제협력"
+    ],
+    "reason": "북중러 외교 행보는 지정학적 긴장감을 높일 수 있으나, 국내 금융시장과 실물경제에 미치는 직접적인 파급 효과는 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“당뇨병 환자 약까지 싹쓸이”…日 원정 한국인 직격한 해외 매체들",
+    "title_ko": "“당뇨병 환자 약까지 싹쓸이”…日 원정 한국인 직격한 해외 매체들",
+    "link": "https://www.mk.co.kr/news/world/12226642",
+    "published": "Fri, 04 Dec 2026 22:24:53 +09:00",
+    "fetched_at": "2026-12-05 00:35:25",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "제약/바이오",
+      "헬스케어"
+    ],
+    "keywords": [
+      "마운자로",
+      "비만치료제",
+      "의약품수급",
+      "일라이릴리"
+    ],
+    "reason": "글로벌 매체가 한국인의 일본 비만치료제 원정 구매를 조명하며 의약품 공급 차질 문제가 부각되었으나, 국내외 거시경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "[속보] 코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카' - MBC 뉴스",
@@ -2604,314 +2915,5 @@
     ],
     "reason": "이 기사는 높은 금리 환경에서 가계의 대출이자 부담이 증가하여 실질 소득이 감소하고 있음을 시사합니다. 이는 국내 소비 심리 위축 및 가계 부채 부실화 위험을 높여 금융권 및 내수 관련 산업에 부정적인 영향을 미칠 수 있습니다.",
     "action_point": "국내 소비 관련주 및 가계 대출 비중이 높은 금융주에 대한 투자 비중 축소를 검토하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]李대통령 \"AI 경쟁 선도국가 위해 총력 지원\"…'메가프로젝트' 동해 데이터센터 착공 - KBC광주방송",
-    "title_ko": "[속보]李대통령 \"AI 경쟁 선도국가 위해 총력 지원\"…'메가프로젝트' 동해 데이터센터 착공",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aZ0x5clVpZGFkOThwSFJHN2h5R1BmYTUwZm5kZGZYbFFVbEl0aDBKSmdxLUNOY1FXM05XaTN3N080VVY4RXRkTVZtdDZHOG9UbjU3RFFwcWxXNlI4ejBtOQ?oc=5",
-    "published": "Sat, 28 Nov 2026 03:47:06 GMT",
-    "fetched_at": "2026-11-28 20:08:51",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "AI",
-      "데이터센터",
-      "반도체",
-      "건설",
-      "IT 인프라"
-    ],
-    "keywords": [
-      "AI",
-      "데이터센터",
-      "이대통령",
-      "국가경쟁력",
-      "메가프로젝트"
-    ],
-    "reason": "대통령의 AI 경쟁력 강화 및 대규모 데이터센터 구축 지원 발언은 AI 관련 산업 전반에 대한 국가적 투자 의지를 보여주며, 관련 기업들의 성장 잠재력을 높이는 긍정적 신호입니다. 이는 장기적으로 한국의 디지털 인프라 및 기술 경쟁력 강화에 기여할 것입니다.",
-    "action_point": "AI 관련 소프트웨어, 데이터센터 인프라 및 반도체 섹터 내 성장 잠재력이 큰 기업들에 대한 투자 비중 확대를 검토하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "“주식에 자식 걱정까지”…5060 노후파산 생존법 [경제한방] - KBS 뉴스",
-    "title_ko": "“주식에 자식 걱정까지”…5060 노후파산 생존법 [경제한방]",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUllHUU91cnM3WFdKRWs0clVkRFZWdHVZblVTNnhTM3BJMGZzRDVjM0dERXlvMGRPXzVhRTZ2MHh3WW8xSWRWTC13RmxGRUVPMV9oajRXNkIwUEU?oc=5",
-    "published": "Sat, 28 Nov 2026 02:20:00 GMT",
-    "fetched_at": "2026-11-28 20:09:31",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "소비재",
-      "금융"
-    ],
-    "keywords": [
-      "노후파산",
-      "5060세대",
-      "가계부채",
-      "소비위축"
-    ],
-    "reason": "5060세대의 노후파산 증가는 국내 소비 위축과 가계 부채 문제 심화를 시사하며, 장기적으로 경제 성장 및 내수 시장에 부정적 영향을 미칠 수 있습니다.",
-    "action_point": "국내 소비 여력 감소에 대비하여 내수 소비재 및 가계 부채 관련 금융 섹터 투자 비중 축소를 검토하십시오."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
-    "title_ko": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
-    "link": "https://www.mk.co.kr/news/stock/12220750",
-    "published": "Sat, 28 Nov 2026 18:51:42 +09:00",
-    "fetched_at": "2026-11-28 20:10:18",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "로봇",
-      "자동화",
-      "인공지능"
-    ],
-    "keywords": [
-      "레인보우로보틱스",
-      "로봇",
-      "코스닥",
-      "삼성전자",
-      "시가총액"
-    ],
-    "reason": "국내 증시 하락 속 레인보우로보틱스의 급성장은 로봇 및 자동화 산업의 견고한 성장 모멘텀을 보여주며, 삼성전자와의 협력 강화는 해당 분야의 기술 경쟁 심화 및 시장 확대를 시사합니다. 이는 로봇 및 AI 관련 기술주 전반에 대한 투자 심리에 긍정적 영향을 줄 수 있습니다.",
-    "action_point": "로봇 및 인공지능 관련 기술주 포트폴리오 편입 및 비중 확대 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-    "title_ko": "스페인 선거 결과에 따라 마드리드가 트럼프의 워싱턴과 더 가까워질 수 있다",
-    "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-    "published": "Fri, 27 Nov 2026 13:00:42 GMT",
-    "fetched_at": "2026-11-28 20:07:56",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [],
-    "keywords": [
-      "스페인 선거",
-      "유럽 정치",
-      "정권 교체",
-      "미국-스페인 관계"
-    ],
-    "reason": "스페인의 조기 총선으로 정권 교체 가능성이 제기되며, 이는 EU 내 정치적 지형에 미묘한 영향을 미치고 향후 미국 대선 결과에 따라 스페인의 대외 정책 기조가 변화할 수 있음을 시사한다.",
-    "action_point": "해당 없음."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“복리의 마법으로 손실 방어”…AI로 노후자금 굴리는 시대 [여의도란도란]",
-    "title_ko": "“복리의 마법으로 손실 방어”…AI로 노후자금 굴리는 시대 [여의도란도란]",
-    "link": "https://www.mk.co.kr/news/stock/12220762",
-    "published": "Sat, 28 Nov 2026 19:58:23 +09:00",
-    "fetched_at": "2026-11-28 20:09:46",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "로보어드바이저",
-      "자산운용"
-    ],
-    "keywords": [
-      "AI",
-      "로보어드바이저",
-      "자산관리",
-      "노후자금",
-      "핀테크",
-      "복리"
-    ],
-    "reason": "이 기사는 AI 기반 로보어드바이저 서비스가 시장 하락기에도 손실을 효과적으로 방어하며 노후자금 관리 수단으로 부상하고 있음을 보여준다. 이는 개인 투자자의 자산 배분 전략 변화와 핀테크 자산운용 시장의 성장을 시사한다.",
-    "action_point": "변동성 높은 시장에서 AI 기반 자산운용의 안정성 및 효율성에 주목하고 핀테크 섹터 투자 비중 확대 검토."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“고물가 난방비 폭탄 무섭다”…올 겨울 뜬다는 이녀석의 정체",
-    "title_ko": "“고물가 난방비 폭탄 무섭다”…올 겨울 뜬다는 이녀석의 정체",
-    "link": "https://www.mk.co.kr/news/business/12220761",
-    "published": "Sat, 28 Nov 2026 19:48:04 +09:00",
-    "fetched_at": "2026-11-28 20:09:55",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "가전",
-      "섬유/의류",
-      "유통"
-    ],
-    "keywords": [
-      "고물가",
-      "난방비",
-      "보온용품",
-      "소형가전"
-    ],
-    "reason": "고물가 및 에너지 비용 상승 압력으로 인해 소비자들이 전통적인 난방 방식 대신 효율적인 개별 난방 용품 및 보온 제품으로 소비를 전환하고 있음을 보여준다. 이는 에너지 관련 기업에는 부정적일 수 있으나, 소형 가전 및 보온용 섬유/의류 섹터에는 긍정적인 모멘텀으로 작용할 수 있다.",
-    "action_point": "고효율 개별 난방 및 보온 용품 관련 소형 가전, 섬유/의류 섹터 비중 확대 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-    "title_ko": "EU 정상들, 정치적 압박 고조 속 1조 7천억 달러 예산 교착 상태 해결 실패",
-    "link": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-    "published": "Fri, 27 Nov 2026 14:12:55 GMT",
-    "fetched_at": "2026-11-28 11:23:20",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "유럽 소비재",
-      "수출주"
-    ],
-    "keywords": [
-      "EU 예산",
-      "교착 상태",
-      "유로존",
-      "재정 불확실성",
-      "정치적 리스크"
-    ],
-    "reason": "EU 예산 교착 상태는 유로존의 재정 안정성과 향후 경제 성장에 대한 불확실성을 가중시키며, 이는 유럽 시장 전반의 투자 심리 위축으로 이어질 수 있습니다.",
-    "action_point": "유로존 익스포저가 높은 자산의 비중 축소를 검토하고, 유로화 약세 가능성에 대비한 헤징 전략을 고려하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "북러 경제공동위 개최…“쌍방 경제분야 협조 사업 활성화” - KBS 뉴스",
-    "title_ko": "북러 경제공동위 개최…“쌍방 경제분야 협조 사업 활성화” - KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vQmNpTEJ2SHEyQWltdlNELU16NHFJOUZSb1ZMNnJHS0NHbnpEcTBZVzhnLTFkbEhsbzBEalYzVWtxRkVVQW05aFhvSkZTeW1DcHVrWGVrTlRNQnM?oc=5",
-    "published": "Sat, 28 Nov 2026 00:49:00 GMT",
-    "fetched_at": "2026-11-28 11:23:31",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업"
-    ],
-    "keywords": [
-      "북러 협력",
-      "경제 공동위",
-      "지정학",
-      "안보",
-      "대북 제재"
-    ],
-    "reason": "북한과 러시아 간 경제 협력 활성화는 국제사회의 대북 제재를 약화시키고 한반도 및 역내 지정학적 긴장을 고조시킬 수 있으며, 이는 한국 경제에 부정적인 안보 리스크로 작용할 가능성이 높습니다.",
-    "action_point": "지정학적 리스크 증가에 대비하여 방위산업 관련주 비중 확대 또는 리스크 헤징 전략 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI countersues Apple for stealing trade secrets",
-    "title_ko": "OpenAI, 애플의 영업비밀 절도 혐의로 맞소송 제기",
-    "link": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
-    "published": "Fri, 27 Nov 2026 23:07:13 GMT",
-    "fetched_at": "2026-11-28 11:23:11",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "기술",
-      "소프트웨어",
-      "AI"
-    ],
-    "keywords": [
-      "OpenAI",
-      "Apple",
-      "소송",
-      "영업비밀",
-      "인공지능",
-      "소비자 하드웨어"
-    ],
-    "reason": "애플과 OpenAI 간의 영업비밀 소송은 두 거대 기술 기업의 경쟁 구도, 인재 확보 및 AI 관련 제품 개발 전략에 불확실성을 가중시킨다. 이는 AI 및 기술 섹터 내 지적 재산권 관련 리스크에 대한 투자자 인식을 높일 수 있다.",
-    "action_point": "AI 및 기술 섹터 내 대형주 투자 비중의 지적 재산권 관련 리스크를 재평가하고 필요시 포트폴리오 조정 여부 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "노무현은 보수도 좋아했는데…윤석열은 보수층서도 이 대통령에 밀려",
-    "title_ko": "노무현은 보수도 좋아했는데…윤석열은 보수층서도 이 대통령에 밀려",
-    "link": "https://www.mk.co.kr/news/politics/12220674",
-    "published": "Sat, 28 Nov 2026 11:09:27 +09:00",
-    "fetched_at": "2026-11-28 11:23:40",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [],
-    "keywords": [
-      "대통령 호감도",
-      "국내 정치",
-      "지지율",
-      "정치 지형"
-    ],
-    "reason": "이 기사는 국내 정치 지형 및 역대 대통령 호감도에 대한 분석으로, 현재 시점에서 주식, 금리, 환율 등 투자 자산에 직접적인 영향을 미치지 않는 국내 정치 가십성 내용입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-    "title_ko": "S&P 500이 조정장에 진입했지만, 항상 약세장이나 경기침체로 이어지는 것은 아니다.",
-    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-    "published": "Fri, 27 Nov 2026 13:21:56 GMT",
-    "fetched_at": "2026-11-28 04:16:10",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "글로벌 주식 시장"
-    ],
-    "keywords": [
-      "S&P 500",
-      "조정장",
-      "약세장",
-      "경기침체"
-    ],
-    "reason": "S&P 500의 조정장 진입은 단기적인 시장의 위험 회피 심리를 반영하지만, 과거 데이터는 이것이 반드시 장기적인 약세장이나 경기침체로 이어지지 않음을 시사하여 과도한 공포를 경계하게 합니다.",
-    "action_point": "미국 주식 시장의 조정장이 과도한 공포로 이어지지 않을 수 있음을 감안, 포트폴리오 내 우량 자산의 비중 유지 및 저가 매수 기회를 탐색."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-    "title_ko": "저가 항공사 노르스 아틀란틱, 자금 확보 실패로 유럽에서 파산 신청",
-    "link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-    "published": "Fri, 27 Nov 2026 18:20:32 GMT",
-    "fetched_at": "2026-11-28 04:16:20",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "항공"
-    ],
-    "keywords": [
-      "파산",
-      "항공",
-      "고유가",
-      "저가항공사"
-    ],
-    "reason": "이 뉴스는 고유가에 민감한 저가 항공사의 취약성을 보여주며, 글로벌 항공 산업 전반의 비용 압박을 시사하지만, 단일 기업 파산으로 거시 경제에 미칠 직접적인 영향은 제한적입니다.",
-    "action_point": "항공 섹터 내 고유가 노출도가 높은 저가 항공사 비중 축소 또는 투자 재고."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    "title_ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망; 트럼프, 이란 전쟁은 '원하면 언제든 끝낼 것'이라고 언급",
-    "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-    "published": "Fri, 27 Nov 2026 03:30:23 GMT",
-    "fetched_at": "2026-11-27 18:18:11",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방산",
-      "금융",
-      "항공/여행"
-    ],
-    "keywords": [
-      "지정학적 리스크",
-      "이란",
-      "중동",
-      "유가",
-      "안전자산"
-    ],
-    "reason": "중동 지역의 지정학적 긴장이 고조되고 있으며, 이란과의 잠재적 분쟁 가능성이 부각되어 국제 유가 상승 압력과 함께 투자 심리 위축이 예상됩니다. 안전자산 선호 심리가 강화될 수 있습니다.",
-    "action_point": "에너지 섹터 비중 확대 검토 및 안전자산(달러, 금) 보유 유지"
   }
 ]
