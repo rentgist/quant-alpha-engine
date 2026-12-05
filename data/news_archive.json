@@ -1,5 +1,146 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나 - 연합뉴스",
+    "title_ko": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xX3lIUGZMUzhUYWlzcGZmbW95bWtHRlJtdkFLN0Nlb29OcVYwaGEzVEJETVJyeThFeTRldHZNR25TazVZQXZhamhQS2ZJX045REltcFJUOE40NWfSAWBBVV95cUxQeE5uN1h4ZnlyaUFwRF84cFM0bUctMVNndWh6b054djlTZVRtTjRWOFBkcTJSa0pfUjFjQW5zQ3d5bVd5UmJtUVliR0lLdFlPdjVrSDFhSVBXSVRvVkhyYWg?oc=5",
+    "published": "Fri, 04 Dec 2026 22:57:12 GMT",
+    "fetched_at": "2026-12-05 12:59:22",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "환율",
+      "채권",
+      "수출입"
+    ],
+    "keywords": [
+      "경상수지",
+      "미국 금리",
+      "통화정책"
+    ],
+    "reason": "경상수지 흑자 기조는 원화 가치 방어에 우호적이나, 미국의 추가 금리 인상 우려는 글로벌 달러 강세와 국내 금리 상방 압력으로 작용하여 시장 변동성을 확대할 수 있음.",
+    "action_point": "미국 연준의 금리 인상 가능성에 대비해 달러 자산 비중을 유지하고 채권 듀레이션을 짧게 가져가라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망 - 조세금융신문",
+    "title_ko": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82LU5FX1NEdnNiMHgzU0w1TnVXR3c1VUw0LXpjSG9NQWZvczgwVTMzWUVNS09uSnVSV3ZhZFluU0tsa1NVREtISUswYng1LVM0Y1NhcXUyTnRXTFJWeXdCMWluZw?oc=5",
+    "published": "Fri, 04 Dec 2026 23:13:45 GMT",
+    "fetched_at": "2026-12-05 12:59:30",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "글로벌 주식",
+      "원자재",
+      "경기민감주"
+    ],
+    "keywords": [
+      "OECD",
+      "경제성장률",
+      "세계경제",
+      "완만한 회복"
+    ],
+    "reason": "OECD가 올해와 내년 세계 경제성장률이 완만한 회복세를 보일 것으로 전망함에 따라 글로벌 경기 침체 우려가 완화되고 위험자산 선호 심리가 지지될 것입니다.",
+    "action_point": "경기민감주 및 글로벌 주식형 자산 비중을 유지하고 실적 개선세가 뚜렷한 종목을 선별하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1% - 한국방송뉴스",
+    "title_ko": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZeEZENHQzQnZEaXpfZGZxb2xLOVU1WWc5NThjVTEyRHZwZzNkM2ozelRHR3BYMUlETkpsQUkySWpmR2VQMEVWZE4ya19BMEQwWTR6ZkV4dnh1Y2h1bEE?oc=5",
+    "published": "Sat, 05 Dec 2026 01:26:25 GMT",
+    "fetched_at": "2026-12-05 12:59:39",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "국내 증시 전반",
+      "수출주",
+      "부동산"
+    ],
+    "keywords": [
+      "OECD",
+      "경제성장률",
+      "한국경제",
+      "상향조정"
+    ],
+    "reason": "OECD의 한국 경제 성장률 상향 조정은 국내 경기 회복 기대감을 높여 증시와 원화 가치에 긍정적인 매크로 환경을 조성합니다.",
+    "action_point": "경기 민감주 및 국내 주식형 자산 비중 유지 또는 확대 고려"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "소규모 개방경제의 경이 ‘수출 1조달러’ - 한겨레",
+    "title_ko": "소규모 개방경제의 경이 '수출 1조달러'",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yaHFlVlhzWk9SRTJmV2M2YUx1Y2ltcTdYY2xFUFFzMUp1Nkx3Qmc5OGxoWWxWUFpMb25TR1dCc3R5dG9qUmE3cDBGTUhtY3F6aV95a3hMcTlhS1JtVmsxa2VTU3lPSGlOX3MydDhMcGZFZw?oc=5",
+    "published": "Sat, 05 Dec 2026 00:48:00 GMT",
+    "fetched_at": "2026-12-05 12:59:17",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "수출",
+      "제조업",
+      "환율",
+      "무역"
+    ],
+    "keywords": [
+      "수출 1조달러",
+      "개방경제",
+      "무역수지"
+    ],
+    "reason": "한국 경제의 대외 건전성과 수출 경쟁력이 재확인되며 원화 안정 및 관련 제조업에 긍정적 모멘텀을 제공합니다.",
+    "action_point": "수출 대형주 및 무역 연관 섹터에 대한 비중을 유지하십시오."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+    "title_ko": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+    "link": "https://www.mk.co.kr/news/stock/12226831",
+    "published": "Sat, 05 Dec 2026 11:30:56 +09:00",
+    "fetched_at": "2026-12-05 12:59:56",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "증권",
+      "핀테크"
+    ],
+    "keywords": [
+      "서학개미",
+      "야간거래",
+      "미국주식",
+      "거래시간연장"
+    ],
+    "reason": "미국 주식 시장의 23시간 거래 허용으로 국내 투자자의 접근성과 편의성이 대폭 향상되어 해외 주식 거래량이 증가할 것으로 전망됨.",
+    "action_point": "해외 주식 거래를 지원하는 증권사의 플랫폼 활용도를 높이고 미국 주식 포트폴리오의 실시간 대응 전략을 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“기억나지 않습니다”…젠슨 황도 청문회선 ‘모르쇠’ 260번",
+    "title_ko": "“기억나지 않습니다”…젠슨 황도 청문회선 ‘모르쇠’ 260번",
+    "link": "https://www.mk.co.kr/news/world/12226806",
+    "published": "Sat, 05 Dec 2026 10:37:52 +09:00",
+    "fetched_at": "2026-12-05 13:00:17",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "테크"
+    ],
+    "keywords": [
+      "젠슨 황",
+      "엔비디아",
+      "청문회",
+      "반도체 규제"
+    ],
+    "reason": "빅테크 CEO의 규제 관련 청문회 출석은 정치적 노이즈이나, 기업의 본질적 펀더멘털이나 실적에 미치는 직접적 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "Maeil_Business",
     "market": "KR",
     "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 5일)",
@@ -2749,150 +2890,5 @@
     ],
     "reason": "강남 노후 아파트 화재 사고는 재건축 추진이 지연되거나 안전 관리가 미흡한 고가 주택의 잠재적 위험을 부각시킵니다. 이는 향후 노후 주택의 안전 규제 강화 및 투자 가치 평가에 영향을 미칠 수 있습니다.",
     "action_point": "보유 중인 노후 주택 자산의 안전설비 현황을 점검하고, 신규 부동산 투자 시 건축 연한 및 안전 기준을 주요 고려 요소로 삼아라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
-    "title_ko": "“매운맛 일가견, 한국 못지않습니다”…불닭·신라면 즐기는 이 나라",
-    "link": "https://www.mk.co.kr/news/business/12221230",
-    "published": "Sun, 29 Nov 2026 22:33:03 +09:00",
-    "fetched_at": "2026-11-30 02:24:51",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "음식료",
-      "소비재"
-    ],
-    "keywords": [
-      "K-푸드",
-      "중남미",
-      "수출 증가",
-      "삼양식품",
-      "농심"
-    ],
-    "reason": "중남미 시장에서 K-푸드(특히 라면)의 폭발적인 성장은 관련 국내 음식료 기업들의 실적 개선과 해외 시장 다변화에 긍정적인 영향을 미칠 것입니다.",
-    "action_point": "해외 수출 비중이 높은 음식료 섹터, 특히 K-푸드 관련 기업 비중 확대를 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-    "title_ko": "젤렌스키, 美에 푸틴 압박 촉구하며 트럼프의 '푸틴은 친구' 발언에 의문 제기",
-    "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-    "published": "Sat, 28 Nov 2026 22:40:57 GMT",
-    "fetched_at": "2026-11-29 17:13:12",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방산",
-      "에너지",
-      "항공/여행"
-    ],
-    "keywords": [
-      "젤렌스키",
-      "푸틴",
-      "트럼프",
-      "지정학적 리스크",
-      "우크라이나 전쟁"
-    ],
-    "reason": "이 뉴스는 우크라이나 전쟁 장기화와 서방 내 대러시아 정책 이견을 부각하며 글로벌 지정학적 리스크를 지속시키는 요인으로 작용할 것입니다. 이는 국제 유가 변동성 및 투자 심리 위축을 야기할 수 있습니다.",
-    "action_point": "방산 및 에너지 섹터 비중 유지 또는 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-    "title_ko": "워싱턴 포스트, 이란이 미군 공격에 일론 머스크의 스타링크를 사용했다고 보도",
-    "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-    "published": "Sat, 28 Nov 2026 23:25:57 GMT",
-    "fetched_at": "2026-11-29 17:13:21",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방산",
-      "에너지",
-      "위성통신"
-    ],
-    "keywords": [
-      "이란",
-      "스타링크",
-      "미국",
-      "지정학",
-      "중동",
-      "테크기업 리스크"
-    ],
-    "reason": "이란의 스타링크 무단 사용은 중동 지역의 지정학적 긴장을 고조시키며, 미국-이란 갈등 심화 가능성을 높인다. 이는 글로벌 에너지 시장에 불확실성을 가중시키고, 상업 위성 통신 기술의 이중 용도 리스크를 부각시킬 수 있다.",
-    "action_point": "중동 지정학적 리스크 심화에 대비하여 방산 섹터 비중 확대를 검토하고 유가 상승 가능성을 주시."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "엔비디아 주가 ‘롤러코스터’가 던진 경고…AI 붐 뒤엔 거시경제·지배구조 리스크 - 글로벌이코노믹",
-    "title_ko": "엔비디아 주가 ‘롤러코스터’가 던진 경고…AI 붐 뒤엔 거시경제·지배구조 리스크",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNtNGVUbzhaTHRFcW1YNnUycmlfc191ODU4bjNJczdYeEVoR09CMHdBVXhlMHZSSkRTVV9ZOGRaT3BETHpDRkJ5RGFLMXNuRl9VaDJRWi1CSDlackNFbEtPc1ZHZU9wOHpKVGQ5MU1NQVoxV01JbzdZOE9hU0REVWxhSm5vNHYt?oc=5",
-    "published": "Sun, 29 Nov 2026 06:17:06 GMT",
-    "fetched_at": "2026-11-29 17:13:36",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술"
-    ],
-    "keywords": [
-      "엔비디아",
-      "AI",
-      "주가 변동성",
-      "거시경제 리스크"
-    ],
-    "reason": "엔비디아 주가 변동성 확대는 AI 붐 전반의 과열 신호이자 거시경제 및 지배구조 리스크 노출 가능성을 시사하며, 고평가 기술주 전반의 조정 압력으로 작용할 수 있습니다.",
-    "action_point": "AI 및 반도체 섹터 내 고평가된 종목에 대한 비중 축소를 검토하고, 포트폴리오의 안정성 강화를 위해 분산 투자를 재점검하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\" - 연합뉴스TV",
-    "title_ko": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HUnM4LVFON1RVT09CcHlkamstNXA1MjJZUGxDdnBaWmVubW1pRGp3cVVveXFlMHpSeEpCaWdINkZPcTFFM2RqRFkzTnVKWTFvTTBqOWIzbWUzVXU4Z3c4SXdfdDdvNGc?oc=5",
-    "published": "Sun, 29 Nov 2026 07:37:00 GMT",
-    "fetched_at": "2026-11-29 17:13:48",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "부동산",
-      "건설"
-    ],
-    "keywords": [
-      "부동산",
-      "주택시장",
-      "전월세",
-      "경제정책"
-    ],
-    "reason": "대통령이 직접 핵심지 부동산 가격의 상당한 하락을 언급하며 국내 부동산 시장의 약세 추세를 공식적으로 확인했다. 이는 투자 심리에 부정적 영향을 미치고 향후 자산 재분배를 촉진할 수 있다.",
-    "action_point": "국내 부동산 관련 자산 비중 축소 및 신규 투자 신중론을 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "K-beauty’s global boom draws investors — but can the growth last?",
-    "title_ko": "K-뷰티의 글로벌 인기, 투자자들을 끌어들이지만 성장세 지속 가능할까?",
-    "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-    "published": "Sun, 29 Nov 2026 06:00:02 GMT",
-    "fetched_at": "2026-11-29 17:12:58",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "화장품",
-      "소비재",
-      "유통"
-    ],
-    "keywords": [
-      "K-뷰티",
-      "화장품",
-      "글로벌 성장",
-      "투자"
-    ],
-    "reason": "이 기사는 K-뷰티 산업에 대한 글로벌 수요와 투자자들의 관심이 여전히 높음을 시사하며, 관련 기업들의 가치 상승 동력으로 작용할 수 있습니다. 다만, 성장 지속 가능성에 대한 질문은 장기적인 투자 관점에서 기업별 펀더멘털 분석의 중요성을 부각시킵니다.",
-    "action_point": "K-뷰티 관련 국내 상장 기업의 펀더멘털 및 장기적 성장 전략을 면밀히 재평가."
   }
 ]
