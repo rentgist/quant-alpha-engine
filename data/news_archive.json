@@ -2,6 +2,221 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+    "title_ko": "사우디 리야드 파이살리아 타워에 드론 피격, 인명피해 없음",
+    "link": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported.html",
+    "published": "Sun, 06 Dec 2026 16:45:41 GMT",
+    "fetched_at": "2026-12-07 04:41:06",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "사우디",
+      "드론 피격",
+      "지정학적 리스크",
+      "원유"
+    ],
+    "reason": "중동 핵심 국가인 사우디아라비아 수도 중심부 피격으로 지정학적 긴장감이 급고조되며 유가 변동성 확대 및 안전자산 선호 심리가 강화될 것입니다.",
+    "action_point": "원유 및 방산 관련주 비중을 점검하고 안전자산(달러, 금) 보유 비율을 확대하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "부채율 244% 경고등…\"대한민국, 언제든 외환위기 올 수 있는 나라\" - 뉴시스",
+    "title_ko": "부채율 244% 경고등… 대한민국, 언제든 외환위기 올 수 있는 나라",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aT1B6eTM2dFJJMF9sMEJnV1RRSjVTb1k0OTZYZm5BNzFmWlhvbFpoUzExNWVlN05OYTF5NzMtSEExanlKNTJ0OWRBZUF3dXZsU3NTTUxidENBVGdJREtncNIBeEFVX3lxTFBTS1dLMFk4Q2dSaVZQem10Tm5SOVh0eWxFa2IzbnJDeEsyQjZUeDVGd2RTcHFrVERYVGNKTDhOLVlQTmdZTkUxUy1wUzRpUTFRRHQxLWlnZWtOOE83bTE5OGFzM2l6Tml5bjcyWkdPWks4ZW5VWnRvXw?oc=5",
+    "published": "Sun, 06 Dec 2026 15:00:00 GMT",
+    "fetched_at": "2026-12-07 04:41:14",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "부동산",
+      "환율"
+    ],
+    "keywords": [
+      "가계부채",
+      "외환위기",
+      "부채비율",
+      "거시경제"
+    ],
+    "reason": "높은 국가 및 민간 부채 비율은 대외 경제 충격 발생 시 원화 약세와 금융시장 불안을 증폭시키는 구조적 취약성으로 작용합니다.",
+    "action_point": "원화 자산 비중을 점검하고 달러 등 안전자산 분산 투자를 확대하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유",
+    "title_ko": "워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유",
+    "link": "https://www.mk.co.kr/news/world/12227109",
+    "published": "Mon, 07 Dec 2026 04:30:00 +09:00",
+    "fetched_at": "2026-12-07 04:41:20",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "인공지능",
+      "테크"
+    ],
+    "keywords": [
+      "브로드컴",
+      "AI",
+      "엔비디아",
+      "앤트로픽",
+      "반도체 실적"
+    ],
+    "reason": "AI 섹터 전반의 투자심리가 회복된 가운데, 주요 반도체 기업의 실적 발표와 이벤트가 예정되어 있어 기술주 중심의 변동성과 모멘텀이 확대될 전망입니다.",
+    "action_point": "브로드컴 실적 발표 전후로 AI 반도체 관련주 비중을 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "AI is changing the labor market — even if it’s not killing jobs",
+    "title_ko": "AI가 일자리를 없애지는 않더라도 노동 시장을 바꾸고 있다",
+    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "published": "Sun, 06 Dec 2026 15:06:45 GMT",
+    "fetched_at": "2026-12-07 04:41:01",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "소프트웨어",
+      "고용 서비스",
+      "IT 테크"
+    ],
+    "keywords": [
+      "AI",
+      "노동 시장",
+      "고용",
+      "생산성"
+    ],
+    "reason": "AI가 대규모 실업을 유발하진 않았으나 채용 방식과 업무 구조를 변화시키고 있어 관련 소프트웨어 및 생산성 향상 기업의 펀더멘털에 영향을 미치고 있습니다.",
+    "action_point": "AI 수혜가 실질적 생산성증대로 이어지는 엔터프라이즈 소프트웨어 기업 위주로 선별 투자."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "title_ko": "미국 증권거래소, 주 5일·23시간 거래 도입… 상시 주식시장 구축 가속화",
+    "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "published": "Sun, 06 Dec 2026 14:19:33 GMT",
+    "fetched_at": "2026-12-07 04:41:03",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "증권",
+      "거래소",
+      "핀테크"
+    ],
+    "keywords": [
+      "주 23시간 거래",
+      "유동성 경쟁",
+      "나스닥",
+      "뉴욕증권거래소"
+    ],
+    "reason": "글로벌 거래소 간 유동성 확보 경쟁이 심화되면서 야간 거래가 확대되고 있으나, 당장 거시경제 지표나 전반적인 자산 가격에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "title_ko": "제약사부터 난임 클리닉까지, 사이버 공격으로 민감한 환자 데이터가 위험에 노출되다",
+    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+    "published": "Sun, 06 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-07 04:41:08",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "헬스케어",
+      "사이버보안"
+    ],
+    "keywords": [
+      "사이버공격",
+      "헬스케어",
+      "개인정보보호"
+    ],
+    "reason": "의료 및 제약 부문을 타깃으로 한 사이버 공격 증가로 인해 기업의 보안 비용 증가 및 규제 리스크가 확대되고 있습니다.",
+    "action_point": "사이버보안 관련 기술주 비중 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "필리핀 국방장관 “韓무기 구매 넘어 K방산 성장모델 배우고 싶어”",
+    "title_ko": "필리핀 국방장관 “韓무기 구매 넘어 K방산 성장모델 배우고 싶어”",
+    "link": "https://www.mk.co.kr/news/world/12227347",
+    "published": "Sun, 06 Dec 2026 22:58:24 +09:00",
+    "fetched_at": "2026-12-07 04:41:24",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "조선",
+      "철강",
+      "반도체"
+    ],
+    "keywords": [
+      "필리핀 국방장관",
+      "K방산",
+      "무기 수주",
+      "기술 이전",
+      "HD현대"
+    ],
+    "reason": "필리핀의 K방산 무기 도입 확대 및 조선·철강·반도체 등 연관 산업으로의 투자 협력 기대감이 높아지며 관련 기업의 수출 모멘텀이 강화됩니다.",
+    "action_point": "방산 및 국내 대형 조선주 비중 유지 및 추가 수주 모니터링"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "특수본, 추경호 소환 조사 'YTN 매각 부당개입' 의혹",
+    "title_ko": "특수본, 추경호 소환 조사 'YTN 매각 부당개입' 의혹",
+    "link": "https://www.mk.co.kr/news/society/12227344",
+    "published": "Sun, 06 Dec 2026 22:47:37 +09:00",
+    "fetched_at": "2026-12-07 04:41:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "미디어",
+      "통신"
+    ],
+    "keywords": [
+      "특수본",
+      "추경호",
+      "YTN 매각",
+      "부당개입 의혹"
+    ],
+    "reason": "정치적 리스크 및 과거 정책 관련 수사로, 특정 미디어 섹터의 개별 기업 이슈에 국한되며 거시경제 전반에 미치는 영향은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "순대국밥도 1만원이 기본인 시대…직장인 점심, 간편식으로 바뀐다",
+    "title_ko": "순대국밥도 1만원이 기본인 시대…직장인 점심, 간편식으로 바뀐다",
+    "link": "https://www.mk.co.kr/news/business/12227342",
+    "published": "Sun, 06 Dec 2026 21:56:32 +09:00",
+    "fetched_at": "2026-12-07 04:41:30",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "음식료",
+      "유통"
+    ],
+    "keywords": [
+      "간편식",
+      "고물가",
+      "편의점",
+      "외식물가"
+    ],
+    "reason": "고물가 장기화로 외식 부담이 커지면서 편의점과 식품업계의 간편식(HMR) 및 고단백 제품 수요가 급증하고 있다.",
+    "action_point": "편의점 및 가공식품 제조 섹터의 실적 개선주 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
     "title_ko": "오픈AI와 앤스로픽, 암호화 공격 방지 노력 가속화",
     "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
@@ -2625,227 +2840,5 @@
     ],
     "reason": "우크라이나계 미국인 단체들의 FCC 청원 제기로 스타링크 모바일의 주파수 인수 절차가 지연될 수 있으나, 글로벌 매크로 시장이나 광범위한 자산 가격에 미치는 실질적 영향은 미미함.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[경제읽기] ’투자 전설’ 워런 버핏 별세…젠슨황 美의회 출석 - 연합뉴스TV",
-    "title_ko": "[경제읽기] '투자 전설' 워런 버핏 별세…젠슨황 美의회 출석",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sVW9WeHMzLVNRMmRZamdpSWMwc2ZGZDNoRDJaMHM2aklPaFBLQk9OUmpkdzhmUU5jWWlnUC1NWE5jaGJZM0Y2OUZpc1hpV1plM2lTVDJib3NQVXhEUjJoZExFYk1lZ1U?oc=5",
-    "published": "Wed, 02 Dec 2026 04:12:00 GMT",
-    "fetched_at": "2026-12-02 15:20:35",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "반도체"
-    ],
-    "keywords": [
-      "워런 버핏",
-      "젠슨황",
-      "버크셔해서웨이",
-      "미국 의회"
-    ],
-    "reason": "버런 버핏의 별세는 가치투자 철학에 상징적 의미가 있으나 시장 전반의 유동성이나 매크로 지표에 직접적인 타격을 주는 경제적 변수는 아니며, 젠슨황의 의회 출석은 반도체 섹터의 규제 리스크를 점검하는 요인임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "현대차그룹, 한·미 경제협력 공로…‘비즈니스 얼라이언스 어워드’ 수상 - 매일일보",
-    "title_ko": "현대차그룹, 한·미 경제협력 공로…‘비즈니스 얼라이언스 어워드’ 수상",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YeU9PSWFxZTRDblM1RjZHU2dLMnh0b2pzS1hrNUlqcmlIdnoycFVNZmdwUEIzMkpSM0NPaFRqOXV1RDU0bTVPaVB4b1RDeWh2WUZUdF8zSDhFMElTbFRZUE5DNDU?oc=5",
-    "published": "Wed, 02 Dec 2026 04:24:12 GMT",
-    "fetched_at": "2026-12-02 15:20:41",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "자동차",
-      "방산/조선"
-    ],
-    "keywords": [
-      "현대차",
-      "한미경제협력",
-      "비즈니스얼라이언스어워드"
-    ],
-    "reason": "한미 양국 간 경제동맹 강화 및 대외 신인도 제고는 현대차그룹의 미국 시장 내 입지와 브랜드 가치에 긍정적으로 작용합니다.",
-    "action_point": "자동차 섹터 보유 유지 및 대미 수출주 모니터링"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "국힘 박수영 “국채 5조 추가 상환도 12월 것을 내년으로 미룬 것”",
-    "title_ko": "국힘 박수영 “국채 5조 추가 상환도 12월 것을 내년으로 미룬 것”",
-    "link": "https://www.mk.co.kr/news/economy/12224003",
-    "published": "Wed, 02 Dec 2026 15:16:29 +09:00",
-    "fetched_at": "2026-12-02 15:20:49",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "채권",
-      "국내증시"
-    ],
-    "keywords": [
-      "국채 상환",
-      "예산안",
-      "국가채무"
-    ],
-    "reason": "국채 추가 상환이 실질적인 재정 건전성 개선이라기보다 시기 조정에 불과해 국채 시장과 금리에 미치는 실질적 충격은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "QAI, 한국생명공학연구원과 바이오 분야 양자 알고리즘 실증",
-    "title_ko": "QAI, 한국생명공학연구원과 바이오 분야 양자 알고리즘 실증",
-    "link": "https://www.mk.co.kr/news/it/12224000",
-    "published": "Wed, 02 Dec 2026 15:12:38 +09:00",
-    "fetched_at": "2026-12-02 15:20:52",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "바이오",
-      "양자컴퓨팅",
-      "인공지능"
-    ],
-    "keywords": [
-      "QAI",
-      "양자 알고리즘",
-      "한국생명공학연구원",
-      "유전자 네트워크"
-    ],
-    "reason": "양자컴퓨팅 기술이 바이오 R&D에 실증 적용되면서 관련 기술 상용화 기대감이 높아지고 있으나 단기 매크로 영향력은 제한적이다.",
-    "action_point": "국내 양자컴퓨팅 및 바이오 AI 관련주 모니터링"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "\"전쟁 막으려면 요구 받아들여라\"...이란, 트럼프에 최후통첩 [자막뉴스] - YTN",
-    "title_ko": "전쟁 막으려면 요구 받아들여라\"...이란, 트럼프에 최후통첩 [자막뉴스] - YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XZ0pEUGJVTTQ4cGN6T1VwWVhIaGt3ZEVMamFmd2VKN2pKY3lGZkdEbzdicW84akc5bmlxekVtc3FHRDhjc1prdUh4VWs0ZVM4YlRXZW5qTmtWUEFGYXc?oc=5",
-    "published": "Tue, 01 Dec 2026 07:12:00 GMT",
-    "fetched_at": "2026-12-01 17:10:14",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방산",
-      "해운",
-      "항공"
-    ],
-    "keywords": [
-      "이란",
-      "미국",
-      "지정학적 리스크",
-      "유가",
-      "중동"
-    ],
-    "reason": "이란의 대미 최후통첩은 중동 지역의 지정학적 긴장을 최고조로 끌어올리며 군사적 충돌 가능성을 높입니다. 이는 국제 유가 급등으로 이어져 글로벌 인플레이션 압력을 가중시키고 전반적인 위험자산 회피 심리를 자극할 수 있습니다.",
-    "action_point": "지정학적 리스크 확대 및 유가 급등 가능성에 대비하여 안전자산(달러, 금) 및 에너지/방산 관련 자산 비중 확대를 검토하십시오."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "title_ko": "중국, 휴머노이드 로봇 및 관련 기술 수출 제한",
-    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "published": "Tue, 01 Dec 2026 02:56:04 GMT",
-    "fetched_at": "2026-12-01 17:08:11",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "로봇 산업",
-      "인공지능(AI)",
-      "반도체",
-      "첨단 제조업"
-    ],
-    "keywords": [
-      "중국",
-      "수출 규제",
-      "휴머노이드 로봇",
-      "첨단 기술",
-      "기술 패권",
-      "공급망"
-    ],
-    "reason": "중국의 첨단 기술 수출 제한 조치는 기술 패권 경쟁 심화를 나타내며, 글로벌 로봇 및 AI 관련 산업의 공급망 재편을 가속화할 것입니다. 이는 관련 섹터 기업들의 생산 및 판매 전략에 중대한 영향을 미칠 수 있습니다.",
-    "action_point": "포트폴리오 내 로봇 및 AI 관련 기업 중 중국 의존도가 높은 기업 비중을 축소하고, 비중국 대안 기술 보유 기업으로의 전환을 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-    "title_ko": "중국, 해외 투자 기업 통제 강화 및 기업들의 해외 진출 신중론 확산",
-    "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-    "published": "Tue, 01 Dec 2026 05:07:54 GMT",
-    "fetched_at": "2026-12-01 17:08:43",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "기술",
-      "금융",
-      "글로벌 M&A",
-      "해외 부동산"
-    ],
-    "keywords": [
-      "중국",
-      "해외투자",
-      "자본통제",
-      "기술유출",
-      "자본유출"
-    ],
-    "reason": "중국 정부의 해외 투자 통제 강화는 글로벌 자본 흐름을 위축시키고, 중국 기업의 해외 기술 인수 및 M&A를 제한하여 특정 산업의 성장 동력을 둔화시킬 수 있습니다. 이는 지정학적 리스크와 디커플링(탈동조화) 추세를 심화시킬 수 있습니다.",
-    "action_point": "중국 자본 유입에 의존하는 글로벌 M&A 및 기술 이전 관련 기업에 대한 투자 비중을 축소 검토하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "한국 경제, 금리 인상보다 무서운 게 오고 있다 - 조선일보",
-    "title_ko": "한국 경제, 금리 인상보다 무서운 게 오고 있다",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdkRzVjRTdpR2l0Sm83VkhyN0psWmRaS1UtdTB0VkRhR3I3RnhGYlp2allnVVBSRlY1ZzBJRUFlb2p1MmttTEMyMHp2ckZsdjIyUzctQzV0RlNUcUxyMFVOemc4UThham5ydmdrWXNRVjFVZlNEemRXWGlsRW5YZA?oc=5",
-    "published": "Mon, 30 Nov 2026 20:33:39 GMT",
-    "fetched_at": "2026-12-01 17:09:34",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "건설",
-      "소비재",
-      "부동산"
-    ],
-    "keywords": [
-      "한국 경제",
-      "경기 침체",
-      "경제 위기",
-      "금리 인상"
-    ],
-    "reason": "이 기사는 단순히 금리 인상에 그치지 않는 한국 경제의 더 큰 하방 위험을 경고하며, 전반적인 경기 침체 가능성과 불확실성 확대를 시사합니다. 이는 소비 및 투자 심리 위축을 야기할 수 있습니다.",
-    "action_point": "국내 경기민감주 비중 축소 및 방어적 자산(예: 달러 자산, 필수 소비재) 보유 확대를 검토하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 김정은 탑승 추정 차량, 베이징 북한대사관 방향으로 이동 〈연합뉴스〉 - MBC 뉴스",
-    "title_ko": "[속보] 김정은 탑승 추정 차량, 베이징 북한대사관 방향으로 이동 〈연합뉴스〉 - MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FVWlpTW00SFV5RXZ5SEJXWlRfVmhmTXcwY3BicVp5NmdzZEpSSGt4UjBaZjVsLXU4WTdOWnFZWXNQRG5pcEg2cklZWGlIYVJYUXRhSDNUVGZzcmk0dFBfd1ViOFJHSVM1UmhiNm1kc1IwSHZh0gF0QVVfeXFMT3NpU3haYWZRN05RUFplSm81UjVpWm5hc0dtLVdQVXU3b05keEFjM0lQUFQwVG9fWEVmbzloN0xaNFVJNHIwRC1xdmVDWUhQTlFtRlFEYkJaendRV2hzZWNuNlc1NU82bVlZeHdlZkxNRXBYbUY?oc=5",
-    "published": "Tue, 01 Dec 2026 05:58:31 GMT",
-    "fetched_at": "2026-12-01 17:09:44",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "외국인 투자 심리",
-      "건설",
-      "여행/관광"
-    ],
-    "keywords": [
-      "김정은",
-      "북한",
-      "베이징",
-      "외교",
-      "지정학",
-      "남북 관계"
-    ],
-    "reason": "김정은 위원장의 베이징 방문 추정은 북한의 대외 정책 변화 가능성과 북중 외교 움직임을 시사하며, 이는 한반도 지정학적 리스크와 역내 외교 관계에 영향을 미쳐 시장 불확실성을 증대시킬 수 있습니다.",
-    "action_point": "북한 관련 지정학적 리스크 변화에 따른 국내 금융시장 변동성 확대 가능성에 대비하여 포트폴리오 내 관련 자산군 비중 조정을 검토하라."
   }
 ]
