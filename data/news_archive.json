@@ -1,5 +1,125 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+    "title_ko": "연준 금리 결정과 1,190억 달러 규모 국채 입찰을 앞두고 미 국채 금리 보합세 유지",
+    "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+    "published": "Mon, 07 Dec 2026 09:54:29 GMT",
+    "fetched_at": "2026-12-07 19:45:32",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "채권",
+      "금융",
+      "부동산"
+    ],
+    "keywords": [
+      "미 국채 금리",
+      "연방준비제도",
+      "국채 입찰",
+      "기준금리"
+    ],
+    "reason": "연준의 올해 마지막 금리 결정과 대규모 국채 입찰을 앞두고 시장 경계감이 유입되며 금리가 관망세를 보이고 있다.",
+    "action_point": "연준의 금리 결정 결과와 국채 입찰 수요를 확인한 후 채권 듀레이션 전략을 재정비하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+    "title_ko": "CIA 국장, \"푸틴, 올겨울 우크라이나 전쟁 끝낼 가능성 낮아\"… 젤렌스키는 미국에 전략 재고 촉구",
+    "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+    "published": "Mon, 07 Dec 2026 09:54:25 GMT",
+    "fetched_at": "2026-12-07 19:45:27",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "CIA",
+      "우크라이나 전쟁",
+      "푸틴",
+      "젤렌스키",
+      "지정학적 리스크"
+    ],
+    "reason": "우크라이나 전쟁의 장기화 가능성이 재확인되면서 유럽 지정학적 리스크가 지속되고 있으나, 이미 시장에 상당 부분 선반영된 사안으로 매크로 경제 전반에 미치는 충격은 제한적입니다.",
+    "action_point": "방산 및 에너지 섹터의 지정학적 프리미엄 유지 여부를 점검하고 기존 포트폴리오를 유지하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\" - AI타임스",
+    "title_ko": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16QW45ZDdJc2ZHNHB2dDcwU2R0Tm8xckNJS3VzdTlsbVdOX1Vuc0l2dThGV05DNjBaZkJSbDhXTWdyUXI5QndlZ0ZEbVlyRkJoSGYzUnU0SDdHNERZTGFRa3FNWFNyaUQtd3c?oc=5",
+    "published": "Mon, 07 Dec 2026 08:55:00 GMT",
+    "fetched_at": "2026-12-07 19:45:41",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "소프트웨어",
+      "인공지능",
+      "서비스업"
+    ],
+    "keywords": [
+      "AI",
+      "집사 경제",
+      "분배",
+      "구글"
+    ],
+    "reason": "AI 기술 발전이 경제 구조와 사회적 분배 시스템의 변화를 야기할 가능성을 시사하나, 단기적인 금융 시장이나 자산 가격에 미치는 직접적 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "한-오만 경제협력 10년 만에 재가동…에너지·물류 협력 넓힌다 - 전기신문",
+    "title_ko": "한-오만 경제협력 10년 만에 재가동…에너지·물류 협력 넓힌다",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WdGo3VGZSX0h4ZmJiN3ZVbUhxcG9MMGJHa1VkTnBuTTJ3Mnk3akF3aUNCcUJKLXp2cW9rR3E4eERMVm52OC11Q0RvMHlhczBMNng0QUdYeEM2QWtiaE5FdGxGY0tPYk80cDdBRtIBcEFVX3lxTE9QQzFIOGlSNkJubFJjODY5dmhaZk5WWnVJQ1RtVEczV3dFazg2X1MyTFp6X1ppUnB0LWU2Q3JGNHFRd1d5aDllZzZLVElNNG40VDhzMWpSZ01MWmExeGl6MU10bzdaMTlwUkp6VUFRUE8?oc=5",
+    "published": "Mon, 07 Dec 2026 07:00:00 GMT",
+    "fetched_at": "2026-12-07 19:45:49",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "물류",
+      "건설"
+    ],
+    "keywords": [
+      "한-오만",
+      "경제협력",
+      "에너지",
+      "물류"
+    ],
+    "reason": "중동 국가와의 에너지 및 물류 협력 강화는 관련 인프라 및 에너지 관련 기업들의 수주 모멘텀에 긍정적으로 작용합니다.",
+    "action_point": "중동 인프라 및 에너지 관련 수혜주의 수주 모멘텀을 주시하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+    "title_ko": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+    "link": "https://www.mk.co.kr/news/economy/12228174",
+    "published": "Mon, 07 Dec 2026 19:23:22 +09:00",
+    "fetched_at": "2026-12-07 19:46:06",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "보안"
+    ],
+    "keywords": [
+      "산업은행",
+      "해킹",
+      "개인정보유출",
+      "금융보안"
+    ],
+    "reason": "국책은행의 대규모 개인정보 유출 사고는 금융권 전반의 보안 신뢰도를 하락시키고 보안 솔루션 관련 규제 강화 및 비용 증가로 이어질 수 있습니다.",
+    "action_point": "금융주 비중 일시 축소 및 사이버 보안 관련주 수혜 여부 주시"
+  },
+  {
     "source": "CNBC_Finance",
     "market": "US",
     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -2726,121 +2846,5 @@
     ],
     "reason": "AI 랩과 서비스 기업 간의 비용 최적화 갈등이 오히려 비용 효율적인 인도 IT 기업들에게 수혜로 작용할 수 있음.",
     "action_point": "인도 IT 서비스 및 소프트웨어 섹터에 대한 저가 매수 기회 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Walmart picks former BlackRock Asia head to lead its Indian ecommerce company",
-    "title_ko": "월마트, 인도 자회사 이커머스 수장에 전 블랙록 아시아 대표 선임",
-    "link": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html",
-    "published": "Thu, 03 Dec 2026 08:24:59 GMT",
-    "fetched_at": "2026-12-03 17:29:23",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "유통",
-      "이커머스"
-    ],
-    "keywords": [
-      "월마트",
-      "인도",
-      "이커머스",
-      "블랙록"
-    ],
-    "reason": "월마트가 인도 이커머스 시장 경쟁력 강화를 위해 리더십을 교체했으나 글로벌 매크로 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 中 외교부 \"김정은 국빈방문 종료\" - 한국경제",
-    "title_ko": "[속보] 中 외교부 \"김정은 국빈방문 종료\"",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRmRFN0kxVGhfaEM2WHFSV0hWak5WaDRQUU1XTnFxS3h2S21jZXVWTmQycWNnTEVWaUZLeTJLYmpqZTM4aG5DaHQxTlkwWWhucU5ucmxJRmNXQQ?oc=5",
-    "published": "Thu, 03 Dec 2026 07:14:12 GMT",
-    "fetched_at": "2026-12-03 17:29:25",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "국내증시"
-    ],
-    "keywords": [
-      "김정은",
-      "중국",
-      "외교부",
-      "방중"
-    ],
-    "reason": "북중 정상회담 관련 통상적인 외교적 일정 종료 보도로, 금융시장 및 매크로 변수에 직접적인 충격을 주지 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "경제·산업계, AI로봇 공공보급 예산 확정 환영…\"피지컬 AI 강국 도약\" - 매일일보",
-    "title_ko": "경제·산업계, AI로봇 공공보급 예산 확정 환영…피지컬 AI 강국 도약",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04bzI3aVUwYmN6LXVjSGJBRTJiamp1QnQ0X3FCR09oSW5TZlRQMTU3ZF9SQWtGWU9FUlVJUi1jVVlCTTNnaXdJRDBXNU5oenk4NlExUmozejcwX0JCYmNCaDdXZnI?oc=5",
-    "published": "Thu, 03 Dec 2026 07:27:37 GMT",
-    "fetched_at": "2026-12-03 17:29:33",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "로봇",
-      "인공지능",
-      "방산/기계"
-    ],
-    "keywords": [
-      "AI로봇",
-      "공공보급",
-      "피지컬AI",
-      "예산확정"
-    ],
-    "reason": "AI 로봇의 공공 부문 보급 예산 확정으로 관련 국내 로봇 및 AI 소프트웨어 기업들의 실적 성장이 기대됨.",
-    "action_point": "국내 로봇 및 AI 관련주 수혜 강도 점검 및 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "어린이집 급식비 지원 신설",
-    "title_ko": "어린이집 급식비 지원 신설",
-    "link": "https://www.mk.co.kr/news/economy/12225393",
-    "published": "Thu, 03 Dec 2026 17:28:44 +09:00",
-    "fetched_at": "2026-12-03 17:29:44",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "교육",
-      "음식료",
-      "정책/정부예산"
-    ],
-    "keywords": [
-      "어린이집",
-      "급식비",
-      "교육부 예산"
-    ],
-    "reason": "정부 예산 증액 중 유아 식음료 및 관련 보육 인프라에 대한 직접 지원이 신설되어 관련 섹터의 소폭 수혜가 예상되나 매크로 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "'명품백 받고 매관매직'… 김건희, 징역 5년 확정",
-    "title_ko": "'명품백 받고 매관매직'… 김건희, 징역 5년 확정",
-    "link": "https://www.mk.co.kr/news/society/12225394",
-    "published": "Thu, 03 Dec 2026 17:28:44 +09:00",
-    "fetched_at": "2026-12-03 17:29:46",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "국내증시"
-    ],
-    "keywords": [
-      "김건희",
-      "매관매직",
-      "징역 5년",
-      "대법원 확정"
-    ],
-    "reason": "정치적 불확실성 해소 요인이 될 수 있으나, 거시경제 및 금융시장 전반에 미치는 직접적인 실물 경제적 파급 효과는 제한적이다.",
-    "action_point": "해당 없음"
   }
 ]
