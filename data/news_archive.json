@@ -1,5 +1,240 @@
 [
   {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "title_ko": "중국의 3조 달러 승계 시험대, 베이징의 '공동부유' 정책과 맞닥뜨리다",
+    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "published": "Mon, 07 Dec 2026 00:52:54 GMT",
+    "fetched_at": "2026-12-07 10:37:08",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "중국 주식",
+      "프라이빗 뱅킹",
+      "글로벌 자산관리"
+    ],
+    "keywords": [
+      "공동부유",
+      "부의 승계",
+      "중국 기업가",
+      "자본 유출"
+    ],
+    "reason": "중국 창업 세대의 대규모 부의 이전 과정에서 '공동부유' 기조와 맞물려 자산 동결 및 민간 경제 위축 우려가 커지며 중화권 증시에 부담으로 작용합니다.",
+    "action_point": "중국 및 홍콩 자산의 비중을 축소하고 지정학적 리스크 분산을 검토하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates",
+    "title_ko": "연준 금리 결정 대기 속 기술주 거래 주시하며 나스닥 선물 상승",
+    "link": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+    "published": "Mon, 07 Dec 2026 00:35:00 GMT",
+    "fetched_at": "2026-12-07 10:37:11",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "기술주",
+      "금융"
+    ],
+    "keywords": [
+      "나스닥 선물",
+      "연방준비제도",
+      "금리",
+      "기술주"
+    ],
+    "reason": "장기 금리 경로에 대한 연준의 신호 대기 속에서 기술주 중심의 시장 변동성이 예상됨.",
+    "action_point": "연준의 금리 전망 발표 전까지 대형 기술주 신규 매수를 자제하고 리스크 관리에 집중."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "title_ko": "젠슨 황과 엔비디아의 범죄 혐의 증거는 아직 없으나 조사는 계속된다고 토드 블랑슈 법무차관이 밝혀",
+    "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "published": "Sun, 06 Dec 2026 20:23:06 GMT",
+    "fetched_at": "2026-12-07 10:37:17",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "엔비디아",
+      "젠슨 황",
+      "법무부",
+      "반독점조사"
+    ],
+    "reason": "엔비디아를 향한 규제 당국의 조사가 지속되고 있으나 현 단계에서 구체적인 범죄 혐의가 발견되지 않아 단기적으로 섹터 내 변동성은 제한적일 것입니다.",
+    "action_point": "엔비디아 및 관련 반도체 섹터 보유 물량을 유지하며 규제 리스크 모니터링을 지속하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\" - 연합뉴스",
+    "title_ko": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NXJta2dSOGtHejFaMVpWVnF3d0g1MWxzNERBTU1Sdk5EWkJRYjRXLTlaSXlQQ1hCa1dzRF9GZkpXYkhoQ1U5U0tMREU4X01WWXdJV2NwemJESnPSAWBBVV95cUxNdi1rU182N3V5VmptMWtJOHhIZGVnY1YxTVgzTzlmLVJEOUppb292M3pBTkNnT2pSd0c5LUNEMUNPX18wTEo0Mnp4S2tMVXBUZXB3ODlXQ0xRZGlLNjJZUWw?oc=5",
+    "published": "Mon, 07 Dec 2026 01:00:12 GMT",
+    "fetched_at": "2026-12-07 10:37:25",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT/전자",
+      "종합경기"
+    ],
+    "keywords": [
+      "한국경제연구원",
+      "경제성장률",
+      "반도체 의존도",
+      "내수 부진"
+    ],
+    "reason": "국내 경제 성장이 반도체 섹터에 극단적으로 편중되어 있음을 시사하며, 반도체 사이클 둔화 시 전체 경제 및 내수 침체 위험이 큼.",
+    "action_point": "반도체 대형주 중심의 투자 비중을 유지하되 내수 소비재 및 비IT 섹터의 실적 둔화 리스크에 대비하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "한경연, “내년 경제성장률 3.9% 전망…반도체 가격 둔화 대응해야” - 경향신문",
+    "title_ko": "한경연, 내년 경제성장률 3.9% 전망…반도체 가격 둔화 대응해야",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PbG85TVlXbzRVNExTa25feUxMZWZmWDlJQzJZTEp0WjMzcm5ZSDBSeEJDWFIzbmxlRDBucXo0bUdMMnVjd2QxLVJ0UlBzUE9BNEgyYkczTGs5d9IBX0FVX3lxTE1sU3BxVVFOSHBiU1lJT3FrRnJDUXRsc2pBNlZlZjdJdVZvVV9RSjZiQXg4RU9tZVpNcWdPU1p0X0VEelBVWTd2Zjd5NEVReldOZjNHNU1ldk1mM3N1X1lN?oc=5",
+    "published": "Mon, 07 Dec 2026 01:00:00 GMT",
+    "fetched_at": "2026-12-07 10:37:29",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT/가전"
+    ],
+    "keywords": [
+      "경제성장률",
+      "반도체 가격",
+      "한경연"
+    ],
+    "reason": "내년 성장률 회복 전망에도 불구하고 주력 수출품인 반도체 가격 둔화 우려가 제기되면서 관련 섹터의 실적 변동성이 확대될 수 있음.",
+    "action_point": "반도체 섹터의 실적 추정치 변화를 모니터링하며 비중 조절을 검토하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "LG엔솔, 사이버 공격에 전 세계 생산시설 ‘셧다운’…재개 시점 미정",
+    "title_ko": "LG엔솔, 사이버 공격에 전 세계 생산시설 '셧다운'…재개 시점 미정",
+    "link": "https://www.mk.co.kr/news/it/12227521",
+    "published": "Mon, 07 Dec 2026 10:27:33 +09:00",
+    "fetched_at": "2026-12-07 10:37:41",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "이차전지",
+      "전기차",
+      "사이버보안"
+    ],
+    "keywords": [
+      "LG에너지솔루션",
+      "사이버공격",
+      "생산중단",
+      "셧다운"
+    ],
+    "reason": "글로벌 배터리 선도 기업의 전면 생산 중단은 단기 실적 타격뿐만 아니라 글로벌 공급망 차질 우려를 증폭시켜 관련 섹터 투자 심리에 악영향을 미칩니다.",
+    "action_point": "LG에너지솔루션 및 밸류체인 관련주 단기 비중 축소 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+    "title_ko": "사이버 공격으로 베인캐피탈 지원 소프트웨어 기업 WHI의 상장 계획 차질",
+    "link": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+    "published": "Mon, 07 Dec 2026 01:06:48 GMT",
+    "fetched_at": "2026-12-07 10:37:14",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "소프트웨어",
+      "사이버보안",
+      "IPO 시장"
+    ],
+    "keywords": [
+      "사이버공격",
+      "WHI Holdings",
+      "IPO",
+      "베인캐피탈"
+    ],
+    "reason": "개별 기업의 보안 사고로 인한 IPO 일정 연기 이슈로, 전체 거시경제나 글로벌 증시에 미치는 직접적 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+    "title_ko": "미군 당국, 중동에서 발생한 미 F-16기 추락 사고가 다른 미 군용기의 '표적 오인' 때문이라고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+    "published": "Sun, 06 Dec 2026 21:12:27 GMT",
+    "fetched_at": "2026-12-07 10:37:19",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "F-16",
+      "중동",
+      "미국 국방부",
+      "친우군 간 오인사격"
+    ],
+    "reason": "중동 지역 내 군사적 긴장과 작전상 리스크를 부각시키나, 글로벌 거시경제나 금융시장에 미치는 직접적 충격은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "‘성분’서 ‘기술’로 진화하는 K뷰티…CJ온스타일, 뷰티테크 키운다",
+    "title_ko": "성분에서 기술로 진화하는 K뷰티…CJ온스타일, 뷰티테크 키운다",
+    "link": "https://www.mk.co.kr/news/business/12227525",
+    "published": "Mon, 07 Dec 2026 10:34:39 +09:00",
+    "fetched_at": "2026-12-07 10:37:36",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "화장품",
+      "유통",
+      "벤처캐피털/스타트업"
+    ],
+    "keywords": [
+      "K뷰티",
+      "뷰티테크",
+      "CJ온스타일",
+      "연구개발"
+    ],
+    "reason": "K뷰티의 경쟁력이 단순 성분을 넘어 기술력 중심으로 고도화되면서 관련 벤처 및 유통 플랫폼의 신성장 동력이 확보되고 있습니다.",
+    "action_point": "K뷰티 섹터 내 독자적 기술력을 보유한 중소형주 및 관련 벤처 투자 포트폴리오를 선별적으로 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "하원의원 50% 넘게 늘리는 인도…野 “모디 장기집권 꼼수”",
+    "title_ko": "하원의원 50% 넘게 늘리는 인도…야권 \"모디 장기집권 꼼수\"",
+    "link": "https://www.mk.co.kr/news/world/12227522",
+    "published": "Mon, 07 Dec 2026 10:27:44 +09:00",
+    "fetched_at": "2026-12-07 10:37:39",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "인도 주식",
+      "이머징 마켓"
+    ],
+    "keywords": [
+      "인도",
+      "모디",
+      "하원 의석수",
+      "선거구 개편",
+      "장기집권"
+    ],
+    "reason": "인도의 정치적 구조 개편과 야권 반발은 단기적으로 인도 국내 정치 불확실성을 높이나, 거시 경제 정책 방향성에 미치는 직접적 충격은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
@@ -2606,239 +2841,6 @@
       "대법원 확정"
     ],
     "reason": "정치적 불확실성 해소 요인이 될 수 있으나, 거시경제 및 금융시장 전반에 미치는 직접적인 실물 경제적 파급 효과는 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "title_ko": "투자계의 거물 억만장자 워런 버핏, 96세로 별세",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "published": "Wed, 02 Dec 2026 01:10:27 GMT",
-    "fetched_at": "2026-12-02 15:20:12",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "지주사",
-      "전체 자본시장"
-    ],
-    "keywords": [
-      "워런 버핏",
-      "버크셔 해서웨이",
-      "가치투자"
-    ],
-    "reason": "현대 가치투자의 거목인 워런 버핏의 부재는 버크셔 해서웨이의 향후 자본 배분 전략에 변화를 줄 수 있으나, 단기적인 글로벌 거시경제나 유동성 흐름에 미치는 직접적인 충격은 제한적이다.",
-    "action_point": "버크셔 해서웨이의 후계 구도 및 향후 현금 보유 전략 변화 모니터링 외 당장 포트폴리오 조정은 해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "title_ko": "미 하원의원, 젠슨 황 엔비디아 CEO의 반도체 수출 통제 및 국가 안보 관련 '고의적 눈감기' 지적",
-    "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-    "published": "Wed, 02 Dec 2026 03:32:08 GMT",
-    "fetched_at": "2026-12-02 15:20:19",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "테크",
-      "방산/안보"
-    ],
-    "keywords": [
-      "엔비디아",
-      "수출통제",
-      "미국 의회",
-      "반도체 규제"
-    ],
-    "reason": "미 의회의 엔비디아 대중국 수출 통제 위반 여부 조사는 빅테크 전반에 대한 규제 리스크를 높이고 지정학적 불확실성을 확대하여 반도체 섹터의 투자 심리에 악영향을 미칩니다.",
-    "action_point": "빅테크 및 반도체 섹터의 규제 리스크 모니터링 강화 및 변동성 대비 비중 조절 검토."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI 붐 꺼지면 세계 경제 휘청 - https://www.yonhapmidas.com/",
-    "title_ko": "AI 붐 꺼지면 세계 경제 휘청",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EY1VFT1VQS0J2ZDEzMXMxcDF6SHZsVkp6ZjV5ejhsVC1aM01WbXVpbzVZbGNtSTloanlseWtMUHRtcWtacW41bmRTbkZ0LW00V2xibUpzaVNiV3lKS3pQOVBaTTIzWVQyRDJqb2tB?oc=5",
-    "published": "Wed, 02 Dec 2026 05:37:26 GMT",
-    "fetched_at": "2026-12-02 15:20:37",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "테크",
-      "금융"
-    ],
-    "keywords": [
-      "AI 붐",
-      "세계 경제",
-      "거품 경고"
-    ],
-    "reason": "AI 산업의 성장 둔화나 거품 붕괴가 현실화될 경우, 테크 섹터뿐만 아니라 글로벌 경제 전반에 큰 충격을 줄 수 있음을 경고하는 내용입니다.",
-    "action_point": "빅테크 및 AI 관련 주식의 밸류에이션 점검 및 포트폴리오 리스크 관리 강화"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-    "title_ko": "워런 버핏의 일본 투자, 200억 달러의 대성공으로 귀결되다",
-    "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
-    "published": "Wed, 02 Dec 2026 04:21:06 GMT",
-    "fetched_at": "2026-12-02 15:20:17",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "상사/유통",
-      "일본 주식"
-    ],
-    "keywords": [
-      "워런 버핏",
-      "버크셔 해서웨이",
-      "일본 종합상사"
-    ],
-    "reason": "버크셔 해서웨이의 일본 5대 상사 투자 대성공은 글로벌 자본의 일본 가치주 및 주주환원 확대 기업에 대한 긍정적 시각을 재확인시켰습니다.",
-    "action_point": "일본 5대 상사 및 주주환원율이 높은 저평가 일본 우량주에 대한 비중 유지 또는 선별적 관심 지속"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "title_ko": "호주 3분기 GDP 성장률 1.9%로 1년여 만에 최저치 기록, 예상치 하회",
-    "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-    "published": "Wed, 02 Dec 2026 01:15:17 GMT",
-    "fetched_at": "2026-12-02 15:20:24",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "환율",
-      "채권",
-      "글로벌 증시"
-    ],
-    "keywords": [
-      "호주 경제성장률",
-      "기준금리",
-      "인플레이션",
-      "통화정책"
-    ],
-    "reason": "예상보다 부진한 호주 경제성장률로 인해 중앙은행의 추가 긴축 압박이 완화되어 금리 동결 또는 인하 기대감이 자극됨.",
-    "action_point": "오세아니아 지역 통화 매도 및 호주 국채 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-    "title_ko": "상원 은행위원장, 엔비디아 관련 증언 거부한 루트닉에 대한 강제 구인 준비",
-    "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-    "published": "Wed, 02 Dec 2026 04:20:11 GMT",
-    "fetched_at": "2026-12-02 15:20:31",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "엔비디아",
-      "루트닉",
-      "상원 은행위원회",
-      "반독점"
-    ],
-    "reason": "정치권의 빅테크 및 반도체 섹터에 대한 압박이 심화되며 규제 리스크가 부각되고 있습니다.",
-    "action_point": "엔비디아 및 관련 대형 기술주의 단기 변동성 확대에 따른 리스크 관리 강화"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-    "title_ko": "설문조사 결과, Z세대는 투자보다 스포츠 베팅에 더 많이 참여하는 것으로 나타나",
-    "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-    "published": "Tue, 01 Dec 2026 17:09:44 GMT",
-    "fetched_at": "2026-12-02 15:20:14",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "증권",
-      "엔터테인먼트/도박"
-    ],
-    "keywords": [
-      "Z세대",
-      "스포츠 베팅",
-      "투자",
-      "금융 트렌드"
-    ],
-    "reason": "젊은 세대의 자본이 전통적 금융시장 대신 스포츠 베팅 등으로 분산될 수 있음을 시사하는 구조적 트렌드이나 단기 매크로 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-    "title_ko": "S&P 500 선물 하락세, 증시의 12월 강세 출발 이후",
-    "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-    "published": "Wed, 02 Dec 2026 05:10:11 GMT",
-    "fetched_at": "2026-12-02 15:20:22",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "인공지능",
-      "대형주"
-    ],
-    "keywords": [
-      "S&P 500",
-      "AI 주식",
-      "증시 선물"
-    ],
-    "reason": "12월 증시가 AI 관련 주도하에 상승 출발한 이후, 차익 실현 매물과 함께 선물 지수가 소폭 조정을 받는 국면입니다.",
-    "action_point": "단기 변동성 확대에 대비하며 AI 섹터의 모멘텀 지속 여부를 주시하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "title_ko": "엔비디아 젠슨 황, 앨리스 황이 중국 스파이라는 사실을 믿지 않는다고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-    "published": "Wed, 02 Dec 2026 04:12:42 GMT",
-    "fetched_at": "2026-12-02 15:20:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "기술",
-      "반도체"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "미중 갈등",
-      "지정학"
-    ],
-    "reason": "엔비디아 CEO의 미 하원 청문회 관련 발언으로 지정학적 노출이 부각되었으나 실적이나 펀더멘털에 직접적 타격은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-    "title_ko": "머스크의 스타링크 모바일 주파수 인수 추진, 우크라이나계 미국인들의 반대에 직면",
-    "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-    "published": "Tue, 01 Dec 2026 23:14:34 GMT",
-    "fetched_at": "2026-12-02 15:20:29",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "통신",
-      "우주항공"
-    ],
-    "keywords": [
-      "일론 머스크",
-      "스타링크",
-      "FCC",
-      "주파수",
-      "우크라이나"
-    ],
-    "reason": "우크라이나계 미국인 단체들의 FCC 청원 제기로 스타링크 모바일의 주파수 인수 절차가 지연될 수 있으나, 글로벌 매크로 시장이나 광범위한 자산 가격에 미치는 실질적 영향은 미미함.",
     "action_point": "해당 없음"
   }
 ]
