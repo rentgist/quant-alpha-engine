@@ -1,5 +1,432 @@
 [
   {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "‘운명의 수요일’ 엔비디아에 FOMC... 브로드컴까지",
+    "title_ko": "‘운명의 수요일’ 엔비디아 실적 보고서·FOMC 회의·브로드컴 실적 발표 겹쳐",
+    "link": "https://www.mk.co.kr/news/business/12228491",
+    "published": "Tue, 08 Dec 2026 08:56:22 +09:00",
+    "fetched_at": "2026-12-08 09:13:11",
+    "sentiment": "중립",
+    "importance": 5,
+    "sectors": [
+      "반도체",
+      "빅테크",
+      "금융"
+    ],
+    "keywords": [
+      "FOMC",
+      "엔비디아",
+      "브로드컴",
+      "금리",
+      "실적"
+    ],
+    "reason": "통화정책 방향을 결정할 FOMC와 글로벌 AI 반도체 대장주의 실적 및 보고서가 동시에 발표되면서 시장 변동성이 극대화될 시점입니다.",
+    "action_point": "실적 발표와 FOMC 결과 확인 전까지 신규 매수를 자제하고 현금 비중을 유지하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "title_ko": "연준의 다가오는 금리 인상은 쉬운 부분에 불과하며, 그 이후가 더 어려울 것이다",
+    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+    "published": "Mon, 07 Dec 2026 20:42:19 GMT",
+    "fetched_at": "2026-12-08 09:12:18",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "부동산",
+      "채권"
+    ],
+    "keywords": [
+      "연준",
+      "금리 인상",
+      "통화 정책",
+      "매크로"
+    ],
+    "reason": "단순 금리 인상보다 향후 지속적인 긴축 유지 및 유동성 회수 과정에서 자산 시장의 변동성과 충격이 더욱 커질 것임을 시사합니다.",
+    "action_point": "고금리 장기화에 대비해 부채 비율이 높은 한계 기업 및 부동산 자산의 비중을 축소하고 현금성 자산을 확보하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+    "title_ko": "밴스, 젠슨 황 청문회는 의회가 수출 통제를 강화해야 함을 보여준다고 발언",
+    "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+    "published": "Mon, 07 Dec 2026 23:29:43 GMT",
+    "fetched_at": "2026-12-08 09:12:24",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "수출 통제",
+      "엔비디아",
+      "젠슨 황",
+      "트럼프 행정부",
+      "미국 의회"
+    ],
+    "reason": "미국 정치권의 엔비디아 및 반도체 수출 통제 압박이 거세지며 관련 기술주의 규제 리스크가 확대되고 있습니다.",
+    "action_point": "엔비디아 및 대미 반도체 관련주 비중 축소 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도 - 연합뉴스",
+    "title_ko": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TTNqRzlraEhOX2N6bjBDb0FYZHZVdC11SVotRy1DUHBKV28wWnpiZWM2VVBId0wzRXNxdUJ1dGFqQXNFTmN5dlRnZnRPX3FWcU5HSE1Sa2luS1nSAWBBVV95cUxOZ0plWU9UaU45cS1Tc1JmYktUNzhqTGRKOFNWcjJxR1dydTJVYVhNcDF6eUlBWURFdGlXNFR3NmRhblM2NkpHSHlxRHFpN1FvVGR6SVhHbTFzOXRueTNlU2g?oc=5",
+    "published": "Mon, 07 Dec 2026 21:25:18 GMT",
+    "fetched_at": "2026-12-08 09:12:46",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "제조업",
+      "철강/화학",
+      "글로벌 공급망"
+    ],
+    "keywords": [
+      "중국 제조업",
+      "공급과잉",
+      "글로벌 경제위기"
+    ],
+    "reason": "중국의 제조업 독점 심화는 글로벌 공급 과잉과 저가 제품 밀어내기를 유발하여 국내 전통 제조업의 수익성 악화 및 무역 갈등을 고조시킬 수 있음.",
+    "action_point": "국내 범용 제조업 및 중국 수출 비중 높은 기업의 익스포저 축소 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "2027 경제밑그림 중앙경제공작회의 윤곽, 中 정치국회의 '증시안정' 첫 명시 - 뉴스핌",
+    "title_ko": "2027 경제밑그림 중앙경제공작회의 윤곽, 中 정치국회의 '증시안정' 첫 명시",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KbUNEblA2QndSODAzSFZOLTRudGNyT3duTmRVTDVxcXBKTVhpZkd6QnVCM2JUb3dHQ1pYa3NFOWc5ai1OdV95czVOY0ZuZC1GMngyc2g4Z09odlBv?oc=5",
+    "published": "Mon, 07 Dec 2026 22:07:00 GMT",
+    "fetched_at": "2026-12-08 09:12:49",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "중국 증시",
+      "철강",
+      "화학",
+      "소비재"
+    ],
+    "keywords": [
+      "중앙경제공작회의",
+      "증시안정",
+      "중국 정치국회의",
+      "2027 경제정책"
+    ],
+    "reason": "중국 지도부가 공식 회의에서 최초로 '증시 안정'을 명시함에 따라 향후 강력한 유동성 공급 및 부양책 기대감이 높아져 글로벌 증시와 중국 관련 섹터에 우호적으로 작용합니다.",
+    "action_point": "중국 관련 소비재 및 경기민감주에 대한 저가 매수 기회 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도 - KBS 뉴스",
+    "title_ko": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xbkVseVNxUWdfMlAzdzJ0VHBnenVEbk1XWF81SURRREx6Wk1KcDRwa0diTEVoZEtoX3NQeFJJbmgzTTMybzZJNF9TMkRIbTJ2aHFqbUFKdmQzU0k?oc=5",
+    "published": "Mon, 07 Dec 2026 22:21:00 GMT",
+    "fetched_at": "2026-12-08 09:12:58",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "제조업",
+      "철강/화학",
+      "기계",
+      "글로벌 증시"
+    ],
+    "keywords": [
+      "중국 제조업",
+      "과잉 생산",
+      "글로벌 경제위기",
+      "수출 밀어내기"
+    ],
+    "reason": "중국의 제조업 점유율 확대와 과잉 생산 밀어내기는 글로벌 디플레이션 압력을 가중시키며 한국 전통 제조업의 수익성을 악화시킬 우려가 큼.",
+    "action_point": "중국발 공급 과잉 수혜주와 피해주를 분류하여 전통 제조업 비중을 축소하고 신기술 섹터로 포트폴리오를 재편하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+    "title_ko": "테슬라·엔비디아 급락 속 기술주 매도세로 S&P 500 이틀 연속 하락 후 주가지수 선물 약세",
+    "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+    "published": "Mon, 07 Dec 2026 23:49:47 GMT",
+    "fetched_at": "2026-12-08 09:12:27",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "기술주",
+      "반도체",
+      "자동차"
+    ],
+    "keywords": [
+      "S&P 500",
+      "테슬라",
+      "엔비디아",
+      "기술주 매도"
+    ],
+    "reason": "대형 기술주의 급락세가 전체 증시의 투자 심리를 위축시키며 단기 조정 압력을 높이고 있음.",
+    "action_point": "미국 빅테크 및 반도체 섹터의 단기 변동성 확대에 따른 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "title_ko": "스페이스X 합병 무산으로 새로운 성장 동력 확보 압박 받는 테슬라",
+    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "published": "Mon, 07 Dec 2026 23:36:15 GMT",
+    "fetched_at": "2026-12-08 09:12:29",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "자동차",
+      "우주항공"
+    ],
+    "keywords": [
+      "테슬라",
+      "스페이스X",
+      "합병 무산",
+      "성장 동력"
+    ],
+    "reason": "스페이스X와의 합병 가능성이 낮아지면서 테슬라 단독의 펀더멘털과 새로운 모멘텀 부족에 대한 시장의 우려가 커지고 있습니다.",
+    "action_point": "테슬라 비중 축소 및 단기 모멘텀 둔화에 따른 리스크 관리."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
+    "title_ko": "스페이스X 합병 논의 무산 후 테슬라 주가 하락... 투자자들이 주목할 점",
+    "link": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html",
+    "published": "Mon, 07 Dec 2026 16:44:21 GMT",
+    "fetched_at": "2026-12-08 09:12:37",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "전기차",
+      "우주항공"
+    ],
+    "keywords": [
+      "테슬라",
+      "스페이스X",
+      "합병무산"
+    ],
+    "reason": "테슬라 주가에 반영되었던 스페이스X와의 합병 기대감이 소멸하며 본업인 전기차 사업의 펀더멘털에 다시 이목이 집중되는 형국이다.",
+    "action_point": "테슬라 단기 모멘텀 약화에 따른 비중 조절 검토."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "title_ko": "AMD, 중국 관련 조사 직면했으나 애널리스트들은 '제2의 엔비디아는 아니다' 평가",
+    "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+    "published": "Mon, 07 Dec 2026 19:34:51 GMT",
+    "fetched_at": "2026-12-08 09:12:42",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술"
+    ],
+    "keywords": [
+      "AMD",
+      "엔비디아",
+      "중국",
+      "반도체 공급망"
+    ],
+    "reason": "AMD의 중국 매출 관련 불확실성이 제기되었으나, 엔비디아와는 상황이 달라 반도체 섹터 전반에 미치는 충격은 제한적일 것으로 분석됨.",
+    "action_point": "AMD와 엔비디아의 중국 매출 규제 리스크를 분리하여 반도체 포트폴리오를 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "AI 데이터센터 '전력난' 해법 나왔다…에너지경제연구원, 전력망 우선 접속 제언 - 더구루",
+    "title_ko": "AI 데이터센터 '전력난' 해법 나왔다…에너지경제연구원, 전력망 우선 접속 제언",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWlNYNW5RX245ZnFOT0JpVEpBSldOM18wa3lzUUViZmp4Nnk5OUV2T2NpVnZBdUlvdVFuRURJUzZOUlZUTjJOOVBNUGQxeU5jN0tWdFNhYzZnM0JkWGRyWU5SYw?oc=5",
+    "published": "Mon, 07 Dec 2026 21:00:19 GMT",
+    "fetched_at": "2026-12-08 09:13:01",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "전력설비",
+      "AI/데이터센터",
+      "신재생에너지"
+    ],
+    "keywords": [
+      "AI 데이터센터",
+      "전력난",
+      "전력망",
+      "에너지경제연구원"
+    ],
+    "reason": "AI 데이터센터의 고질적인 전력 부족 문제에 대한 제도적 해법이 제시되면서, 전력 인프라 및 전력기기 관련 기업들의 수혜 기대감이 커짐.",
+    "action_point": "전력기기 및 인프라 관련주 수혜 강도 점검 후 비중 유지 또는 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "LG엔솔 해킹에… “최악의 경우 영업익 4천억원 깎인다” [오늘 나온 보고서]",
+    "title_ko": "LG엔솔 해킹에… “최악의 경우 영업익 4천억원 깎인다” [오늘 나온 보고서]",
+    "link": "https://www.mk.co.kr/news/stock/12228498",
+    "published": "Tue, 08 Dec 2026 09:03:48 +09:00",
+    "fetched_at": "2026-12-08 09:13:08",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "이차전지",
+      "전기차"
+    ],
+    "keywords": [
+      "LG에너지솔루션",
+      "해킹",
+      "사이버공격",
+      "생산중단",
+      "영업이익"
+    ],
+    "reason": "사이버 공격으로 인한 대규모 생산 중단 우려가 현실화될 경우, LG에너지솔루션의 4분기 실적 타격 및 이차전지 섹터 전반의 보안 리스크가 부각될 수 있음.",
+    "action_point": "LG에너지솔루션 단기 실적 변동성을 주시하고 보유 비중 조절 검토"
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "title_ko": "칼시(Kalshi), 연방대법원에 스포츠 예측 시장 사건 하급심 파기 환송 요청",
+    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+    "published": "Mon, 07 Dec 2026 20:14:20 GMT",
+    "fetched_at": "2026-12-08 09:12:21",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "핀테크",
+      "규제산업",
+      "도박/예측시장"
+    ],
+    "keywords": [
+      "Kalshi",
+      "스포츠 예측 시장",
+      "규제",
+      "연방대법원"
+    ],
+    "reason": "예측 시장 플랫폼의 합법성과 규제 기관의 권한에 대한 법적 다툼이 진행 중이나, 거시경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+    "title_ko": "CNBC 차이나 커넥션 뉴스레터: 글로벌 기업들의 커지는 딜레마",
+    "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+    "published": "Mon, 07 Dec 2026 23:00:02 GMT",
+    "fetched_at": "2026-12-08 09:12:32",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "글로벌 대기업",
+      "지정학",
+      "무역/공급망"
+    ],
+    "keywords": [
+      "글로벌 기업",
+      "지정학적 불확실성",
+      "중국 전략",
+      "공급망 재편"
+    ],
+    "reason": "지정학적 리스크와 경제적 불확실성 속에서 글로벌 기업들이 중국에서의 경험을 바탕으로 전략을 수정하고 있으나, 시장 전반에 즉각적인 거시경제적 충격을 주기는 어렵습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "title_ko": "주식 거래 24시간 연중무휴 시대로 이동 중: 개인 투자자를 위한 리스크",
+    "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+    "published": "Mon, 07 Dec 2026 14:51:53 GMT",
+    "fetched_at": "2026-12-08 09:12:34",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "증권",
+      "핀테크",
+      "온라인 브로커리지"
+    ],
+    "keywords": [
+      "24시간 거래",
+      "개인투자자",
+      "유동성",
+      "시장 리스크"
+    ],
+    "reason": "주식 시장의 24시간 거래 도입은 야간 시간대의 유동성 부족으로 인한 변동성 확대와 리스크 관리 비용 증가를 초래할 수 있습니다.",
+    "action_point": "야간 거래 서비스 이용 시 확대된 스프레드와 변동성 리스크에 주의하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "title_ko": "스페이스X와 테슬라, 밸류에이션 이견으로 합병 협상 결렬",
+    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "published": "Mon, 07 Dec 2026 21:44:32 GMT",
+    "fetched_at": "2026-12-08 09:12:40",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "우주항공"
+    ],
+    "keywords": [
+      "SpaceX",
+      "Tesla",
+      "합병결렬",
+      "밸류에이션"
+    ],
+    "reason": "두 기업 간의 합병 무산은 개별 기업의 지배구조 및 밸류에이션 산정 이슈에 국한되며, 전체 매크로 경제나 광범위한 증시에 미치는 실질적 파급 효과는 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "제6차 한-오만 경제협력위원회 개최 - 산업통상부",
+    "title_ko": "제6차 한-오만 경제협력위원회 개최",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZGtUbzV2UGhxcW0wZEJuT1hTRGt2aDZNVklaQ2NjN3hscUE3dWxCTDJnT0x4QzVQTG4yM2JmaUxKMjl1NHVLVENXdHpsX01rM0J2OWhzT2xURTY4S01tZHIzZ2FZaXFTb21xSw?oc=5",
+    "published": "Mon, 07 Dec 2026 23:34:20 GMT",
+    "fetched_at": "2026-12-08 09:12:52",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "건설",
+      "인프라"
+    ],
+    "keywords": [
+      "한-오만",
+      "경제협력",
+      "산업통상부",
+      "중동"
+    ],
+    "reason": "오만과의 경제 협력 강화는 중동 지역 건설 및 에너지 분야 기업들에게 중장기적 모멘텀을 제공할 수 있으나 단기 매크로 영향력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\" - MBC 뉴스",
+    "title_ko": "[속보] LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
+    "published": "Mon, 07 Dec 2026 23:42:23 GMT",
+    "fetched_at": "2026-12-08 09:12:55",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "이차전지",
+      "전기차"
+    ],
+    "keywords": [
+      "LG에너지솔루션",
+      "사이버공격",
+      "생산시설"
+    ],
+    "reason": "사이버공격으로 중단되었던 주요 생산시설의 대부분이 빠르게 가동을 재개하여 공급 차질 우려가 상당 부분 해소됨.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
@@ -2414,437 +2841,5 @@
     ],
     "reason": "안보와 경제의 결합이 심화되면서 글로벌 공급망 재편과 보호무역주의 기조가 강화되어 관련 산업의 불확실성이 증대됩니다.",
     "action_point": "미·중 갈등 및 공급망 재편 수혜 및 리스크 노출 기업의 포트폴리오 비중을 재점검하십시오."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "로봇·자율주행·콘텐츠 전면에… 글로벌 테크 판도 바뀐다",
-    "title_ko": "로봇·자율주행·콘텐츠 전면에… 글로벌 테크 판도 바뀐다",
-    "link": "https://www.mk.co.kr/news/business/12226229",
-    "published": "Fri, 04 Dec 2026 15:44:14 +09:00",
-    "fetched_at": "2026-12-04 15:56:35",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "로보틱스",
-      "자율주행",
-      "IT/가전",
-      "인공지능"
-    ],
-    "keywords": [
-      "CES 2027",
-      "휴머노이드",
-      "웨이모",
-      "피지컬 AI",
-      "자율주행"
-    ],
-    "reason": "CES 2027을 앞두고 피지컬 AI, 휴머노이드 로봇, 자율주행 등 차세대 성장 산업의 기술 경쟁이 구체화되며 관련 테크 및 부품 섹터의 모멘텀이 강화될 것으로 전망됩니다.",
-    "action_point": "국내 로봇 및 자율주행 핵심 부품 공급망 기업에 대한 선별적 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-    "title_ko": "중국, 역대 최대 규모 골프장 긴급 폐쇄 조치 단속 착수",
-    "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-    "published": "Fri, 04 Dec 2026 05:17:33 GMT",
-    "fetched_at": "2026-12-04 15:55:36",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "레저",
-      "중국 소비재",
-      "부동산"
-    ],
-    "keywords": [
-      "중국 규제",
-      "골프장",
-      "자산 단속"
-    ],
-    "reason": "중국 정부의 대규모 골프장 폐쇄 단속은 민간 자본과 레저 산업에 대한 통제가 여전히 강하다는 것을 시사하며, 관련 중국 내수 소비 및 자산 시장 심리에 부정적입니다.",
-    "action_point": "중국 관련 레저 및 소비재 섹터의 정책 리스크를 감안하여 투자 비중을 축소하거나 신규 진입을 자제하십시오."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-    "title_ko": "규제 당국, 예측 시장의 인센티브 프로그램 및 마케팅 관행 제재 추진",
-    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-    "published": "Thu, 03 Dec 2026 19:08:31 GMT",
-    "fetched_at": "2026-12-04 15:55:40",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "가상자산",
-      "금융서비스"
-    ],
-    "keywords": [
-      "CFTC",
-      "예측시장",
-      "규제",
-      "인센티브"
-    ],
-    "reason": "미 상품선물거래위원회(CFTC)의 예측 시장 규제 강화는 관련 섹터의 성장 모멘텀을 단기적으로 둔화시킬 수 있습니다.",
-    "action_point": "예측 시장 및 관련 핀테크 플랫폼 관련주 비중 축소 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "title_ko": "비트코인 대 AI: 자본을 둘러싼 치열한 경쟁의 실체",
-    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "published": "Thu, 03 Dec 2026 12:00:01 GMT",
-    "fetched_at": "2026-12-04 15:55:50",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "가상자산",
-      "기술주",
-      "인공지능"
-    ],
-    "keywords": [
-      "비트코인",
-      "AI",
-      "월스트리트",
-      "자본 유치"
-    ],
-    "reason": "월스트리트 내에서 성장주(AI)와 대안 자산(비트코인) 간의 유동성 확보 경쟁이 심화되고 있음을 시사한다.",
-    "action_point": "성장 포트폴리오 내 테크 섹터와 가상자산 간의 자산 배분 비중을 재점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "경기·인천·강원, 정부에 평화경제특구 지정 확대·제도개선 공동 건의 추미애, “평화경제특구 성패는 기업 투자에 달려. 세제혜택. 규제완화 필요” - 경기도뉴스포털",
-    "title_ko": "경기·인천·강원, 정부에 평화경제특구 지정 확대·제도개선 공동 건의",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLThKQjNTdHJCT1k4cE0xLXZRd0RfU05SR041RjFzZnR2Q29JNGllRkdNMmd0MVR1WWp1blJmM1VNT1dzVmNGcVJYckNmREN1UVVZN0NybEZUbnB3dzRJWlZ3alhSSDhqRkFIUUxUd2ZILTZLNmFJZmdoTGFJdjAtUGxfOHA?oc=5",
-    "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-    "fetched_at": "2026-12-04 15:56:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "건설",
-      "인프라",
-      "지방 자치",
-      "부동산"
-    ],
-    "keywords": [
-      "평화경제특구",
-      "규제완화",
-      "세제혜택",
-      "지역균형발전"
-    ],
-    "reason": "접경지역 특구 지정 및 규제 완화 요구는 해당 지역의 장기적인 부동산 및 인프라 개발 기대감을 높이나, 실질적 법안 통과 및 기업 투자 유치까지는 시간이 소요되어 단기 매크로 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "우상호·추미애·박찬대, ‘평화경제특구’ 지정 확대·세제 지원 강화 정부에 공동건의 - 강원일보",
-    "title_ko": "우상호·추미애·박찬대, ‘평화경제특구’ 지정 확대·세제 지원 강화 정부에 공동건의",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZ0VUbE5GYnpDQ25DNE1ialN0ZUJXT2h4UnduTk1obVg1U3hZLVNzTnZqRl9EaFJUUVZrb2ZHYTVjc0h4UUg1MGxydzZxTm1QdGxxTVk5SkF1NkE?oc=5",
-    "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-    "fetched_at": "2026-12-04 15:56:30",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "건설",
-      "부동산",
-      "지역경제"
-    ],
-    "keywords": [
-      "평화경제특구",
-      "세제 지원",
-      "접경지역"
-    ],
-    "reason": "정치권의 평화경제특구 확대 및 세제 지원 건의는 접경 지역의 부동산 및 인프라 개발 기대감을 높이나, 실질적인 정책 확정 및 예산 배정까지는 시차가 존재하여 거시경제 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "NH證, 인도 ‘초이스 증권’ 지분 32.2% 확보",
-    "title_ko": "NH투자증권, 인도 '초이스 증권' 지분 32.2% 확보",
-    "link": "https://www.mk.co.kr/news/stock/12226225",
-    "published": "Fri, 04 Dec 2026 15:42:45 +09:00",
-    "fetched_at": "2026-12-04 15:56:39",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "증권",
-      "금융주"
-    ],
-    "keywords": [
-      "NH투자증권",
-      "인도",
-      "초이스증권",
-      "해외진출"
-    ],
-    "reason": "국내 증권사의 인도 신흥시장 공략은 장기적으로 글로벌 포트폴리오 다변화 및 수익원 창출에 긍정적이나, 단기 실적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“임원 10명 중 3명 여성”…CJ 임원인사, 세대교체·여성 발탁 두드러져",
-    "title_ko": "임원 10명 중 3명 여성…CJ 임원인사, 세대교체·여성 발탁 두드러져",
-    "link": "https://www.mk.co.kr/news/economy/12226223",
-    "published": "Fri, 04 Dec 2026 15:38:22 +09:00",
-    "fetched_at": "2026-12-04 15:56:42",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "지주사",
-      "식음료"
-    ],
-    "keywords": [
-      "CJ",
-      "임원인사",
-      "세대교체",
-      "여성임원",
-      "조직개편"
-    ],
-    "reason": "CJ그룹의 세대교체 및 조직 쇄신 단행으로 지배구조 및 경영 효율성 변화 가능성을 시사하나 거시경제 및 주가에 미치는 직접적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "조직개편·임원인사 마치고 젊어진 KT…이제부터 AX 속도전 나선다",
-    "title_ko": "조직개편·임원인사 마치고 젊어진 KT…이제부터 AX 속도전 나선다",
-    "link": "https://www.mk.co.kr/news/it/12226222",
-    "published": "Fri, 04 Dec 2026 15:37:17 +09:00",
-    "fetched_at": "2026-12-04 15:56:49",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "통신",
-      "인공지능(AI)",
-      "IT서비스"
-    ],
-    "keywords": [
-      "KT",
-      "조직개편",
-      "임원인사",
-      "AX",
-      "AI전환"
-    ],
-    "reason": "KT의 AI 중심 조직 개편과 세대교체는 B2B AI 및 디지털 전환(AX) 사업의 실행력을 높여 기업 가치 제고에 긍정적으로 작용할 전망입니다.",
-    "action_point": "KT 및 관련 AI·소프트웨어 협력사들의 수주 확대 여부를 모니터링하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-    "title_ko": "이란, 에너지 시설 타격 시 중동 전역의 인프라 보복 타격 경고",
-    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-    "published": "Thu, 03 Dec 2026 05:43:28 GMT",
-    "fetched_at": "2026-12-03 17:29:07",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방산",
-      "항공",
-      "운송"
-    ],
-    "keywords": [
-      "이란",
-      "중동 리스크",
-      "에너지 인프라",
-      "지정학적 리스크",
-      "원유 공급"
-    ],
-    "reason": "이란의 중동 에너지 시설 보복 경고로 공급 차질 우려가 커지며 유가 급등 압력과 글로벌 인플레이션 우려가 고조됨.",
-    "action_point": "원유 및 에너지 관련 자산 비중을 확대하고 지정학적 리스크 수혜주를 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-    "title_ko": "미국 의회, 중국 자동차 제조사의 미국 시장 진입 금지 법안 표결 추진",
-    "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-    "published": "Thu, 03 Dec 2026 05:47:02 GMT",
-    "fetched_at": "2026-12-03 17:29:10",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "자동차",
-      "이차전지",
-      "방산/지정학"
-    ],
-    "keywords": [
-      "중국 자동차",
-      "미국 시장",
-      "규제 법안",
-      "미중 갈등"
-    ],
-    "reason": "미중 갈등 심화로 중국 완성차 및 관련 공급망의 미국 시장 진입이 원천 차단될 경우, 미국 및 한국 자동차·부품 기업의 반사이익이 기대됩니다.",
-    "action_point": "중국 자동차 공급망 관련주 비중을 축소하고 미국 현지 생산 비중이 높은 자동차 및 부품주를 매수 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates",
-    "title_ko": "다우 7일 연속 상승 후 주가지수 선물 혼조세: 라이브 업데이트",
-    "link": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-    "published": "Thu, 03 Dec 2026 08:28:38 GMT",
-    "fetched_at": "2026-12-03 17:29:12",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "주식 시장",
-      "채권 시장"
-    ],
-    "keywords": [
-      "고용보고서",
-      "주가지수 선물",
-      "다우존스",
-      "금리 전망"
-    ],
-    "reason": "목요일 다우지수의 상승세가 이어졌으나, 시장의 이목이 금요일 발표될 11월 핵심 고용보고서에 집중되면서 방향성이 엇갈리고 있다.",
-    "action_point": "고용보고서 발표 전까지 변동성 확대에 대비해 포트폴리오 리스크를 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "title_ko": "워런 버핏을 기리며: 케빈 워시, 제이미 다이먼 등 지도자들이 투자 거장의 별세를 애도하다: 실시간 업데이트",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-    "published": "Wed, 02 Dec 2026 20:50:59 GMT",
-    "fetched_at": "2026-12-03 17:29:15",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "지주사"
-    ],
-    "keywords": [
-      "워런 버핏",
-      "버크셔 해서웨이",
-      "월스트리트",
-      "서거"
-    ],
-    "reason": "가장 상징적인 투자 거장의 부재는 월스트리트의 투자 심리와 버크셔 해서웨이의 향후 지배구조 및 자본 배분 전략에 장기적 변화를 초래할 수 있습니다.",
-    "action_point": "버크셔 해서웨이의 향후 경영권 승계 및 포트폴리오 재조정 움직임 주시"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "미·이란 교전 ‘최고조’ 치닫는데…민주당, 전쟁 예산 차단 놓고 고심 - 한겨레",
-    "title_ko": "미·이란 교전 최고조 치닫는데…민주당, 전쟁 예산 차단 놓고 고심",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51cmZWOGZCam01RFJwdDg3VjJrZHdIWEJERzJ0ZTM2ZzNUY3NwQXplY3hCendGdVpFZXJWLVd1U1BPdjFtcnNGR05MVk1GV21VYWR5bElRTzA0b2pDWGFqRlk1TVhOZ3FJWDVQR1JfZw?oc=5",
-    "published": "Thu, 03 Dec 2026 05:01:00 GMT",
-    "fetched_at": "2026-12-03 17:29:28",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "해운/물류"
-    ],
-    "keywords": [
-      "미국",
-      "이란",
-      "중동 리스크",
-      "지정학적 갈등",
-      "유가"
-    ],
-    "reason": "중동 지정학적 긴장 고조로 인한 공급망 차질 우려가 커지며 국제유가 변동성과 안전자산 선호 심리가 강화될 것임.",
-    "action_point": "에너지 및 방산 섹터 비중을 점검하고 원유 가격 추이를 주시하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "\"내년 세계경제 'AI 효과'로 반등…수익성·고금리 최대 변수\" - 매일경제 마켓",
-    "title_ko": "내년 세계경제 'AI 효과'로 반등…수익성·고금리 최대 변수",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YQlNmeVE0aTNPbFZuX1NMNDhoa1N6RVdXQnN3UUs5NmF1R3Y3Wm5iUy1vT0cwTmZXRUttRmNyY21uZG9yUlZ3cEpKejNuNHhoWkE?oc=5",
-    "published": "Thu, 03 Dec 2026 06:39:49 GMT",
-    "fetched_at": "2026-12-03 17:29:36",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "IT",
-      "인공지능"
-    ],
-    "keywords": [
-      "세계경제",
-      "AI 효과",
-      "수익성",
-      "고금리"
-    ],
-    "reason": "AI 관련 투자와 기술 확산이 내년 글로벌 경제 성장을 견인할 것으로 예상되나, 고금리 장기화에 따른 수익성 검증이 최대 변수로 작용할 전망이다.",
-    "action_point": "AI 밸류체인 내 실적이 뒷받침되는 우량주 중심 선별적 비중 확대."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-    "title_ko": "젠슨 황, 공개 청문회를 앞두고 '메가스피드의 대중국 칩 우회 수출을 믿지 않는다'고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-    "published": "Thu, 03 Dec 2026 03:51:36 GMT",
-    "fetched_at": "2026-12-03 17:29:05",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술"
-    ],
-    "keywords": [
-      "젠슨 황",
-      "엔비디아",
-      "대중국 수출",
-      "반도체 규제"
-    ],
-    "reason": "엔비디아의 대중국 칩 우회 수출 의혹에 대한 해명으로, 규제 리스크와 관련된 정치적 불확실성이 지속되고 있음을 시사함.",
-    "action_point": "엔비디아 및 관련 반도체 공급망의 대중국 규제 관련 지정학적 리스크 모니터링 유지"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-    "title_ko": "2032년까지 글로벌 경제 8,900만 개 일자리 창출 전망… 그러나 노동자 스킬 격차 대두",
-    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-    "published": "Thu, 03 Dec 2026 02:44:30 GMT",
-    "fetched_at": "2026-12-03 17:29:18",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어 및 AI",
-      "에듀테크 및 직업교육"
-    ],
-    "keywords": [
-      "고용",
-      "인공지능",
-      "스킬 격차",
-      "직업 훈련"
-    ],
-    "reason": "AI 확산으로 향후 노동 시장의 구조적 변화와 재교육 수요가 급증하며, 관련 에듀테크 및 생산성 소프트웨어 산업에 장기적인 영향을 미칠 것입니다.",
-    "action_point": "에듀테크 및 AI 기반 기업교육 관련주에 대한 장기적 관점의 관심 유지"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-    "title_ko": "인도 인사이드 뉴스레터: 프론티어 AI가 인도 IT 산업을 무너뜨리지 못하는 이유",
-    "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-    "published": "Thu, 03 Dec 2026 00:34:53 GMT",
-    "fetched_at": "2026-12-03 17:29:20",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "IT 서비스",
-      "소프트웨어",
-      "인공지능"
-    ],
-    "keywords": [
-      "인도 IT",
-      "프론티어 AI",
-      "비용 절감",
-      "토큰 비용"
-    ],
-    "reason": "AI 랩과 서비스 기업 간의 비용 최적화 갈등이 오히려 비용 효율적인 인도 IT 기업들에게 수혜로 작용할 수 있음.",
-    "action_point": "인도 IT 서비스 및 소프트웨어 섹터에 대한 저가 매수 기회 검토"
   }
 ]
