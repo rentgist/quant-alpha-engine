@@ -1,5 +1,173 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+    "title_ko": "루비오, 젤렌스키를 트럼프에게 '배은망덕하다' 비판하며 우크라 전쟁 종전 협상에 비관적 견해 표명",
+    "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+    "published": "Thu, 10 Dec 2026 09:16:23 GMT",
+    "fetched_at": "2026-12-10 19:59:32",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "유럽 주식"
+    ],
+    "keywords": [
+      "마르코 루비오",
+      "볼로디미르 젤렌스키",
+      "우크라이나 전쟁",
+      "트럼프 행정부"
+    ],
+    "reason": "미국과 우크라이나 간의 외교적 마찰이 심화되면서 종전 협상이 난항을 겪을 것으로 보이며, 지정학적 리스크가 지속되어 방산주 수혜 및 유럽 시장 변동성이 확대될 것입니다.",
+    "action_point": "방산 섹터 비중 유지 및 지정학적 리스크에 따른 유가 변동성 주시"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 조희대 대법원장, 탄핵 소추의결서 송달로 직무 정지‥천대엽 권한 대행 - MBC 뉴스",
+    "title_ko": "[속보] 조희대 대법원장, 탄핵 소추의결서 송달로 직무 정지‥천대엽 권한 대행",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3eGtiTmY5cElONDlHN2RsaHg1MUFZeTFVNkgzSDBiRl9NSG9JTGRvUWlfeTJmLXZ5c3lRdm1jU1YwNUZORkNWUW11QmZZTGttUk9leEs2bDRpOG5QOGpGVXphSldxYUVJVGdCeFYyRVBheUd2aW840gF3QVVfeXFMTlRKd0JPand0QXhZdVlXSG03QmtKbGd5eHhwVk5RdjFLbzB5YjNqQnU5OGkwa09yZm96UEVSWXZrYlZ2MXF0aHBJX2ZMd2c2akFqSDJCc25pN3dlaTJJWmdJV2poQXB2c2JCbTlRRWpoNWFBY1pIRzA?oc=5",
+    "published": "Thu, 10 Dec 2026 10:16:47 GMT",
+    "fetched_at": "2026-12-10 19:59:56",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "국내 금융",
+      "정치/정책"
+    ],
+    "keywords": [
+      "조희대",
+      "대법원장",
+      "탄핵",
+      "직무정지",
+      "천대엽"
+    ],
+    "reason": "사법부 수장의 직무 정지로 인한 정치적 불확실성 증가는 국내 금융시장의 투자 심리에 단기적 부담으로 작용할 수 있음.",
+    "action_point": "국내 정치 리스크 확대에 따른 원화 자산 변동성 주시"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+    "title_ko": "금, 시장이 바닥을 탐색하는 가운데 2013년 이후 최악의 해를 향해 하락 중",
+    "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+    "published": "Thu, 10 Dec 2026 09:51:53 GMT",
+    "fetched_at": "2026-12-10 19:59:36",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "귀금속",
+      "원자재"
+    ],
+    "keywords": [
+      "금",
+      "원자재",
+      "매도세",
+      "바닥 탐색"
+    ],
+    "reason": "금 가격의 장기 하락세가 진정되며 바닥 다지기 구간에 진입하고 있으나, 단기적으로는 모멘텀 부재로 자산 배분 시 신중한 접근이 필요함.",
+    "action_point": "금 현물 및 관련 ETF의 추가 매수 타이밍을 보되 분할 매수로 접근."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+    "title_ko": "슈퍼마이크로 전직 영업이사, 엔비디아 칩 관련 중국 거래 문제 제기 후 해고됐다며 소송 제기",
+    "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+    "published": "Thu, 10 Dec 2026 07:18:01 GMT",
+    "fetched_at": "2026-12-10 19:59:39",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "기술",
+      "반도체"
+    ],
+    "keywords": [
+      "슈퍼마이크로",
+      "엔비디아",
+      "수출규제",
+      "지정학적 리스크"
+    ],
+    "reason": "대중국 수출 통제 위반 의혹은 관련 기술주 전반의 규제 리스크를 부각시키며 투자 심리에 단기적 부담으로 작용합니다.",
+    "action_point": "엔비디아 및 AI 서버 관련 공급망 기업들의 지정학적 규제 리스크 점검 필요"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+    "title_ko": "트럼프, '이란 핵무기 보유 용납 못 해… 미군 철수 불가'",
+    "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+    "published": "Thu, 10 Dec 2026 03:25:23 GMT",
+    "fetched_at": "2026-12-10 19:59:48",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "핵무기",
+      "미군",
+      "지정학적 리스크"
+    ],
+    "reason": "중동 지역의 지정학적 긴장감을 지속시키는 발언으로 방산주 및 유가 변동성에 간접적인 영향을 미칠 수 있으나, 기존 정책 기조의 연장선상으로 글로벌 시장에 즉각적인 충격은 제한적이다.",
+    "action_point": "방산 섹터 및 유가 변동성 모니터링 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“안정만 26회 강조” 中 경제공작회의 폐막…내수·고용 앞세우고 기술 자립은 후퇴 - 중앙일보",
+    "title_ko": "“안정만 26회 강조” 中 경제공작회의 폐막…내수·고용 앞세우고 기술 자립은 후퇴",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PajZROFVLWW9raC1TdE5mNGN3ZXRyUFNwZklyei0tSk5BVHZHTy1wVjhhbTJUOXh0R0VlQWtaXzh0bl9udkM1M1hZbURaSm1GZWpoWVpR?oc=5",
+    "published": "Thu, 10 Dec 2026 10:40:18 GMT",
+    "fetched_at": "2026-12-10 19:59:51",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "중국 관련주",
+      "철강",
+      "화학",
+      "디스플레이"
+    ],
+    "keywords": [
+      "중국 경제공작회의",
+      "내수 부양",
+      "안정",
+      "기술 자립"
+    ],
+    "reason": "중국이 공격적인 기술 자립보다는 '안정'과 내수·고용 회복에 방점을 찍으면서, 한국의 대중국 중간재 수출에는 단기적으로 숨통이 트일 수 있으나 구조적 모멘텀은 제한적일 것임.",
+    "action_point": "중국 내수 부양 관련 소비재 및 전통 제조업 섹터의 반등 시 단기 트레이딩 관점 접근"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+    "title_ko": "인도에서 니파 바이러스로 5명 사망 및 700여 명 격리… 무엇이 그토록 치명적 만드는가?",
+    "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+    "published": "Thu, 10 Dec 2026 07:55:47 GMT",
+    "fetched_at": "2026-12-10 19:59:29",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "헬스케어",
+      "제약/바이오",
+      "여행/관광"
+    ],
+    "keywords": [
+      "니파바이러스",
+      "감염병",
+      "인도",
+      "팬데믹 우려"
+    ],
+    "reason": "국지적인 바이러스 확산이나 팬데믹 우려가 커질 경우, 단기적으로 글로벌 증시의 투자 심리 위축 및 헬스케어 섹터 변동성 확대로 이어질 수 있음.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_Finance",
     "market": "US",
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -2689,172 +2857,5 @@
     ],
     "reason": "AI와 신기술의 도입은 엔지니어링 섹터의 생산성을 극대화하여 구조적 인력난을 완화하고 관련 기술 기업의 마진을 개선할 수 있습니다.",
     "action_point": "엔지니어링 및 AI 소프트웨어 관련 생산성 향상 수혜주 비중 확대 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "“하루만에 -11%”…인니 증시 폭락 속 숨겨진 진실 [경제한방] - KBS 뉴스",
-    "title_ko": "하루만에 -11%…인니 증시 폭락 속 숨겨진 진실 [경제한방]",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdm5yeEd6SVNaWXIydVhQeHVQdll4NDlFclRZeThSU3lQT0xZd2R1bmxBS1k0bTYwVENIOFhkN29JMFBDdWI1Yk5aUmVtdHhzcHN1S2RJbFdpWDFBRG9QbElWOTZRZw?oc=5",
-    "published": "Sun, 06 Dec 2026 00:44:00 GMT",
-    "fetched_at": "2026-12-06 20:10:56",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "신흥국증시",
-      "인도네시아 관련주"
-    ],
-    "keywords": [
-      "인도네시아 증시",
-      "폭락",
-      "신흥국 리스크"
-    ],
-    "reason": "인도네시아 증시의 급격한 변동성은 신흥국 시장 전반에 대한 투자 심리를 위축시키고 외국인 자금 이탈을 유발할 수 있음.",
-    "action_point": "인도네시아 및 신흥국 펀드 비중 축소 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[ET시론] AI와 통신, 한국경제 지속 성장 위해 엇갈린 성장전략 다시 짜야 - 전자신문",
-    "title_ko": "[ET시론] AI와 통신, 한국경제 지속 성장 위해 엇갈린 성장전략 다시 짜야",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BX19HdEsxeXZFYmllRDdEcmY1MzJHN01ZVlgwUVVTQ19EQjV6eGhERWpERVNqaThZZ2NacTc2cjJrcEVERTVpM1VFOEJnQQ?oc=5",
-    "published": "Sun, 06 Dec 2026 07:00:00 GMT",
-    "fetched_at": "2026-12-06 20:11:09",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "IT",
-      "통신",
-      "인공지능"
-    ],
-    "keywords": [
-      "AI",
-      "통신",
-      "한국경제",
-      "성장전략"
-    ],
-    "reason": "AI와 통신 산업 간의 시너지 창출과 새로운 성장 전략 재수립의 필요성을 다룬 기사로, 장기적인 산업 구조 변화에는 영향을 주나 단기 금융 시장에 미치는 직접적인 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI에 정년연장까지...경제단체들 \"청년 일자리 위기\" - 조선일보",
-    "title_ko": "AI에 정년연장까지...경제단체들 '청년 일자리 위기'",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb2VscVNDYUF0Tzc3N0Z5M0VpTTBaUUJyQzhtbVdITlZYQVZvWXhzOGx6ZTMyMVVHVnRQRi1ZeUtZMWMwdnVGOHFmWUV4dG53MVRYWHJ3c3NEY1dXUmFXeFdZSVRocWJFWEQxNGhhVk9jVENOY0daeHlLRmxNZFFhWFFGZVRiTFlZMlU0alBRYw?oc=5",
-    "published": "Sun, 06 Dec 2026 03:36:07 GMT",
-    "fetched_at": "2026-12-06 20:11:30",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "고용",
-      "인적자원",
-      "내수"
-    ],
-    "keywords": [
-      "AI",
-      "정년연장",
-      "청년일자리",
-      "경제단체"
-    ],
-    "reason": "인공지능(AI) 도입과 고령화에 따른 정년 연장 논의가 맞물리면서 구조적인 고용 시장 변화가 예상되나, 거시경제 지표에 즉각적인 단기 충격을 주지는 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "엔화 700원대 시대 오나…美日공조에도 19년만에 최저",
-    "title_ko": "엔화 700원대 시대 오나…미일 공조에도 19년 만에 최저",
-    "link": "https://www.mk.co.kr/news/economy/12227049",
-    "published": "Sun, 06 Dec 2026 11:37:57 +09:00",
-    "fetched_at": "2026-12-06 11:53:38",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "수출주",
-      "자동차",
-      "기계",
-      "여행/관광"
-    ],
-    "keywords": [
-      "엔저",
-      "원·엔 재정환율",
-      "미일 금리 격차",
-      "원화 강세"
-    ],
-    "reason": "한·미·일 통화당국의 개입 경계감에도 불구하고 구조적인 미일 금리 격차와 원화 강세로 인해 엔저 현상이 지속되며 국내 수출주의 가격 경쟁력에 부담으로 작용하고 있습니다.",
-    "action_point": "일본 수출 경쟁 기업의 비중을 축소하고 엔화 약세 수혜 업종 및 환헤지 전략을 점검하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지…150억弗 빅딜 추진",
-    "title_ko": "삼성전자, 美 데이터센터 냉각업체 인수 막바지…150억弗 빅딜 추진",
-    "link": "https://www.mk.co.kr/news/world/12227043",
-    "published": "Sun, 06 Dec 2026 11:26:38 +09:00",
-    "fetched_at": "2026-12-06 11:53:43",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "AI 인프라",
-      "IT 하드웨어"
-    ],
-    "keywords": [
-      "삼성전자",
-      "데이터센터",
-      "모덱서스 솔루션스",
-      "AI 인프라",
-      "M&A"
-    ],
-    "reason": "삼성전자가 150억 달러 규모의 대형 M&A를 통해 반도체를 넘어 AI 데이터센터 인프라 시장으로 사업 영역을 성공적으로 확장하며 중장기 성장 동력을 확보했습니다.",
-    "action_point": "삼성전자 및 관련 AI 인프라 공급망 밸류체인 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
-    "title_ko": "비트코인 하락세, 추가 하락을 예고하는 차트 패턴 발생",
-    "link": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-    "published": "Sat, 05 Dec 2026 14:00:27 GMT",
-    "fetched_at": "2026-12-06 11:53:19",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "가상자산",
-      "위험자산"
-    ],
-    "keywords": [
-      "비트코인",
-      "데드크로스",
-      "이동평균선",
-      "가상자산 하락"
-    ],
-    "reason": "비트코인이 5만 달러선을 밑돌며 50일 이동평균선이 200일 아래로 떨어지는 데드크로스가 발생해 단기적인 추가 하락 압력이 커졌습니다.",
-    "action_point": "가상자산 및 고위험 자산 비중 축소 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI, 경제분석 전문직까지 위협…\"35명 업무도 10명이 처리 가능\" - 글로벌이코노믹",
-    "title_ko": "AI, 경제분석 전문직까지 위협… \"35명 업무도 10명이 처리 가능\"",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXU4NGpndDRfY3hxRkY2cnJnOFdTb1k3YTBod0FickFyck0zN1dLN0YzeHc3cVpHTG0tYU5TY0l2R1lRTG80VXBEVzNWNTVDVFd1c21NSktfeG9mdUtxb081aHBQZUZNNkJtZm8tbktEX095X1FRU0NrZWVjdGtTSU9ZbTM?oc=5",
-    "published": "Sat, 05 Dec 2026 23:03:39 GMT",
-    "fetched_at": "2026-12-06 11:53:27",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "인공지능",
-      "금융서비스"
-    ],
-    "keywords": [
-      "AI",
-      "경제분석",
-      "생산성",
-      "인력 구조조정"
-    ],
-    "reason": "생성형 AI의 도입으로 지식 서비스 및 경제 분석 분야의 생산성이 급증하며 기업들의 인건비 절감과 마진 개선으로 이어질 전망이다.",
-    "action_point": "AI 기술 도입으로 비용 절감 효과가 큰 소프트웨어 및 금융·컨설팅 섹터 기업 비중 확대 검토"
   }
 ]
