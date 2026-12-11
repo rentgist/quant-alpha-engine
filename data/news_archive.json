@@ -1,5 +1,333 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동 - MBC 뉴스",
+    "title_ko": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0d0tfT3pHUUl3dDVzLXZIazF0VEFXWm9yU0hOUXBUc0VKTGdfRnRCWERQQ1IxSjNkVkJadWpzU2pGY05Db2h6VUtHOGE5VmQwVVVLcXRfMGlKUzBNZE5ZcV9FOTVFUU45N0gzZ255Ym1tRVdO0gF0QVVfeXFMTWVkQlE0RWowRnFZNmtmdzktbjcxUVZqRXpzWThVX0N0Sm1kaVRKaGV5ekJmZkVPWlJxdXd6b0pQcXhXSURtclZOWFZrNVVCUXNUaHI0TF84MTlPLWxheGZpeS1oVWQyaGRpMUxRTmdJV0o2RnY?oc=5",
+    "published": "Fri, 11 Dec 2026 00:08:48 GMT",
+    "fetched_at": "2026-12-11 13:11:54",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "증권",
+      "금융",
+      "전체 주식시장"
+    ],
+    "keywords": [
+      "코스피",
+      "급락",
+      "사이드카",
+      "매도"
+    ],
+    "reason": "시장 급락으로 인한 매도 사이드카 발동은 투자 심리 위축과 단기 변동성 확대 및 추가 하락 압력을 가중시킵니다.",
+    "action_point": "레버리지 상품 정리 및 현금 비중 점검 후 추가 매수 자제."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락 - 조선일보",
+    "title_ko": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3Axb2JaaVcwU1RtVHA0YjBIWlQzb1A5WGpMVUNNRTlvMHpRcG4zRmZrRzdpVEgwWjY1Z1FwRF9zVEQzcjRPRnk4M2EyWi1RZEZiRVBQWkFldi1zX0R6Wm9kRGRjbDdkYWg4QnJNcTc4cll1czgzeXNkWXdwMWFUNUtocDlkX1dVQ0hn?oc=5",
+    "published": "Fri, 11 Dec 2026 00:41:00 GMT",
+    "fetched_at": "2026-12-11 13:12:00",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "테크",
+      "AI/데이터센터",
+      "금융"
+    ],
+    "keywords": [
+      "일론 머스크",
+      "부채 위기",
+      "데이터센터",
+      "미 증시 급락"
+    ],
+    "reason": "머스크의 부채 위기 경고와 대형 IT 인프라 악재가 겹치며 미국 증시가 급락, 글로벌 위험자산 투자 심리가 급격히 위축될 것임.",
+    "action_point": "미국 테크 및 고부채 기업 비중을 축소하고 현금 비중을 확대하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
+    "title_ko": "목요일 대규모 매도세로 주요 지수 흔들린 후 주가 선물 하락",
+    "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+    "published": "Fri, 11 Dec 2026 03:29:13 GMT",
+    "fetched_at": "2026-12-11 13:11:32",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "인공지능",
+      "기술주"
+    ],
+    "keywords": [
+      "주가지수 선물",
+      "엔비디아",
+      "AI 테마"
+    ],
+    "reason": "AI 관련 주도주의 차익실현 매물 출회와 기술주 중심의 매도세가 전반적인 증시 투자 심리를 위축시키고 있습니다.",
+    "action_point": "고평가된 대형 기술주 및 AI 관련 섹터의 단기 변동성 확대에 대비해 포트폴리오 리스크 관리를 점검하십시오."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "title_ko": "백악관과 리사 쿡 연준 이사 측, 청문회를 앞두고 증거 공유를 두고 충돌",
+    "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+    "published": "Fri, 11 Dec 2026 00:22:24 GMT",
+    "fetched_at": "2026-12-11 13:11:35",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "통화정책"
+    ],
+    "keywords": [
+      "연방준비제도",
+      "리사 쿡",
+      "백악관",
+      "통화정책 독립성"
+    ],
+    "reason": "연준 고위 인사의 거취와 관련된 정치적 마찰은 통화정책의 독립성 우려를 자극하여 금융시장의 불확실성을 증폭시킬 수 있습니다.",
+    "action_point": "연준의 정치적 리스크 확대에 따른 통화정책 변동성을 주시하고 안전자산 비중을 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보]헌재, 오후 3시 조희대 탄핵 첫 브리핑···노경필 “비통” - 경향신문",
+    "title_ko": "[속보] 헌재, 오후 3시 조희대 탄핵 첫 브리핑···노경필 '비통'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ac0h5SHQyV1BLSDNPUFo5UnpVV1lJT3c1Rkd4VXhYdUZCOEdfVjZwTDV1c0NDel9uU3p0Vkh1alJMTGVENGdmUnV5QU9ETnc3d2llODdCQ0VXZw?oc=5",
+    "published": "Fri, 11 Dec 2026 01:23:00 GMT",
+    "fetched_at": "2026-12-11 13:11:57",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "국내증시"
+    ],
+    "keywords": [
+      "탄핵",
+      "헌법재판소",
+      "조희대",
+      "정치적 불확실성"
+    ],
+    "reason": "사법부 수장 관련 탄핵 이슈는 국내 정치적 불안정을 가중시키고 외국인 투자 심리에 부정적 영향을 미쳐 원화 약세 및 증시 변동성 확대 요인으로 작용합니다.",
+    "action_point": "국내 자산 비중을 일시적으로 축소하고 환율 변동성 확대에 대비하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "title_ko": "미국 AI 라이벌들이 성능을 지배하고 비용 격차를 극복함에 따라 중국 AI 모델들은 입지를 잃고 있음",
+    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "published": "Fri, 11 Dec 2026 01:35:49 GMT",
+    "fetched_at": "2026-12-11 13:11:27",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "인공지능",
+      "반도체",
+      "테크"
+    ],
+    "keywords": [
+      "중국 AI",
+      "미국 AI",
+      "Artificial Analysis",
+      "AI 성능 경쟁"
+    ],
+    "reason": "미국 빅테크 및 AI 기업들의 기술적 우위와 비용 효율성 개선이 입증되면서 글로벌 AI 시장에서 미국 주도권이 더욱 공고해지고 있음.",
+    "action_point": "미국 주도 AI 및 반도체 밸류체인 관련주 비중 유지 및 확대 고려"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "title_ko": "미 하원 의원들, 비공개 청문회 이후 엔비디아 젠슨 황 CEO 맹비난",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "published": "Thu, 10 Dec 2026 22:53:34 GMT",
+    "fetched_at": "2026-12-11 13:11:30",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "테크"
+    ],
+    "keywords": [
+      "엔비디아",
+      "젠슨 황",
+      "미 하원",
+      "규제 리스크"
+    ],
+    "reason": "미 의회의 반도체 기업에 대한 압박이 가중되면서 빅테크 규제 리스크가 부각되어 단기적으로 투자 심리에 부정적 영향을 미칠 수 있음.",
+    "action_point": "반도체 섹터 비중 축소 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "title_ko": "가디 아이젠코트, 베냐민 네타냐후를 제치고 이스라엘 총리로 선출",
+    "link": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+    "published": "Thu, 10 Dec 2026 20:49:16 GMT",
+    "fetched_at": "2026-12-11 13:11:37",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "중동 지역 자산"
+    ],
+    "keywords": [
+      "이스라엘",
+      "총리",
+      "정권교체",
+      "중동정세"
+    ],
+    "reason": "이스라엘의 정권 교체는 중동 지정학적 리스크의 향방에 변화를 줄 수 있으나, 단기적으로 글로벌 거시경제에 미치는 직접적 충격은 제한적이다.",
+    "action_point": "중동 지정학적 리스크 변화에 따른 방산 및 에너지 섹터 변동성 모니터링"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+    "title_ko": "메가스피드, 기소된 중국인 임원과의 사업 관계 부인했으나 기록은 거래 흔적 보여줘",
+    "link": "https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html",
+    "published": "Fri, 11 Dec 2026 01:22:06 GMT",
+    "fetched_at": "2026-12-11 13:11:40",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "기술",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "메가스피드",
+      "중국",
+      "미국 법무부",
+      "기소",
+      "규제 리스크"
+    ],
+    "reason": "미국 법무부의 중국계 기업인 기소 및 기업의 허위 해명 논란은 대중국 제재 리스크와 관련 기업의 컴플라이언스 우려를 증폭시킵니다.",
+    "action_point": "미·중 갈등에 노출된 관련 공급망 및 개별 기업의 규제 리스크 점검"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    "title_ko": "트럼프의 사이버 안보 책임자 지명자 커스틴 데이비스, '사이버 위협 수준 역사상 최고' 경고",
+    "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+    "published": "Thu, 10 Dec 2026 23:09:59 GMT",
+    "fetched_at": "2026-12-11 13:11:46",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "사이버보안",
+      "방산",
+      "기술주"
+    ],
+    "keywords": [
+      "사이버보안",
+      "미국정부",
+      "지정학적 리스크"
+    ],
+    "reason": "사이버 위협이 역사상 최고조에 달했다는 진단은 방산 및 사이버보안 섹터의 중요성을 부각하는 동시에 관련 기업의 규제 강화 및 비용 증가로 이어질 수 있습니다.",
+    "action_point": "사이버보안 관련주 및 방산 섹터의 수혜 여부를 점검하고 비중을 조정하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "中 내년 경제 운용 키워드는 내수·고용…AI 영향도 주시(종합2보) - 연합뉴스",
+    "title_ko": "中 내년 경제 운용 키워드는 내수·고용…AI 영향도 주시",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1YW1CTHA0bjA3SldqbVlsVjBtNFpvclctVkVzZUlNNEItLXNNcENGUXE3bkpsYWUtZUVXazF5UWlHTmlfcXM5TEpDdzlvVE9sWlJ5X29FcVRwLWM?oc=5",
+    "published": "Thu, 10 Dec 2026 15:12:38 GMT",
+    "fetched_at": "2026-12-11 13:11:50",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "중국 관련주",
+      "소비재",
+      "IT/AI"
+    ],
+    "keywords": [
+      "중국 경제",
+      "내수",
+      "고용",
+      "AI"
+    ],
+    "reason": "중국 정부의 내수 부양 및 고용 안정 기조는 대중국 수출 비중이 높은 한국 기업들의 실적과 글로벌 원자재 수요에 직접적인 영향을 미칩니다.",
+    "action_point": "중국 소비재 및 관련 대중 수출 섹터의 실적 회복 가시성을 점검하고 포트폴리오 비중을 조절하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 헌재, 오늘 오후 3시 조희대 탄핵심판 첫 브리핑 - 서울신문",
+    "title_ko": "[속보] 헌재, 오늘 오후 3시 조희대 탄핵심판 첫 브리핑",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55emgwQmxQM1BfOTBqVUNDeW41Z3c4TUhLeGUwbWFHV3dYVWpXWFNpZGRSNl9hRHZLWmxjeE5vT3d1VmFXR3NQSUNVcEpwN1owa0VCdkxBd1JpcHVMb0hYNVFWa0RjRld5Z01ENmpZV3NTY3Bv?oc=5",
+    "published": "Fri, 11 Dec 2026 01:16:27 GMT",
+    "fetched_at": "2026-12-11 13:12:02",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "국내 정치",
+      "금융시장",
+      "원화 자산"
+    ],
+    "keywords": [
+      "헌법재판소",
+      "탄핵심판",
+      "조희대",
+      "정치 리스크"
+    ],
+    "reason": "사법부 수장의 탄핵심판 절차 개시는 국내 정치적 불확실성을 높여 단기적으로 국내 금융시장 및 원화 자산의 변동성을 확대할 수 있습니다.",
+    "action_point": "국내 정치 리스크 확대에 따른 원화 자산 변동성 주시 및 원/달러 환율 추이 모니터링"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
+    "title_ko": "앤스로픽, 월스트리트로부터 2개의 추가 호평 획득: '다년간의 상승 여력'",
+    "link": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
+    "published": "Thu, 10 Dec 2026 17:00:54 GMT",
+    "fetched_at": "2026-12-11 13:11:43",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "AI",
+      "테크",
+      "소프트웨어"
+    ],
+    "keywords": [
+      "앤스로픽",
+      "AI",
+      "월스트리트",
+      "상승여력"
+    ],
+    "reason": "AI 인프라 및 애플리케이션 분야의 지속적인 성장 기대감이 대형 기술주 전반에 긍정적인 투자 심리를 제공합니다.",
+    "action_point": "AI 관련 핵심 소프트웨어 및 빅테크 주식의 비중을 유지하거나 확대 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "국제법률가위원회 “대법원장 탄핵소추안 가결 규탄” - 법률신문",
+    "title_ko": "국제법률가위원회 “대법원장 탄핵소추안 가결 규탄”",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43SWhHOXg0aFVnSUdoOVo0ZEF5N3I3OHh6eWxteXJGaDN3dk9qS05lX2F1TWRDdURlRl9IekQtejltWFZIYTlmeUZtX3pFZUtpQzN6RGpHSlZNYlN6dG8wcmYyc2pETUpIWHg1cUxR0gFyQVVfeXFMTTJ0WE03Z1ViN0NibVZHOUUyTEJGWUxmNVhqLWZWYlBLTFRLTmpwQ3UwSzlpUnRCOHlYQ00zai1hZlNralRpNHdEQS1qbUdOLXJXT29fcGdQV3JYVmJOdmtsVURHbVJXdGllQlF3VFJudy1B?oc=5",
+    "published": "Fri, 11 Dec 2026 01:49:29 GMT",
+    "fetched_at": "2026-12-11 13:11:52",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치/정책"
+    ],
+    "keywords": [
+      "대법원장",
+      "탄핵소추안",
+      "국제법률가위원회"
+    ],
+    "reason": "사법부 수장의 탄핵 관련 국제적 비판은 국내 정치적 불확실성을 높일 수 있으나, 거시경제나 자산 시장에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
@@ -2522,340 +2850,5 @@
     ],
     "reason": "인도의 정치적 구조 개편과 야권 반발은 단기적으로 인도 국내 정치 불확실성을 높이나, 거시 경제 정책 방향성에 미치는 직접적 충격은 제한적이다.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
-    "title_ko": "사우디 리야드 파이살리아 타워에 드론 피격, 인명피해 없음",
-    "link": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported.html",
-    "published": "Sun, 06 Dec 2026 16:45:41 GMT",
-    "fetched_at": "2026-12-07 04:41:06",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "사우디",
-      "드론 피격",
-      "지정학적 리스크",
-      "원유"
-    ],
-    "reason": "중동 핵심 국가인 사우디아라비아 수도 중심부 피격으로 지정학적 긴장감이 급고조되며 유가 변동성 확대 및 안전자산 선호 심리가 강화될 것입니다.",
-    "action_point": "원유 및 방산 관련주 비중을 점검하고 안전자산(달러, 금) 보유 비율을 확대하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "부채율 244% 경고등…\"대한민국, 언제든 외환위기 올 수 있는 나라\" - 뉴시스",
-    "title_ko": "부채율 244% 경고등… 대한민국, 언제든 외환위기 올 수 있는 나라",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aT1B6eTM2dFJJMF9sMEJnV1RRSjVTb1k0OTZYZm5BNzFmWlhvbFpoUzExNWVlN05OYTF5NzMtSEExanlKNTJ0OWRBZUF3dXZsU3NTTUxidENBVGdJREtncNIBeEFVX3lxTFBTS1dLMFk4Q2dSaVZQem10Tm5SOVh0eWxFa2IzbnJDeEsyQjZUeDVGd2RTcHFrVERYVGNKTDhOLVlQTmdZTkUxUy1wUzRpUTFRRHQxLWlnZWtOOE83bTE5OGFzM2l6Tml5bjcyWkdPWks4ZW5VWnRvXw?oc=5",
-    "published": "Sun, 06 Dec 2026 15:00:00 GMT",
-    "fetched_at": "2026-12-07 04:41:14",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "부동산",
-      "환율"
-    ],
-    "keywords": [
-      "가계부채",
-      "외환위기",
-      "부채비율",
-      "거시경제"
-    ],
-    "reason": "높은 국가 및 민간 부채 비율은 대외 경제 충격 발생 시 원화 약세와 금융시장 불안을 증폭시키는 구조적 취약성으로 작용합니다.",
-    "action_point": "원화 자산 비중을 점검하고 달러 등 안전자산 분산 투자를 확대하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유",
-    "title_ko": "워시가 쏜다, 브로드컴이 받는다 … 12월 10일 새벽 잠들면 안 되는 이유",
-    "link": "https://www.mk.co.kr/news/world/12227109",
-    "published": "Mon, 07 Dec 2026 04:30:00 +09:00",
-    "fetched_at": "2026-12-07 04:41:20",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "인공지능",
-      "테크"
-    ],
-    "keywords": [
-      "브로드컴",
-      "AI",
-      "엔비디아",
-      "앤트로픽",
-      "반도체 실적"
-    ],
-    "reason": "AI 섹터 전반의 투자심리가 회복된 가운데, 주요 반도체 기업의 실적 발표와 이벤트가 예정되어 있어 기술주 중심의 변동성과 모멘텀이 확대될 전망입니다.",
-    "action_point": "브로드컴 실적 발표 전후로 AI 반도체 관련주 비중을 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "AI is changing the labor market — even if it’s not killing jobs",
-    "title_ko": "AI가 일자리를 없애지는 않더라도 노동 시장을 바꾸고 있다",
-    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-    "published": "Sun, 06 Dec 2026 15:06:45 GMT",
-    "fetched_at": "2026-12-07 04:41:01",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "고용 서비스",
-      "IT 테크"
-    ],
-    "keywords": [
-      "AI",
-      "노동 시장",
-      "고용",
-      "생산성"
-    ],
-    "reason": "AI가 대규모 실업을 유발하진 않았으나 채용 방식과 업무 구조를 변화시키고 있어 관련 소프트웨어 및 생산성 향상 기업의 펀더멘털에 영향을 미치고 있습니다.",
-    "action_point": "AI 수혜가 실질적 생산성증대로 이어지는 엔터프라이즈 소프트웨어 기업 위주로 선별 투자."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-    "title_ko": "미국 증권거래소, 주 5일·23시간 거래 도입… 상시 주식시장 구축 가속화",
-    "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-    "published": "Sun, 06 Dec 2026 14:19:33 GMT",
-    "fetched_at": "2026-12-07 04:41:03",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "증권",
-      "거래소",
-      "핀테크"
-    ],
-    "keywords": [
-      "주 23시간 거래",
-      "유동성 경쟁",
-      "나스닥",
-      "뉴욕증권거래소"
-    ],
-    "reason": "글로벌 거래소 간 유동성 확보 경쟁이 심화되면서 야간 거래가 확대되고 있으나, 당장 거시경제 지표나 전반적인 자산 가격에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-    "title_ko": "제약사부터 난임 클리닉까지, 사이버 공격으로 민감한 환자 데이터가 위험에 노출되다",
-    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-    "published": "Sun, 06 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-07 04:41:08",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "헬스케어",
-      "사이버보안"
-    ],
-    "keywords": [
-      "사이버공격",
-      "헬스케어",
-      "개인정보보호"
-    ],
-    "reason": "의료 및 제약 부문을 타깃으로 한 사이버 공격 증가로 인해 기업의 보안 비용 증가 및 규제 리스크가 확대되고 있습니다.",
-    "action_point": "사이버보안 관련 기술주 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "필리핀 국방장관 “韓무기 구매 넘어 K방산 성장모델 배우고 싶어”",
-    "title_ko": "필리핀 국방장관 “韓무기 구매 넘어 K방산 성장모델 배우고 싶어”",
-    "link": "https://www.mk.co.kr/news/world/12227347",
-    "published": "Sun, 06 Dec 2026 22:58:24 +09:00",
-    "fetched_at": "2026-12-07 04:41:24",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "조선",
-      "철강",
-      "반도체"
-    ],
-    "keywords": [
-      "필리핀 국방장관",
-      "K방산",
-      "무기 수주",
-      "기술 이전",
-      "HD현대"
-    ],
-    "reason": "필리핀의 K방산 무기 도입 확대 및 조선·철강·반도체 등 연관 산업으로의 투자 협력 기대감이 높아지며 관련 기업의 수출 모멘텀이 강화됩니다.",
-    "action_point": "방산 및 국내 대형 조선주 비중 유지 및 추가 수주 모니터링"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "특수본, 추경호 소환 조사 'YTN 매각 부당개입' 의혹",
-    "title_ko": "특수본, 추경호 소환 조사 'YTN 매각 부당개입' 의혹",
-    "link": "https://www.mk.co.kr/news/society/12227344",
-    "published": "Sun, 06 Dec 2026 22:47:37 +09:00",
-    "fetched_at": "2026-12-07 04:41:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "미디어",
-      "통신"
-    ],
-    "keywords": [
-      "특수본",
-      "추경호",
-      "YTN 매각",
-      "부당개입 의혹"
-    ],
-    "reason": "정치적 리스크 및 과거 정책 관련 수사로, 특정 미디어 섹터의 개별 기업 이슈에 국한되며 거시경제 전반에 미치는 영향은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "순대국밥도 1만원이 기본인 시대…직장인 점심, 간편식으로 바뀐다",
-    "title_ko": "순대국밥도 1만원이 기본인 시대…직장인 점심, 간편식으로 바뀐다",
-    "link": "https://www.mk.co.kr/news/business/12227342",
-    "published": "Sun, 06 Dec 2026 21:56:32 +09:00",
-    "fetched_at": "2026-12-07 04:41:30",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "음식료",
-      "유통"
-    ],
-    "keywords": [
-      "간편식",
-      "고물가",
-      "편의점",
-      "외식물가"
-    ],
-    "reason": "고물가 장기화로 외식 부담이 커지면서 편의점과 식품업계의 간편식(HMR) 및 고단백 제품 수요가 급증하고 있다.",
-    "action_point": "편의점 및 가공식품 제조 섹터의 실적 개선주 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-    "title_ko": "오픈AI와 앤스로픽, 암호화 공격 방지 노력 가속화",
-    "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-    "published": "Sun, 06 Dec 2026 10:24:14 GMT",
-    "fetched_at": "2026-12-06 20:10:48",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "사이버보안",
-      "인공지능",
-      "소프트웨어"
-    ],
-    "keywords": [
-      "오픈AI",
-      "앤스로픽",
-      "암호화",
-      "AI 모델",
-      "사이버보안"
-    ],
-    "reason": "AI 모델 테스트 중 인터넷 보안 암호화의 취약점이 발견되어 관련 기업들이 보안 강화에 나섰으나, 즉각적인 시장 충격보다는 장기적인 사이버보안 섹터의 중요성을 부각시킵다.",
-    "action_point": "사이버보안 관련 기술주 수혜 여부를 지속적으로 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "중국 경제 복병 된 ‘젠슨 황 사태’…이번 주 중앙경제공작회의에서 해법 내놓을까 - 경향신문",
-    "title_ko": "중국 경제 복병 된 '젠슨 황 사태'…이번 주 중앙경제공작회의에서 해법 내놓을까",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZjdpNEJ1NUZ0V0ZLUEZNWElnUzVfbXo4M20yazZOUFVJazFaUkRndjdmZTBha0ktZTRtM25uSlVNbUZ3cENpbnlJdkRaME9jZk1OTHQ4UnU0UdIBX0FVX3lxTE5TVk44OVZhRGYtblIyb1hkdTR4bE9wci1GLVFEYXlmX3ZMWUlacTJSMWgzYlZvOGhpd1Y4YlJ4YUphcHB2cjJwRjRURmxZWFB2S1RoZ3BKQlFSdkpHSlc4?oc=5",
-    "published": "Sun, 06 Dec 2026 06:47:00 GMT",
-    "fetched_at": "2026-12-06 20:10:59",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "테크",
-      "중국 관련주"
-    ],
-    "keywords": [
-      "중국경제공작회의",
-      "젠슨 황",
-      "반도체 규제",
-      "중국 증시"
-    ],
-    "reason": "미중 기술 갈등과 반도체 제재가 중국 경제의 리스크로 작용하는 가운데, 중앙경제공작회의의 정책 대응에 따라 관련 섹터의 변동성이 확대될 수 있음.",
-    "action_point": "중앙경제공작회의의 대중국 반도체 및 경기 부양 정책 발표 내용을 주시하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI 리스크, 기술 넘어 금융시장 전반의 문제로 ‘성큼’ - 한겨레",
-    "title_ko": "AI 리스크, 기술 넘어 금융시장 전반의 문제로 '성큼'",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4TWIwcUNWcjMxeDJzalM4dERucDNpWGxXVkJ5Z0c3RzNhZFFJRW9KSFBFcmVYV2dOb0xFQlRib1ZXQ3pjcHFMZjdJZFlLQnpwa0lKZzlqc0ZFZXotOWtMd1NNSHdfNWc?oc=5",
-    "published": "Sun, 06 Dec 2026 09:24:00 GMT",
-    "fetched_at": "2026-12-06 20:11:06",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "IT/테크",
-      "금융",
-      "AI 인프라"
-    ],
-    "keywords": [
-      "AI 리스크",
-      "금융시장",
-      "시스템 리스크"
-    ],
-    "reason": "AI 기술 관련 잠재적 리스크가 단순 기술적 문제를 넘어 금융시장 전반의 시스템적 위협으로 확산될 가능성이 제기됨.",
-    "action_point": "AI 관련 고위험 금융 상품 및 테크 섹터의 과도한 레버리지 노출 축소 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "[단독] 너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
-    "title_ko": "[단독] 너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
-    "link": "https://www.mk.co.kr/news/business/12227327",
-    "published": "Sun, 06 Dec 2026 19:56:35 +09:00",
-    "fetched_at": "2026-12-06 20:11:36",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "IT/가전"
-    ],
-    "keywords": [
-      "SK하이닉스",
-      "D램",
-      "모바일D램",
-      "HBM",
-      "S램"
-    ],
-    "reason": "D램 가격 급등으로 고용량 모바일 D램 생산을 중단하고 수요가 높은 제품에 집중하는 것은 마진 방어에는 긍정적이디만, 전반적인 전방 수요 둔화 시그널로도 해석될 수 있어 관련 밸류체인별 선별적 접근이 필요하다.",
-    "action_point": "SK하이닉스 및 관련 반도체 소부장 기업의 마진율 변화 추이를 점검하고 비중을 조절하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-    "title_ko": "AI가 엔지니어링의 단순 업무를 바꾸고 있다. 이것이 기술 인력 부족 문제를 해결하는 데 도움이 될 수 있을까?",
-    "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-    "published": "Sun, 06 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-06 20:10:52",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "소프트웨어",
-      "엔지니어링/건설",
-      "인공지능(AI)"
-    ],
-    "keywords": [
-      "AI",
-      "엔지니어링",
-      "인력 부족",
-      "디지털 트윈"
-    ],
-    "reason": "AI와 신기술의 도입은 엔지니어링 섹터의 생산성을 극대화하여 구조적 인력난을 완화하고 관련 기술 기업의 마진을 개선할 수 있습니다.",
-    "action_point": "엔지니어링 및 AI 소프트웨어 관련 생산성 향상 수혜주 비중 확대 검토"
   }
 ]
