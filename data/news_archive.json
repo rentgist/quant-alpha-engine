@@ -1,5 +1,266 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+    "title_ko": "미 상원, 예산안 통과… 마감 시한 앞두고 셧다운 모면",
+    "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "published": "Sat, 12 Dec 2026 02:05:02 GMT",
+    "fetched_at": "2026-12-12 20:37:49",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "금융시장",
+      "국채",
+      "방위산업"
+    ],
+    "keywords": [
+      "미국 상원",
+      "예산안",
+      "정부 셧다운",
+      "재정 정책"
+    ],
+    "reason": "미국 연방정부의 셧다운 리스크가 해소되면서 단기적인 금융시장 불확실성이 제거되고 안전자산 선호 심리가 진정될 것입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+    "title_ko": "미국, 멕시코의 제조업 관행을 무역법상 불합리하고 조치 가능한 사안으로 규정",
+    "link": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+    "published": "Sat, 12 Dec 2026 08:13:03 GMT",
+    "fetched_at": "2026-12-12 20:38:02",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "제조업",
+      "자동차",
+      "철강",
+      "무역"
+    ],
+    "keywords": [
+      "미국무역대표부",
+      "멕시코",
+      "초과설비",
+      "무역법"
+    ],
+    "reason": "미국과 멕시코 간의 무역 갈등 심화는 북미 공급망 재편을 가속화하고 관련 제조 기업들의 비용 상승 및 불확실성을 확대할 것입니다.",
+    "action_point": "멕시코 생산 비중이 높은 자동차 및 제조 기업의 리스크를 점검하고 공급망 다변화 수혜주를 선별하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "닷컴버블에 금융위기까지…AI 거품이 심상찮다 - 포춘코리아",
+    "title_ko": "닷컴버블에 금융위기까지…AI 거품이 심상찮다",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BZzRnZDZDcDRjR2M4MmhzckV1VFh1dVNRNXIzTmJWY3lJUUJQWXNqNGwtbGVLMFZQUllpUXE5OGlZVWhBbTFXMXdLdmZOck1URFptNG1BdTlJZ2xYZXlaZEFwejA1cW1URm9ZWVdydGJqQdIBdkFVX3lxTE5PeUhZNWJBZm51REpObTgtZTEwcFNDazNibUJGYk04aWhoUEVvMnNWX1FNYUZkd2lWejc2X1BsY0tYSG04bDlFN200Nm14di1GTko0NTdRQXVQcElTQm54R2J4OTZ5c1ZwYkZ2RVdIcnAyc05QRmc?oc=5",
+    "published": "Sat, 12 Dec 2026 06:13:01 GMT",
+    "fetched_at": "2026-12-12 20:38:09",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "테크",
+      "반도체",
+      "인공지능"
+    ],
+    "keywords": [
+      "AI 거품",
+      "닷컴버블",
+      "테크 밸류에이션"
+    ],
+    "reason": "AI 관련 자산의 고평가 논란이 심화되면서 빅테크 및 반도체 섹터의 변동성 확대 및 차익실현 압력이 높아질 수 있습니다.",
+    "action_point": "고밸류에이션 AI 및 테크 관련 주식의 비중을 점검하고 리스크 관리를 강화하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+    "title_ko": "엔비디아 위기 심화 속 젠슨 황의 복귀에 대한 트럼프의 역할이 집중 조명받다",
+    "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+    "published": "Fri, 11 Dec 2026 22:29:18 GMT",
+    "fetched_at": "2026-12-12 20:37:47",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "엔비디아",
+      "젠슨 황",
+      "도널드 트럼프",
+      "실적 보고서 지연"
+    ],
+    "reason": "엔비디아의 실적 보고서 지연과 정치적 이슈의 결합은 빅테크 전반에 대한 규제 및 불확실성 리스크를 확대시킵니다.",
+    "action_point": "엔비디아 및 관련 대형 반도체주 단기 변동성 확대에 따른 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+    "title_ko": "유럽, AI 전력 수요 급증과 청정에너지 공급망 리스크 대응 위해 자국 에너지 스타트업에 대규모 투자",
+    "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+    "published": "Sat, 12 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-12 20:37:52",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "신재생에너지",
+      "배터리/ESS",
+      "인공지능",
+      "유럽 주식"
+    ],
+    "keywords": [
+      "AI 전력",
+      "유럽 스타트업",
+      "청정에너지",
+      "배터리"
+    ],
+    "reason": "AI 확산에 따른 전력 부족과 지정학적 공급망 리스크로 인해 유럽 내 에너지 기술 및 저장장치 관련 스타트업으로 자본이 집중되며 관련 섹터의 구조적 성장이 예상됩니다.",
+    "action_point": "유럽 청정에너지 및 배터리·ESS 관련 테마형 ETF 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "A pro-business mayor is shaking up France’s presidential race",
+    "title_ko": "친기업 성향의 시장, 프랑스 대선 판도를 뒤흔들다",
+    "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+    "published": "Sat, 12 Dec 2026 11:17:34 GMT",
+    "fetched_at": "2026-12-12 20:37:55",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "유럽 주식",
+      "국채",
+      "외환"
+    ],
+    "keywords": [
+      "프랑스 대선",
+      "데이비드 리스나르",
+      "친기업",
+      "재정 개혁"
+    ],
+    "reason": "프랑스 대선에서 친기업 성향의 후보가 부상하며 강한 국가 개혁을 예고해, 향후 프랑스 재정건전성 개선 기대감과 유럽 자산 시장에 긍정적 심리를 제공합니다.",
+    "action_point": "유럽 자산 및 프랑스 증시 변동성 확대 여부를 주시하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“많이 사용할수록 똑똑해져”…李대통령, 15일 ‘모두의 AI’ 출시 앞두고 이용 독려",
+    "title_ko": "이재명 대통령, 15일 '모두의 AI' 출시 앞두고 이용 독려",
+    "link": "https://www.mk.co.kr/news/politics/12232707",
+    "published": "Sat, 12 Dec 2026 19:32:34 +09:00",
+    "fetched_at": "2026-12-12 20:38:20",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "소프트웨어",
+      "통신",
+      "인공지능"
+    ],
+    "keywords": [
+      "모두의 AI",
+      "SKT",
+      "KT",
+      "카카오",
+      "정부정책"
+    ],
+    "reason": "정부 주도의 전 국민 AI 서비스 출범으로 관련 통신 및 플랫폼 기업의 국내 시장 침투율이 상승하고 정책적 수혜가 예상됩니다.",
+    "action_point": "국내 AI 및 통신 섹터 관련 수혜주 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Around 700 injured, others killed in Serbian defense facility blast",
+    "title_ko": "세르비아 방위산업 시설 폭발로 약 700명 부상 및 사상자 발생",
+    "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+    "published": "Sat, 12 Dec 2026 10:08:16 GMT",
+    "fetched_at": "2026-12-12 20:37:57",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "세르비아",
+      "방위시설",
+      "폭발사고",
+      "지정학"
+    ],
+    "reason": "동유럽 내 주요 방산 시설의 대규모 폭발 사고로 인해 해당 지역의 지정학적 긴장감이 고조되고 글로벌 방산 공급망에 일시적 차질이 우려됨.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+    "title_ko": "라이언에어와 위즈에어를 포함한 유럽 저가 항공사들, 대규모 개인정보 유출 발생",
+    "link": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+    "published": "Sat, 12 Dec 2026 09:02:13 GMT",
+    "fetched_at": "2026-12-12 20:38:00",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "항공",
+      "사이버보안"
+    ],
+    "keywords": [
+      "개인정보 유출",
+      "라이언에어",
+      "위즈에어",
+      "결제 프로세서"
+    ],
+    "reason": "항공사 결제 처리 업체의 보안 사고로 고객 정보가 유출되어 단기적으로 기업 신뢰도 하락 및 보안 비용 증가가 우려됩니다.",
+    "action_point": "유럽 항공주 비중 축소 검토 및 사이버보안 관련주 수혜 여부 주시"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "사이버 전쟁, 한국은 반격할 준비 됐나 - 주간조선",
+    "title_ko": "사이버 전쟁, 한국은 반격할 준비 됐나",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQTZza01rUkxFSHFWUVR2c0RlTzNxZ3hxb3JxVHJ0d2VBcnN3NlJ4bUFIV2VERTk2Y0lkMlRVOVQ2TElIRGxHMHJNdE1MT1lxMFA2UW9ZcGMxdDdfSC1ZR181eTBjcGVoVkU4?oc=5",
+    "published": "Sat, 12 Dec 2026 05:00:00 GMT",
+    "fetched_at": "2026-12-12 20:38:06",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "보안",
+      "방위산업"
+    ],
+    "keywords": [
+      "사이버 전쟁",
+      "보안",
+      "반격"
+    ],
+    "reason": "사이버 안보의 중요성이 대두되고 있으나, 거시경제나 금융시장에 직접적인 단기 충격을 주기보다는 보안 및 방산 섹터 내 개별 이슈에 가깝습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "‘우정의 다리’에 드리운 전쟁의 그림자…나르바 국경 르포 - KBS 뉴스",
+    "title_ko": "‘우정의 다리’에 드리운 전쟁의 그림자…나르바 국경 르포",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DMTRsYlFKTk1VbExuSm80SmRDSmJGOGZwZm9rSWtxTlJ5LUFjS29PeFJFM2RqRDh1d3JOSHEtTHJqSklVeGU2TGlWQlBQRnM1Y3hqVWhVZEhkeXo2dUVxRUF0Z3NQUQ?oc=5",
+    "published": "Sat, 12 Dec 2026 06:20:46 GMT",
+    "fetched_at": "2026-12-12 20:38:14",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "방산",
+      "에너지",
+      "지정학 리스크"
+    ],
+    "keywords": [
+      "러시아",
+      "나토",
+      "나르바 국경",
+      "지정학적 리스크"
+    ],
+    "reason": "러시아와 나토 접경지역의 긴장 고조는 유럽발 지정학적 불안을 심화시키고 글로벌 위험 회피 심리를 자극할 수 있음.",
+    "action_point": "유럽 지정학 리스크에 따른 원자재 및 방산 섹터 변동성 주시"
+  },
+  {
     "source": "CNBC_Finance",
     "market": "US",
     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
@@ -2592,267 +2853,5 @@
     ],
     "reason": "AMD의 중국 매출 관련 불확실성이 제기되었으나, 엔비디아와는 상황이 달라 반도체 섹터 전반에 미치는 충격은 제한적일 것으로 분석됨.",
     "action_point": "AMD와 엔비디아의 중국 매출 규제 리스크를 분리하여 반도체 포트폴리오를 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI 데이터센터 '전력난' 해법 나왔다…에너지경제연구원, 전력망 우선 접속 제언 - 더구루",
-    "title_ko": "AI 데이터센터 '전력난' 해법 나왔다…에너지경제연구원, 전력망 우선 접속 제언",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWlNYNW5RX245ZnFOT0JpVEpBSldOM18wa3lzUUViZmp4Nnk5OUV2T2NpVnZBdUlvdVFuRURJUzZOUlZUTjJOOVBNUGQxeU5jN0tWdFNhYzZnM0JkWGRyWU5SYw?oc=5",
-    "published": "Mon, 07 Dec 2026 21:00:19 GMT",
-    "fetched_at": "2026-12-08 09:13:01",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "전력설비",
-      "AI/데이터센터",
-      "신재생에너지"
-    ],
-    "keywords": [
-      "AI 데이터센터",
-      "전력난",
-      "전력망",
-      "에너지경제연구원"
-    ],
-    "reason": "AI 데이터센터의 고질적인 전력 부족 문제에 대한 제도적 해법이 제시되면서, 전력 인프라 및 전력기기 관련 기업들의 수혜 기대감이 커짐.",
-    "action_point": "전력기기 및 인프라 관련주 수혜 강도 점검 후 비중 유지 또는 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "LG엔솔 해킹에… “최악의 경우 영업익 4천억원 깎인다” [오늘 나온 보고서]",
-    "title_ko": "LG엔솔 해킹에… “최악의 경우 영업익 4천억원 깎인다” [오늘 나온 보고서]",
-    "link": "https://www.mk.co.kr/news/stock/12228498",
-    "published": "Tue, 08 Dec 2026 09:03:48 +09:00",
-    "fetched_at": "2026-12-08 09:13:08",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "이차전지",
-      "전기차"
-    ],
-    "keywords": [
-      "LG에너지솔루션",
-      "해킹",
-      "사이버공격",
-      "생산중단",
-      "영업이익"
-    ],
-    "reason": "사이버 공격으로 인한 대규모 생산 중단 우려가 현실화될 경우, LG에너지솔루션의 4분기 실적 타격 및 이차전지 섹터 전반의 보안 리스크가 부각될 수 있음.",
-    "action_point": "LG에너지솔루션 단기 실적 변동성을 주시하고 보유 비중 조절 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "title_ko": "칼시(Kalshi), 연방대법원에 스포츠 예측 시장 사건 하급심 파기 환송 요청",
-    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-    "published": "Mon, 07 Dec 2026 20:14:20 GMT",
-    "fetched_at": "2026-12-08 09:12:21",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "규제산업",
-      "도박/예측시장"
-    ],
-    "keywords": [
-      "Kalshi",
-      "스포츠 예측 시장",
-      "규제",
-      "연방대법원"
-    ],
-    "reason": "예측 시장 플랫폼의 합법성과 규제 기관의 권한에 대한 법적 다툼이 진행 중이나, 거시경제 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-    "title_ko": "CNBC 차이나 커넥션 뉴스레터: 글로벌 기업들의 커지는 딜레마",
-    "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-    "published": "Mon, 07 Dec 2026 23:00:02 GMT",
-    "fetched_at": "2026-12-08 09:12:32",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "글로벌 대기업",
-      "지정학",
-      "무역/공급망"
-    ],
-    "keywords": [
-      "글로벌 기업",
-      "지정학적 불확실성",
-      "중국 전략",
-      "공급망 재편"
-    ],
-    "reason": "지정학적 리스크와 경제적 불확실성 속에서 글로벌 기업들이 중국에서의 경험을 바탕으로 전략을 수정하고 있으나, 시장 전반에 즉각적인 거시경제적 충격을 주기는 어렵습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "title_ko": "주식 거래 24시간 연중무휴 시대로 이동 중: 개인 투자자를 위한 리스크",
-    "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-    "published": "Mon, 07 Dec 2026 14:51:53 GMT",
-    "fetched_at": "2026-12-08 09:12:34",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "증권",
-      "핀테크",
-      "온라인 브로커리지"
-    ],
-    "keywords": [
-      "24시간 거래",
-      "개인투자자",
-      "유동성",
-      "시장 리스크"
-    ],
-    "reason": "주식 시장의 24시간 거래 도입은 야간 시간대의 유동성 부족으로 인한 변동성 확대와 리스크 관리 비용 증가를 초래할 수 있습니다.",
-    "action_point": "야간 거래 서비스 이용 시 확대된 스프레드와 변동성 리스크에 주의하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "title_ko": "스페이스X와 테슬라, 밸류에이션 이견으로 합병 협상 결렬",
-    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-    "published": "Mon, 07 Dec 2026 21:44:32 GMT",
-    "fetched_at": "2026-12-08 09:12:40",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "자동차",
-      "우주항공"
-    ],
-    "keywords": [
-      "SpaceX",
-      "Tesla",
-      "합병결렬",
-      "밸류에이션"
-    ],
-    "reason": "두 기업 간의 합병 무산은 개별 기업의 지배구조 및 밸류에이션 산정 이슈에 국한되며, 전체 매크로 경제나 광범위한 증시에 미치는 실질적 파급 효과는 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "제6차 한-오만 경제협력위원회 개최 - 산업통상부",
-    "title_ko": "제6차 한-오만 경제협력위원회 개최",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZGtUbzV2UGhxcW0wZEJuT1hTRGt2aDZNVklaQ2NjN3hscUE3dWxCTDJnT0x4QzVQTG4yM2JmaUxKMjl1NHVLVENXdHpsX01rM0J2OWhzT2xURTY4S01tZHIzZ2FZaXFTb21xSw?oc=5",
-    "published": "Mon, 07 Dec 2026 23:34:20 GMT",
-    "fetched_at": "2026-12-08 09:12:52",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "건설",
-      "인프라"
-    ],
-    "keywords": [
-      "한-오만",
-      "경제협력",
-      "산업통상부",
-      "중동"
-    ],
-    "reason": "오만과의 경제 협력 강화는 중동 지역 건설 및 에너지 분야 기업들에게 중장기적 모멘텀을 제공할 수 있으나 단기 매크로 영향력은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\" - MBC 뉴스",
-    "title_ko": "[속보] LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
-    "published": "Mon, 07 Dec 2026 23:42:23 GMT",
-    "fetched_at": "2026-12-08 09:12:55",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "이차전지",
-      "전기차"
-    ],
-    "keywords": [
-      "LG에너지솔루션",
-      "사이버공격",
-      "생산시설"
-    ],
-    "reason": "사이버공격으로 중단되었던 주요 생산시설의 대부분이 빠르게 가동을 재개하여 공급 차질 우려가 상당 부분 해소됨.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-    "title_ko": "연준 금리 결정과 1,190억 달러 규모 국채 입찰을 앞두고 미 국채 금리 보합세 유지",
-    "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-    "published": "Mon, 07 Dec 2026 09:54:29 GMT",
-    "fetched_at": "2026-12-07 19:45:32",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "채권",
-      "금융",
-      "부동산"
-    ],
-    "keywords": [
-      "미 국채 금리",
-      "연방준비제도",
-      "국채 입찰",
-      "기준금리"
-    ],
-    "reason": "연준의 올해 마지막 금리 결정과 대규모 국채 입찰을 앞두고 시장 경계감이 유입되며 금리가 관망세를 보이고 있다.",
-    "action_point": "연준의 금리 결정 결과와 국채 입찰 수요를 확인한 후 채권 듀레이션 전략을 재정비하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "title_ko": "CIA 국장, \"푸틴, 올겨울 우크라이나 전쟁 끝낼 가능성 낮아\"… 젤렌스키는 미국에 전략 재고 촉구",
-    "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-    "published": "Mon, 07 Dec 2026 09:54:25 GMT",
-    "fetched_at": "2026-12-07 19:45:27",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "CIA",
-      "우크라이나 전쟁",
-      "푸틴",
-      "젤렌스키",
-      "지정학적 리스크"
-    ],
-    "reason": "우크라이나 전쟁의 장기화 가능성이 재확인되면서 유럽 지정학적 리스크가 지속되고 있으나, 이미 시장에 상당 부분 선반영된 사안으로 매크로 경제 전반에 미치는 충격은 제한적입니다.",
-    "action_point": "방산 및 에너지 섹터의 지정학적 프리미엄 유지 여부를 점검하고 기존 포트폴리오를 유지하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\" - AI타임스",
-    "title_ko": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16QW45ZDdJc2ZHNHB2dDcwU2R0Tm8xckNJS3VzdTlsbVdOX1Vuc0l2dThGV05DNjBaZkJSbDhXTWdyUXI5QndlZ0ZEbVlyRkJoSGYzUnU0SDdHNERZTGFRa3FNWFNyaUQtd3c?oc=5",
-    "published": "Mon, 07 Dec 2026 08:55:00 GMT",
-    "fetched_at": "2026-12-07 19:45:41",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "소프트웨어",
-      "인공지능",
-      "서비스업"
-    ],
-    "keywords": [
-      "AI",
-      "집사 경제",
-      "분배",
-      "구글"
-    ],
-    "reason": "AI 기술 발전이 경제 구조와 사회적 분배 시스템의 변화를 야기할 가능성을 시사하나, 단기적인 금융 시장이나 자산 가격에 미치는 직접적 영향은 제한적입니다.",
-    "action_point": "해당 없음"
   }
 ]
