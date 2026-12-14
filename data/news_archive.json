@@ -2,6 +2,294 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "title_ko": "'완전히 끝내자': 트럼프, 미국이 이란을 상대로 '공세'에 나설 수도 있다고 언급",
+    "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    "published": "Mon, 14 Dec 2026 04:25:20 GMT",
+    "fetched_at": "2026-12-14 17:23:35",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "원자재",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "공세",
+      "미국 방위비 법안",
+      "중동 리스크"
+    ],
+    "reason": "트럼프의 대(對)이란 공세 시사 발언은 중동 지정학적 리스크를 급격히 고조시켜 국제 유가 급등과 글로벌 금융시장 변동성을 확대할 수 있습니다.",
+    "action_point": "에너지 섹터 비중을 확대하고 지정학적 충격에 대비해 안전자산(달러, 금) 비중을 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+    "title_ko": "한국 대통령, CNBC 인터뷰에서 '지금이 한국 주식을 매수하기 가장 저렴한 시기일 수 있다'고 언급",
+    "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+    "published": "Sun, 13 Dec 2026 23:00:01 GMT",
+    "fetched_at": "2026-12-14 17:23:37",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "한국 주식시장",
+      "금융",
+      "대형주"
+    ],
+    "keywords": [
+      "코리아 디스카운트",
+      "한국 증시",
+      "밸류업",
+      "이재명 대통령"
+    ],
+    "reason": "대통령의 직접적인 증시 저평가 해소 의지 표명은 외국인 투자 심리를 개선하고 밸류업 정책 모멘텀을 강화하여 코스닥 및 코스피 하방을 지지할 요인임.",
+    "action_point": "국내 저PBR 대형주 및 밸류업 관련 수혜주 비중 확대 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는? - KBS 뉴스",
+    "title_ko": "블룸버그 “AI 거품 꺼지면 한국·대만이 최대 피해국”…내년 세계 경제 8대 리스크는?",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRzVTWEFmcE05N2ExTHVPemc3dndFbVJIS2w2R3hBai1LcmFEMEgwcHVFX1gwWVZvdURheWx3eEdnTFBHRTJSbFF1WWdPdmpidXFxU0xHVllud2s?oc=5",
+    "published": "Mon, 14 Dec 2026 07:40:00 GMT",
+    "fetched_at": "2026-12-14 17:23:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "IT",
+      "국내증시"
+    ],
+    "keywords": [
+      "AI 거품",
+      "블룸버그",
+      "한국",
+      "대만",
+      "세계 경제 리스크"
+    ],
+    "reason": "AI 섹터에 대한 고평가 우려가 현실화될 경우, 반도체 의존도가 높은 한국과 대만 경제가 가장 큰 타격을 입을 수 있다는 경고임.",
+    "action_point": "AI 및 반도체 관련주의 밸류에이션 점검 및 포트폴리오 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "title_ko": "주가 지수 선물 상승, 지난주 하락세 이후 반등 모색: 실시간 업데이트",
+    "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+    "published": "Mon, 14 Dec 2026 08:20:19 GMT",
+    "fetched_at": "2026-12-14 17:23:40",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "주식",
+      "금융"
+    ],
+    "keywords": [
+      "주가지수선물",
+      "다우존스",
+      "S&P500",
+      "주간하락"
+    ],
+    "reason": "지난주 다우와 S&P500이 각각 3.5%, 3.2% 하락하며 2주 연속 조정을 받은 후, 저가 매수세 유입으로 선물 시장이 반등을 시도하고 있으나 본격적인 추세 전환인지는 추가 확인이 필요하다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "title_ko": "인도 최대 항공사 인디고, 글로벌 마이크로소프트 시스템 장애로 수백 편의 항공편 취소",
+    "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+    "published": "Mon, 14 Dec 2026 06:45:07 GMT",
+    "fetched_at": "2026-12-14 17:23:43",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "항공",
+      "소프트웨어",
+      "IT 서비스"
+    ],
+    "keywords": [
+      "Microsoft",
+      "IndiGo",
+      "IT 장애",
+      "항공사"
+    ],
+    "reason": "마이크로소프트의 글로벌 IT 서비스 중단으로 인해 인도 최대 항공사인 인디고의 운영 차질 및 대규모 결항이 발생하여, 관련 IT 인프라 기업의 신뢰도 저하 및 항공 섹터의 단기 실적 타격이 우려됨.",
+    "action_point": "항공 및 관련 IT 서비스 섹터의 단기 변동성 확대에 따른 리스크 관리 강화"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+    "title_ko": "트럼프, 모디의 캐나다·EU 무역 협정 타결 이후 인도와의 거래가 '매우 임박했다'고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+    "published": "Mon, 14 Dec 2026 06:27:40 GMT",
+    "fetched_at": "2026-12-14 17:23:45",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "글로벌 무역",
+      "인도 주식 시장",
+      "수출입"
+    ],
+    "keywords": [
+      "도널드 트럼프",
+      "나렌드라 모디",
+      "미국-인도 무역협정",
+      "관세"
+    ],
+    "reason": "미국과 인도 간의 무역 협정 가시화는 양국 교역 확대 및 신흥국(인도) 증시에 긍정적 모멘텀을 제공합니다.",
+    "action_point": "인도 관련 펀드 및 대형 수출주 비중 유지 또는 점진적 확대 고려"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+    "title_ko": "애널리스트, 엔비디아가 가이던스를 하향 조정하는 것이 반도체 섹터에 도움이 될 것이라고 조언",
+    "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+    "published": "Mon, 14 Dec 2026 06:49:05 GMT",
+    "fetched_at": "2026-12-14 17:23:50",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "엔비디아",
+      "실적 가이던스",
+      "반도체 바닥론"
+    ],
+    "reason": "엔비디아의 성장 전망치 하향 조정은 단기적으로 반도체 섹터 전반에 투자 심리 위축을 불러오나, 과도한 기대감을 낮추고 밸류에이션 바닥을 다지는 계기가 될 수 있음.",
+    "action_point": "반도체 섹터의 단기 변동성 확대에 대비하고 밸류에이션 매력이 높아지는 구간에서 분할 매수 준비"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+    "title_ko": "영국, 러시아가 에너지 사이버 공격 배후일 가능성 '거의 확실'하다고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+    "published": "Mon, 14 Dec 2026 08:22:43 GMT",
+    "fetched_at": "2026-12-14 17:23:32",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "사이버보안",
+      "에너지",
+      "방위산업"
+    ],
+    "keywords": [
+      "사이버공격",
+      "러시아",
+      "영국",
+      "에너지안보",
+      "지정학적 리스크"
+    ],
+    "reason": "러시아와 서방 간 지정학적 긴장이 고조되고 있으나, 실제 에너지 공급 타격은 제한적이어서 금융시장 전반의 충격은 크지 않습니다.",
+    "action_point": "사이버보안 및 방산 관련주 수혜 여부 점검"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "title_ko": "메타 서비스 장애로 인스타그램, 페이스북, 왓츠앱 접속 차단",
+    "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    "published": "Mon, 14 Dec 2026 06:41:02 GMT",
+    "fetched_at": "2026-12-14 17:23:47",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "통신/미디어",
+      "소프트웨어"
+    ],
+    "keywords": [
+      "메타",
+      "서비스 장애",
+      "인스타그램",
+      "페이스북"
+    ],
+    "reason": "핵심 플랫폼의 일시적 접속 장애는 단기적으로 기업의 광고 수익 손실 및 브랜드 신뢰도 하락으로 이어질 수 있으나, 매크로 전반에 미치는 영향은 제한적이다.",
+    "action_point": "단기 노이즈에 불과하므로 해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "G마켓, 티빙서 실시간 쇼핑 … OTT 연계해 판로 다양화",
+    "title_ko": "G마켓, 티빙서 실시간 쇼핑… OTT 연계해 판로 다양화",
+    "link": "https://www.mk.co.kr/news/business/12233837",
+    "published": "Mon, 14 Dec 2026 17:16:33 +09:00",
+    "fetched_at": "2026-12-14 17:24:13",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "이커머스",
+      "미디어/OTT",
+      "유통"
+    ],
+    "keywords": [
+      "G마켓",
+      "티빙",
+      "라이브커머스",
+      "OTT 연계"
+    ],
+    "reason": "이커머스 플랫폼과 OTT의 결합을 통한 판로 확대는 개별 기업의 마케팅 전략 변화이나, 거시경제나 전체 증시에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "무신사뷰티, 올영 겨냥한 '고객 유치전'",
+    "title_ko": "무신사뷰티, 올영 겨냥한 '고객 유치전'",
+    "link": "https://www.mk.co.kr/news/business/12233835",
+    "published": "Mon, 14 Dec 2026 17:16:32 +09:00",
+    "fetched_at": "2026-12-14 17:24:15",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "유통",
+      "이커머스",
+      "화장품"
+    ],
+    "keywords": [
+      "무신사뷰티",
+      "올리브영",
+      "갈아타영",
+      "이커머스경쟁"
+    ],
+    "reason": "국내 뷰티 유통 시장에서 CJ올리브영의 독점력에 대항하기 위한 무신사의 공격적인 마케팅으로, 오프라인 및 이커머스 섹터 내 경쟁 심화를 유발하나 거시경제적 파급력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "美 공략나선 K카페 … 한국식 메뉴로 도전",
+    "title_ko": "美 공략 나선 K카페... 한국식 메뉴로 도전",
+    "link": "https://www.mk.co.kr/news/business/12233833",
+    "published": "Mon, 14 Dec 2026 17:16:31 +09:00",
+    "fetched_at": "2026-12-14 17:24:18",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "식음료",
+      "프랜차이즈",
+      "유통"
+    ],
+    "keywords": [
+      "K푸드",
+      "메가커피",
+      "미국 진출",
+      "외식 프랜차이즈"
+    ],
+    "reason": "국내 프랜차이즈의 북미 시장 진출 확대는 관련 식음료 기업의 글로벌 성장 모멘텀을 강화하는 요인입니다.",
+    "action_point": "미국 진출 가시화되는 국내 식음료 및 프랜차이즈 관련주 수혜 여부 주시."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
     "title_ko": "이란, 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혀 화재 발생 주장",
     "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
@@ -2561,293 +2849,5 @@
     ],
     "reason": "한미 간 군사 인공지능(AI) 협력 강화가 북한을 자극하여 한반도 내 지정학적 긴장감을 높이고 코리아 디스카운트를 심화시킬 수 있음.",
     "action_point": "방산주 단기 모멘텀을 주시하되 국내 주식 비중 전반의 지정학적 리스크 프리미엄 점검"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "신현송 “한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 완화에 도움” - 경향신문",
-    "title_ko": "신현송 “한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 완화에 도움”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pak5BWHhrenZMMnRmYzRQV05Fb0p1V194dlkyc2FNX1dWSWo2dGZnLUpwbGpzcXFPMDR6Y0U0YWFYS00zSy1fZ3BPczlSdE9iUElLYkUxTnA0Zw?oc=5",
-    "published": "Tue, 08 Dec 2026 13:11:00 GMT",
-    "fetched_at": "2026-12-09 07:50:07",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "금융",
-      "환율",
-      "거시경제"
-    ],
-    "keywords": [
-      "K자형 양극화",
-      "금리 인상",
-      "원화 강세",
-      "신현송"
-    ],
-    "reason": "금리 인상과 원화 강세가 내수와 수출 간의 K자형 격차를 완화할 수 있다는 분석이나, 실제 통화정책 변화로 이어질지 매크로 지표를 통해 지속 확인이 필요하다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "신현송, ‘AI거품론’에 “2008년 금융위기와 달라” - Chosunbiz",
-    "title_ko": "신현송, 'AI 거품론'에 \"2008년 금융위기와 달라\"",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXI1b1VLd25sVDFKQ0N2b1J0RTNQZzB2bnB3bjJYSUhKRVhvakVBcFgtcUkzU3dYZVNqUmVqemVlT2VXYkI5VkFzZThHYnQ1TDVkaEg0WC1aQkt3eGdtbjNiQy1SSDdCcExSWWFvUkxnTDFidlhfTXBIRlRfNjRYNHZFSng2UdIBmgFBVV95cUxOMVlHOXVndmVnMUtHNnU3ekZpUXR1aXJMU0std2l2Qy1KdU1HdjRuczR3bjhocDNxREdka0MycjVNZXVVN0J4cHduNDhpaEg3Zjk1QVZsdEJ2Zko3VkJLTFdBVTNPRklmUFBOZmhMRzB6b3FyNUtRZFNZcWk0U2NmaS05RDkzNGRHdzJ1VV8tNDlQVDhJcjc5UWRn?oc=5",
-    "published": "Tue, 08 Dec 2026 14:49:00 GMT",
-    "fetched_at": "2026-12-09 07:50:16",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "신현송",
-      "AI거품론",
-      "2008년금융위기",
-      "BIS"
-    ],
-    "reason": "국제결제은행(BIS) 고위급 인사가 AI 열풍을 2008년 금융위기 당시의 서브프라임 모기지 사태와 선을 그으며, 기술주의 구조적 버블 붕괴 우려를 완화함.",
-    "action_point": "AI 및 반도체 관련 우량 기술주 비중 유지 또는 저가 매수 기회 모색"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는 - 한국경제",
-    "title_ko": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xX3c4eUhhajVOekhTNGMyNFMxZVVMZzVscFpRRWlpTnFRbXdpQ3lwUVVmUU85SUpmZ015aUdnaVQwSEcyTHBvd1dYb3ZqeDhkNDFXQ1BkVUI2Zw?oc=5",
-    "published": "Tue, 08 Dec 2026 22:00:09 GMT",
-    "fetched_at": "2026-12-09 07:50:22",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "정유/화학",
-      "항공",
-      "해운",
-      "에너지"
-    ],
-    "keywords": [
-      "국제유가",
-      "하향세",
-      "내년전망",
-      "수혜주",
-      "피해주"
-    ],
-    "reason": "국제유가의 하향세는 원가 부담을 낮추어 항공·해운 등 운송 업종에 호재로 작용하는 반면, 정유·화학 섹터의 실적에는 부정적인 영향을 미칩니다.",
-    "action_point": "정유 화학주 비중을 줄이고 항공 및 운송주 수혜 여부를 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[초점] 석유수급 위기 장기화…최고가격제 재정부담·비축유 운용체계 재정비 시급 - 에너지데일리",
-    "title_ko": "[초점] 석유수급 위기 장기화…최고가격제 재정부담·비축유 운용체계 재정비 시급",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTd1JMWjV5QVpyVHUzdGZWTzd6aG1GSmZGUFQ0SmZOckkwM1RjWW9MbWU2VlhUWHBHaEEtTEh1RnhtVktiSVhHcGV1Q2MzY25TRXRKOGg0eHlzdE10RUwzUUh2dW1ZVGVTZHl2cVpsY2VZUQ?oc=5",
-    "published": "Tue, 08 Dec 2026 22:10:28 GMT",
-    "fetched_at": "2026-12-09 07:50:26",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "에너지",
-      "정유",
-      "화학"
-    ],
-    "keywords": [
-      "석유수급",
-      "최고가격제",
-      "비축유",
-      "에너지위기"
-    ],
-    "reason": "석유 수급 불안이 장기화될 경우 에너지 가격 변동성이 확대되어 정유 및 화학 섹터의 비용 압박과 물가 상승 압력으로 작용할 수 있습니다.",
-    "action_point": "에너지 관련주 및 정유·화학 섹터의 비용 구조와 마진 변동성을 모니터링하며 비중을 조절하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“폭락한 엔비디아, 지금 사도 되나요?” … 젠슨 황 스캔들이 바꾼 AI 투자 지도",
-    "title_ko": "폭락한 엔비디아, 지금 사도 되나요? … 젠슨 황 스캔들이 바꾼 AI 투자 지도",
-    "link": "https://www.mk.co.kr/news/world/12229106",
-    "published": "Wed, 09 Dec 2026 07:00:00 +09:00",
-    "fetched_at": "2026-12-09 07:51:00",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "인공지능(AI)"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "AI 패권경쟁",
-      "PER"
-    ],
-    "reason": "AI 패권 경쟁과 기업 내 리스크 부각으로 인해 엔비디아를 비롯한 AI 섹터의 밸류에이션(PER) 재평가 압력이 커지고 있습니다.",
-    "action_point": "엔비디아 및 AI 관련 반도체 주식의 밸류에이션 점검 및 비중 조절 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "title_ko": "칼시와 월스트리트, 리스크 관리 목적의 스포츠 지수 개발",
-    "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-    "published": "Tue, 08 Dec 2026 16:48:19 GMT",
-    "fetched_at": "2026-12-09 07:49:16",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "대체투자",
-      "스포츠 베팅"
-    ],
-    "keywords": [
-      "Kalshi",
-      "CME",
-      "S&P",
-      "스포츠 선물",
-      "리스크 헷지"
-    ],
-    "reason": "대체투자 및 파생상품 시장의 저변이 스포츠 이벤트 영역까지 확장되고 있으나, 거시경제나 전통 자산 시장에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-    "title_ko": "트라피구라, 이란 전쟁 특수로 트레이더 및 임원 1,400명에게 80억 달러 지급",
-    "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-    "published": "Tue, 08 Dec 2026 15:27:32 GMT",
-    "fetched_at": "2026-12-09 07:49:26",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "원자재",
-      "에너지"
-    ],
-    "keywords": [
-      "트라피구라",
-      "원자재 트레이딩",
-      "배당",
-      "지정학적 리스크"
-    ],
-    "reason": "지정학적 위기로 인한 원자재 시장의 비정상적 수익이 특정 기업의 내부 보상으로 집중된 사안으로, 거시경제 전반에 미치는 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "title_ko": "앤트로픽, 암호 해독에 클로드 AI 모델 사용 제한",
-    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "published": "Tue, 08 Dec 2026 19:52:12 GMT",
-    "fetched_at": "2026-12-09 07:49:31",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "인공지능",
-      "보안"
-    ],
-    "keywords": [
-      "Anthropic",
-      "Claude AI",
-      "암호학",
-      "AI 규제"
-    ],
-    "reason": "AI 모델이 인터넷 보안의 취약점을 발견할 수 있다는 사실이 드러나며 AI 기술에 대한 잠재적 안보 위협과 규제 강화 가능성이 대두됨.",
-    "action_point": "사이버 보안 관련 규제 리스크가 AI 섹터에 미치는 영향 주시"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
-    "title_ko": "AI 매도세에 타격을 입다: 데이터센터 구축은 이 주식의 절반 이야기일 뿐",
-    "link": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-    "published": "Tue, 08 Dec 2026 20:54:56 GMT",
-    "fetched_at": "2026-12-09 07:49:43",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "테크",
-      "인공지능",
-      "방산",
-      "데이터센터"
-    ],
-    "keywords": [
-      "AI",
-      "데이터센터",
-      "부채",
-      "인수",
-      "방산 수요"
-    ],
-    "reason": "AI 데이터센터와 방산 부문의 수요는 긍정적이나, 과도한 부채와 고객사 납품 지연이 주가에 하방 압력으로 작용하고 있습니다.",
-    "action_point": "해당 기업 보유 시 부채 비율과 고객사 수주 잔고 지연 여부를 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "title_ko": "룰루레몬, 신발 사업 부문 철수 및 매출 감소 발표",
-    "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-    "published": "Tue, 08 Dec 2026 22:40:47 GMT",
-    "fetched_at": "2026-12-09 07:49:50",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "의류 및 소비재",
-      "소매업"
-    ],
-    "keywords": [
-      "룰루레몬",
-      "신발 사업 철수",
-      "매출 감소",
-      "구조조정"
-    ],
-    "reason": "핵심 성장 동력 중 하나였던 신발 사업에서의 철수와 매출 둔화는 브랜드의 성장 모멘텀 약화와 비용 부담을 시사하며 관련 소비재 섹터 투자 심리에 부정적 영향을 미칩니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "‘경제적 고립’ 100일…“이란 경제 붕괴 ‘대공황’” - KBS 뉴스",
-    "title_ko": "경제적 고립 100일… 이란 경제 붕괴 대공황",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tanpRTXRlOUdJUDk3bXJLY0k3MlMwd19nYmtwQ2FnUHN0YnItMDE3NGlWMkhyWEJPMDdYSlVzeFBOdmJXdlI1aWd5b3dySGctYkVtMVduUnhXZkk?oc=5",
-    "published": "Tue, 08 Dec 2026 21:10:00 GMT",
-    "fetched_at": "2026-12-09 07:49:58",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "방위산업"
-    ],
-    "keywords": [
-      "이란",
-      "경제 고립",
-      "원유",
-      "중동 리스크"
-    ],
-    "reason": "이란의 경제 고립 심화는 국지적 리스크이나 글로벌 원유 공급망에 미치는 영향은 제한적이며 지정학적 긴장만 유지시키는 수준임.",
-    "action_point": "중동 지정학적 리스크에 따른 유가 변동성 모니터링 외 포트폴리오 직접 조정 불필요"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란",
-    "title_ko": "출범 앞둔 PEF연합회 ‘행동주의’ 가입자격 논란",
-    "link": "https://www.mk.co.kr/news/stock/12228918",
-    "published": "Wed, 09 Dec 2026 07:50:00 +09:00",
-    "fetched_at": "2026-12-09 07:50:35",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "지주사",
-      "사모펀드"
-    ],
-    "keywords": [
-      "PEF연합회",
-      "행동주의 펀드",
-      "얼라인파트너스",
-      "의무공개매수"
-    ],
-    "reason": "사모펀드(PEF) 연합회 출범 과정에서 행동주의 펀드의 가입 자격을 두고 이해관계가 엇갈리며 국내 자본시장 내 거버넌스 및 주주환원 정책 관련 정책 방향성에 대한 논란이 지속되고 있습니다.",
-    "action_point": "국내 지주사 및 저PBR주의 주주환원 정책 관련 개별 기업별 모니터링 유지"
   }
 ]
