@@ -2,6 +2,264 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "title_ko": "미 상원, 2042년까지 미국 내 중국산 자동차 금지 법안 가결",
+    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "published": "Thu, 17 Dec 2026 00:52:38 GMT",
+    "fetched_at": "2026-12-17 17:06:16",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "자동차",
+      "이차전지",
+      "방위산업"
+    ],
+    "keywords": [
+      "중국산 자동차",
+      "미국 상원",
+      "공급망",
+      "지정학적 리스크"
+    ],
+    "reason": "미국이 국가 안보를 이유로 중국산 커넥티드 차량 및 관련 기술의 수입을 장기간 차단함에 따라, 미국 완성차 및 부품업체들의 반사이익이 기대되며 글로벌 공급망 재편이 가속화될 것입니다.",
+    "action_point": "중국 자동차 및 부품 공급망과 연계된 기업의 비중을 줄이고 미국 토종 완성차 및 밸류체인 수혜주에 주목하십시오."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+    "title_ko": "S&P 500의 2026년 상승세 유지 공방 속 주가지수 선물 상승",
+    "link": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+    "published": "Thu, 17 Dec 2026 07:49:22 GMT",
+    "fetched_at": "2026-12-17 17:06:08",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "대형 기술주",
+      "금융",
+      "사이버보안"
+    ],
+    "keywords": [
+      "주가지수 선물",
+      "기술주 반등",
+      "금리 인상 우려"
+    ],
+    "reason": "기술주 중심의 반등세가 이어지고 있으나, 금리 인상 및 사이버보안 관련 우려가 상존하며 시장 방향성이 팽팽하게 맞서고 있다.",
+    "action_point": "기술주 변동성 확대에 대비해 포트폴리오 내 리스크 관리 비중을 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "title_ko": "월스트리트, AI 부채에 경계감 확대... 그럼에도 자금 조달은 계속되는 분야는?",
+    "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "published": "Thu, 17 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-17 17:06:14",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "테크",
+      "인공지능",
+      "금융"
+    ],
+    "keywords": [
+      "AI 부채",
+      "데이터센터",
+      "자금 조달",
+      "월스트리트"
+    ],
+    "reason": "AI 수요는 지속되나 급증하는 인프라 투자 비용과 부채 리스크에 대한 월가의 경계감이 커지고 있어, 향후 대출 및 자금 조달 환경 변화가 관련 기업들의 밸류에이션에 부담으로 작용할 수 있습니다.",
+    "action_point": "과도한 부채에 의존하는 AI 인프라 관련 기업의 재무 건전성 점검 후 우량주 중심으로 포트폴리오 재편."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "'강남 집값 상징' 원베일리 3채중 1채꼴 매물로",
+    "title_ko": "강남 집값 상징 원베일리 3채 중 1채 꼴 매물 출하",
+    "link": "https://www.mk.co.kr/news/economy/12236825",
+    "published": "Thu, 17 Dec 2026 16:59:43 +09:00",
+    "fetched_at": "2026-12-17 17:06:40",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "부동산",
+      "건설"
+    ],
+    "keywords": [
+      "강남 아파트",
+      "원베일리",
+      "매물 증가",
+      "부동산 시장"
+    ],
+    "reason": "랜드마크 단지의 매물 적체는 서울 핵심지 부동산 시장의 단기 과열 해소 및 가격 조정 압력으로 작용할 가능성이 큼.",
+    "action_point": "서울 수도권 주택 매수 타이밍을 늦추고 시장 추이를 관망할 것"
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "title_ko": "소상공인들이 자체 손실에 베팅하고 있다. 이것이 성과로 이어질 수 있는 방법",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "published": "Thu, 17 Dec 2026 05:07:40 GMT",
+    "fetched_at": "2026-12-17 17:06:06",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "핀테크",
+      "스몰 비즈니스"
+    ],
+    "keywords": [
+      "예측 시장",
+      "헤징",
+      "운영 리스크",
+      "유동성"
+    ],
+    "reason": "소상공인이 운영 리스크 헤지를 위해 예측 시장을 활용하기 시작했으나, 낮은 유동성과 베이시스 리스크로 인해 전반적인 거시경제 및 금융 시장에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+    "title_ko": "엑손모빌, 파푸아뉴기니에 145억 달러 투자... 아시아 에너지 시장 겨냥",
+    "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+    "published": "Thu, 17 Dec 2026 08:01:06 GMT",
+    "fetched_at": "2026-12-17 17:06:11",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "원자재"
+    ],
+    "keywords": [
+      "엑손모빌",
+      "LNG",
+      "파푸아뉴기니",
+      "아시아 에너지"
+    ],
+    "reason": "대규모 LNG 프로젝트 투자는 글로벌 에너지 공급망을 확대하고 아시아 지역의 가스 수급 안정화에 기여할 것입니다.",
+    "action_point": "에너지 및 LNG 관련 인프라 섹터의 장기 수혜 여부를 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+    "title_ko": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+    "link": "https://www.mk.co.kr/news/society/12236831",
+    "published": "Thu, 17 Dec 2026 16:59:46 +09:00",
+    "fetched_at": "2026-12-17 17:06:29",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "부동산",
+      "건설"
+    ],
+    "keywords": [
+      "LH",
+      "공공재건축",
+      "광진중곡아파트",
+      "재건축",
+      "주택공급"
+    ],
+    "reason": "공공재건축 사업의 첫 시행계획인가로 서울 도심 주택 공급 가시화의 신호탄이나, 시장 전반의 수급에 미치는 영향은 국지적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "광진 자양7구역, 45층·1065가구로",
+    "title_ko": "광진 자양7구역, 45층·1065가구로",
+    "link": "https://www.mk.co.kr/news/realestate/12236829",
+    "published": "Thu, 17 Dec 2026 16:59:45 +09:00",
+    "fetched_at": "2026-12-17 17:06:32",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "건설",
+      "부동산"
+    ],
+    "keywords": [
+      "자양7구역",
+      "재건축",
+      "서울시 도시계획위원회",
+      "한강변 주거단지"
+    ],
+    "reason": "서울 한강변 주요 정비사업의 속도가 가속화되면서 서울시 내 주택 공급 기대감이 확대되고 관련 건설 섹터에 긍정적이나, 거시 경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "서울 핵심지 정비사업 진행 상황을 주시하고 수혜 건설주 선별 접근"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "아파트 수선충당금 5년새 46% 뛰었다",
+    "title_ko": "아파트 수선충당금 5년새 46% 뛰었다",
+    "link": "https://www.mk.co.kr/news/society/12236828",
+    "published": "Thu, 17 Dec 2026 16:59:45 +09:00",
+    "fetched_at": "2026-12-17 17:06:35",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "부동산",
+      "건설/건축자재"
+    ],
+    "keywords": [
+      "장기수선충당금",
+      "아파트 노후화",
+      "주거비용"
+    ],
+    "reason": "노후 아파트의 유지보수 비용 급증은 거주자의 실질 주거비 부담을 높여 구축 아파트의 투자 매력을 저하시키고 리모델링 수요를 자극할 수 있음.",
+    "action_point": "구축 아파트 보유 시 추가 유지비용 증가를 반영하여 수익률을 재산정하고 리모델링 수혜주 선별 검토."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애",
+    "title_ko": "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애",
+    "link": "https://www.mk.co.kr/news/realestate/12236826",
+    "published": "Thu, 17 Dec 2026 16:59:44 +09:00",
+    "fetched_at": "2026-12-17 17:06:37",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "부동산",
+      "건설"
+    ],
+    "keywords": [
+      "수도권 아파트",
+      "부동산 조정",
+      "김포",
+      "평택",
+      "부동산 양극화"
+    ],
+    "reason": "서울 부동산 시장의 온기가 외곽 지역으로 확산되지 못하고 오히려 하락세가 빠르게 반영되며 수도권 주택 시장의 양극화가 심화되고 있음을 시사합니다.",
+    "action_point": "수도권 외곽 지역의 레버리지 투자 자산 비중을 축소하고 서울 핵심지 위주로 포트폴리오를 재편하십시오."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“새 모델 비싸다면 중고라도”…스마트폰 제조사들, 고객 붙잡기 경쟁",
+    "title_ko": "“새 모델 비싸다면 중고라도”…스마트폰 제조사들, 고객 붙잡기 경쟁",
+    "link": "https://www.mk.co.kr/news/it/12236824",
+    "published": "Thu, 17 Dec 2026 16:58:43 +09:00",
+    "fetched_at": "2026-12-17 17:06:43",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "IT",
+      "스마트폰",
+      "부품"
+    ],
+    "keywords": [
+      "스마트폰",
+      "중고폰",
+      "보상판매",
+      "교체주기"
+    ],
+    "reason": "소비자 교체 주기 장기화로 제조사들이 중고폰 프로그램 등 락인(Lock-in) 전략을 강화하고 있으나, 거시경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
     "title_ko": "유럽 주요 중앙은행, 연준 이어 연말 금리 인상 단행 전망",
     "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
@@ -2585,269 +2843,5 @@
     ],
     "reason": "AI 확산에 따른 전력 부족과 지정학적 공급망 리스크로 인해 유럽 내 에너지 기술 및 저장장치 관련 스타트업으로 자본이 집중되며 관련 섹터의 구조적 성장이 예상됩니다.",
     "action_point": "유럽 청정에너지 및 배터리·ESS 관련 테마형 ETF 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "A pro-business mayor is shaking up France’s presidential race",
-    "title_ko": "친기업 성향의 시장, 프랑스 대선 판도를 뒤흔들다",
-    "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-    "published": "Sat, 12 Dec 2026 11:17:34 GMT",
-    "fetched_at": "2026-12-12 20:37:55",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "유럽 주식",
-      "국채",
-      "외환"
-    ],
-    "keywords": [
-      "프랑스 대선",
-      "데이비드 리스나르",
-      "친기업",
-      "재정 개혁"
-    ],
-    "reason": "프랑스 대선에서 친기업 성향의 후보가 부상하며 강한 국가 개혁을 예고해, 향후 프랑스 재정건전성 개선 기대감과 유럽 자산 시장에 긍정적 심리를 제공합니다.",
-    "action_point": "유럽 자산 및 프랑스 증시 변동성 확대 여부를 주시하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“많이 사용할수록 똑똑해져”…李대통령, 15일 ‘모두의 AI’ 출시 앞두고 이용 독려",
-    "title_ko": "이재명 대통령, 15일 '모두의 AI' 출시 앞두고 이용 독려",
-    "link": "https://www.mk.co.kr/news/politics/12232707",
-    "published": "Sat, 12 Dec 2026 19:32:34 +09:00",
-    "fetched_at": "2026-12-12 20:38:20",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "통신",
-      "인공지능"
-    ],
-    "keywords": [
-      "모두의 AI",
-      "SKT",
-      "KT",
-      "카카오",
-      "정부정책"
-    ],
-    "reason": "정부 주도의 전 국민 AI 서비스 출범으로 관련 통신 및 플랫폼 기업의 국내 시장 침투율이 상승하고 정책적 수혜가 예상됩니다.",
-    "action_point": "국내 AI 및 통신 섹터 관련 수혜주 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Around 700 injured, others killed in Serbian defense facility blast",
-    "title_ko": "세르비아 방위산업 시설 폭발로 약 700명 부상 및 사상자 발생",
-    "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-    "published": "Sat, 12 Dec 2026 10:08:16 GMT",
-    "fetched_at": "2026-12-12 20:37:57",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "세르비아",
-      "방위시설",
-      "폭발사고",
-      "지정학"
-    ],
-    "reason": "동유럽 내 주요 방산 시설의 대규모 폭발 사고로 인해 해당 지역의 지정학적 긴장감이 고조되고 글로벌 방산 공급망에 일시적 차질이 우려됨.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
-    "title_ko": "라이언에어와 위즈에어를 포함한 유럽 저가 항공사들, 대규모 개인정보 유출 발생",
-    "link": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
-    "published": "Sat, 12 Dec 2026 09:02:13 GMT",
-    "fetched_at": "2026-12-12 20:38:00",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "항공",
-      "사이버보안"
-    ],
-    "keywords": [
-      "개인정보 유출",
-      "라이언에어",
-      "위즈에어",
-      "결제 프로세서"
-    ],
-    "reason": "항공사 결제 처리 업체의 보안 사고로 고객 정보가 유출되어 단기적으로 기업 신뢰도 하락 및 보안 비용 증가가 우려됩니다.",
-    "action_point": "유럽 항공주 비중 축소 검토 및 사이버보안 관련주 수혜 여부 주시"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "사이버 전쟁, 한국은 반격할 준비 됐나 - 주간조선",
-    "title_ko": "사이버 전쟁, 한국은 반격할 준비 됐나",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQTZza01rUkxFSHFWUVR2c0RlTzNxZ3hxb3JxVHJ0d2VBcnN3NlJ4bUFIV2VERTk2Y0lkMlRVOVQ2TElIRGxHMHJNdE1MT1lxMFA2UW9ZcGMxdDdfSC1ZR181eTBjcGVoVkU4?oc=5",
-    "published": "Sat, 12 Dec 2026 05:00:00 GMT",
-    "fetched_at": "2026-12-12 20:38:06",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "보안",
-      "방위산업"
-    ],
-    "keywords": [
-      "사이버 전쟁",
-      "보안",
-      "반격"
-    ],
-    "reason": "사이버 안보의 중요성이 대두되고 있으나, 거시경제나 금융시장에 직접적인 단기 충격을 주기보다는 보안 및 방산 섹터 내 개별 이슈에 가깝습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "‘우정의 다리’에 드리운 전쟁의 그림자…나르바 국경 르포 - KBS 뉴스",
-    "title_ko": "‘우정의 다리’에 드리운 전쟁의 그림자…나르바 국경 르포",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DMTRsYlFKTk1VbExuSm80SmRDSmJGOGZwZm9rSWtxTlJ5LUFjS29PeFJFM2RqRDh1d3JOSHEtTHJqSklVeGU2TGlWQlBQRnM1Y3hqVWhVZEhkeXo2dUVxRUF0Z3NQUQ?oc=5",
-    "published": "Sat, 12 Dec 2026 06:20:46 GMT",
-    "fetched_at": "2026-12-12 20:38:14",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "방산",
-      "에너지",
-      "지정학 리스크"
-    ],
-    "keywords": [
-      "러시아",
-      "나토",
-      "나르바 국경",
-      "지정학적 리스크"
-    ],
-    "reason": "러시아와 나토 접경지역의 긴장 고조는 유럽발 지정학적 불안을 심화시키고 글로벌 위험 회피 심리를 자극할 수 있음.",
-    "action_point": "유럽 지정학 리스크에 따른 원자재 및 방산 섹터 변동성 주시"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "title_ko": "연준 굴스비 \"인플레이션 악화 우려\", 월러 \"추가 금리 인상 주장\"",
-    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "published": "Fri, 11 Dec 2026 19:52:02 GMT",
-    "fetched_at": "2026-12-12 06:35:15",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "채권",
-      "주식",
-      "외환"
-    ],
-    "keywords": [
-      "연준",
-      "인플레이션",
-      "금리 인상",
-      "굴스비",
-      "월러"
-    ],
-    "reason": "연준 주요 인사들의 매파적 발언으로 추가 금리 인상 및 고금리 장기화 우려가 부각되어 글로벌 증시와 채권 시장에 하방 압력으로 작용합니다.",
-    "action_point": "주식 포트폴리오 내 고밸류에이션 성장주 비중을 축소하고 현금성 자산 및 단기 채권 비중을 확대하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "title_ko": "미국의 대(對)이란 해상 봉쇄, 테헤란의 원유 수입 소진으로 지정학적 긴장 고조 가능성",
-    "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "published": "Fri, 11 Dec 2026 20:23:20 GMT",
-    "fetched_at": "2026-12-12 06:35:24",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "운송",
-      "거시경제"
-    ],
-    "keywords": [
-      "이란",
-      "해상 봉쇄",
-      "원유 가격",
-      "지정학적 리스크",
-      "중동 정세"
-    ],
-    "reason": "중동 지역의 군사적 긴장 고조는 하락세를 보이던 원유 공급 전망을 완전히 뒤집어 유가 급등과 인플레이션 압력을 재발시킬 수 있습니다.",
-    "action_point": "에너지 및 원자재 관련 자산 비중을 확대하고 지정학적 리스크 헤지를 위한 포트폴리오를 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-    "title_ko": "미 하원의원, \"엔비디아 젠슨 황은 국가보다 현금에 집중했다\" 비판",
-    "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-    "published": "Fri, 11 Dec 2026 14:46:51 GMT",
-    "fetched_at": "2026-12-12 06:35:21",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "엔비디아",
-      "수출 통제",
-      "지정학적 리스크",
-      "미중 갈등"
-    ],
-    "reason": "미 의회의 엔비디아 대중국 수출 통제 준수 여부 압박이 심화되면서 글로벌 반도체 공급망 및 빅테크 규제 리스크가 확대되고 있음.",
-    "action_point": "엔비디아 및 관련 빅테크 주식의 규제 리스크 모니터링 및 단기 비중 조절 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-    "title_ko": "트럼프, 푸틴이 우크라이나 전쟁에서 '휴일 휴전'에 합의했다고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-    "published": "Fri, 11 Dec 2026 18:05:32 GMT",
-    "fetched_at": "2026-12-12 06:35:29",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "유럽 주식"
-    ],
-    "keywords": [
-      "트럼프",
-      "푸틴",
-      "우크라이나 전쟁",
-      "휴전",
-      "지정학적 리스크"
-    ],
-    "reason": "우크라이나 전쟁 관련 휴전 및 협상 가능성 대두는 지정학적 리스크를 완화하고 에너지 및 원자재 가격 하방 압력으로 작용할 수 있습니다.",
-    "action_point": "방위산업 주식 비중 축소 검토 및 유럽계 자산 비중 확대 기회 모색"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
-    "title_ko": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
-    "link": "https://www.mk.co.kr/news/stock/12232450",
-    "published": "Sat, 12 Dec 2026 06:12:55 +09:00",
-    "fetched_at": "2026-12-12 06:35:53",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "증권",
-      "반도체",
-      "대형주"
-    ],
-    "keywords": [
-      "코스피",
-      "AI투자",
-      "미국긴축",
-      "목표치하향"
-    ],
-    "reason": "AI 투자 거품론과 미국의 추가 긴축 우려로 인해 증권사들이 국내 증시 전망을 하향 조정하며 변동성 장세가 확대되고 있습니다.",
-    "action_point": "국내 주식 포트폴리오의 변동성 대비 위험 관리를 강화하고 현금 비중을 점진적으로 확대하라."
   }
 ]
