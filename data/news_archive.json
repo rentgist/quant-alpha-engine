@@ -1,5 +1,307 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "title_ko": "유럽 주요 중앙은행, 연준 이어 연말 금리 인상 단행 전망",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+    "fetched_at": "2026-12-17 10:59:26",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "부동산",
+      "채권"
+    ],
+    "keywords": [
+      "유럽중앙은행",
+      "영국은행",
+      "금리인상",
+      "통화정책"
+    ],
+    "reason": "유럽중앙은행(ECB)과 영국의 금리 인상 예고는 글로벌 유동성 긴축 기조를 장기화하여 위험자산 심리에 부정적 영향을 미칩니다.",
+    "action_point": "유럽계 자산 비중을 축소하고 글로벌 금리 민감주 및 부동산 익스포저를 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 서울중앙지법, 전체판사회의 소집 요건 충족…대법원장 탄핵 논의 - KBS 뉴스",
+    "title_ko": "[속보] 서울중앙지법, 전체판사회의 소집 요건 충족…대법원장 탄핵 논의",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUVRxNm9FSXplYV9ydVVBMjc2N3ZFUnBmY015UXoxTlpmOWdmaHRWQlhoUE5VckxUZndYbE5Dc19PeXphc3Njd29PQUlDYXVIZjI2NTllb3BpRVU?oc=5",
+    "published": "Thu, 17 Dec 2026 00:45:00 GMT",
+    "fetched_at": "2026-12-17 10:59:50",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "국내증시"
+    ],
+    "keywords": [
+      "대법원장 탄핵",
+      "사법부 리스크",
+      "정치적 불확실성"
+    ],
+    "reason": "사법부 수뇌부 탄핵 논의 등 극단적인 국내 정치적 리스크는 국가 시스템 신뢰도를 저하시켜 외국인 투자자의 자금 이탈 및 원화 약세 요인으로 작용할 수 있습니다.",
+    "action_point": "국내 증시의 정치적 변동성 확대에 대비해 포트폴리오 내 현금 비중을 점검하고 원화 자산 노출도를 관리하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "title_ko": "애보트 텍사스 주지사, TSMC의 220억 달러 규모 텍사스 투자 확정으로 치적 다지기",
+    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+    "published": "Wed, 16 Dec 2026 23:18:14 GMT",
+    "fetched_at": "2026-12-17 10:59:15",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT",
+      "건설/인프라"
+    ],
+    "keywords": [
+      "TSMC",
+      "텍사스",
+      "반도체 공장",
+      "설비투자"
+    ],
+    "reason": "TSMC의 대규모 미국 내 설비투자는 반도체 공급망 재편을 가속화하며 관련 장비 및 인프라 섹터에 긍정적인 모멘텀을 제공합니다.",
+    "action_point": "미국 반도체 공급망 및 밸류체인 관련주에 대한 비중 유지."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "title_ko": "미국과 한국 당국자들, 워싱턴이 삼성의 지분을 원했다는 보도 부인",
+    "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    "published": "Thu, 17 Dec 2026 01:34:16 GMT",
+    "fetched_at": "2026-12-17 10:59:18",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT"
+    ],
+    "keywords": [
+      "삼성전자",
+      "미국",
+      "지분",
+      "반도체법"
+    ],
+    "reason": "FT의 오보로 촉발된 지정학적·정책적 불확실성이 양국 정부의 부인으로 빠르게 해소되며 삼성전자 관련 루머 리스크가 소멸됨.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+    "title_ko": "트럼프, 로이터 통신에 시진핑 주석과 만찬에서 AI 안전장치에 대해 논의했다고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+    "published": "Wed, 16 Dec 2026 23:20:43 GMT",
+    "fetched_at": "2026-12-17 10:59:29",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "기술",
+      "반도체",
+      "인공지능"
+    ],
+    "keywords": [
+      "도널드 트럼프",
+      "시진핑",
+      "AI 안전장치",
+      "미중 관계"
+    ],
+    "reason": "미중 정상 간 AI 규제 및 협력 가능성이 시사되었으나 구체적인 제재 완화나 정책적 합의로 이어지지 않아 시장에 미치는 영향은 제한적입니다.",
+    "action_point": "미중 AI 규제 관련 뉴스 흐름을 주시하되 포트폴리오 변동은 자제."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[내년 韓경제] 반도체發 설비투자 호황 지속…건설도 기지개 - 연합인포맥스",
+    "title_ko": "[내년 韓경제] 반도체發 설비투자 호황 지속…건설도 기지개",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80aGd6N1lKamhGOG1QcU8tMUkzSmJSNnVLU2xPZ2JaMkxCV2hOaW52QXlDM3Z1UlNuaWotUmF2VVBHRXRJTzRTRG15UlBDVWM4em1GT3I0UUhkZnFWQnJ0Q2h4Z2g2M1poTWdhMUZBMHY?oc=5",
+    "published": "Wed, 16 Dec 2026 23:40:00 GMT",
+    "fetched_at": "2026-12-17 10:59:34",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "건설",
+      "기계/장비"
+    ],
+    "keywords": [
+      "설비투자",
+      "반도체",
+      "건설경기",
+      "한국경제"
+    ],
+    "reason": "반도체 중심의 설비투자 확대와 건설 경기 회복세가 내년 국내 기업들의 실적 개선과 경기 회복 모멘텀으로 작용할 전망입니다.",
+    "action_point": "반도체 소부장 및 수혜 기대 건설주에 대한 비중을 유지하고 실적 개선주 선별 매수."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\" - 연합뉴스TV",
+    "title_ko": "[속보] 트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04TkRiN3hxNmM0MmNqQnVLcF9pRUFFX0JjaWV2N2pocjVaWkZRdzk2b1RFTzNQb2JrbmRUUHFGMjdnMGt0akRsMVR3VElvcGJGS1NCa1RnSldMZ2pCOGNnSHZUVlI3eUk?oc=5",
+    "published": "Wed, 16 Dec 2026 22:44:00 GMT",
+    "fetched_at": "2026-12-17 10:59:45",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT/기술주"
+    ],
+    "keywords": [
+      "트럼프",
+      "반도체",
+      "미중 갈등",
+      "중국"
+    ],
+    "reason": "첨단 반도체 규제는 유지하되 레거시 반도체 분야의 협력 가능성을 시사하여, 국내 반도체 전반에 미치는 영향은 제한적이나 대중국 수출 불확실성이 일부 완화될 수 있음.",
+    "action_point": "레거시 반도체 및 장비주의 대중국 수출 여건 변화 모니터링"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 트럼프 “시진핑과 북한 논의했다” - 중앙일보",
+    "title_ko": "[속보] 트럼프 “시진핑과 북한 논의했다”",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaEY4TkNDUzZ3eU1KbEVlcVRPQ1oxQXBCQzlCY29pZDVJSzRxYWxZakdXcEEzVDFfT3ZxelBoemE1YkIyZXJLczVyVGthT2YtMlppY2tn?oc=5",
+    "published": "Wed, 16 Dec 2026 22:43:07 GMT",
+    "fetched_at": "2026-12-17 10:59:47",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방산",
+      "지정학적 리스크 관련주"
+    ],
+    "keywords": [
+      "트럼프",
+      "시진핑",
+      "북한",
+      "지정학"
+    ],
+    "reason": "미·중 정상 간 북한 관련 논의는 한반도 지정학적 리스크에 간접적 영향을 미치나, 구체적 합의나 위기 고조 시그널이 없어 시장 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "title_ko": "찰스 슈밥의 씽크오어스윔(Thinkorswim) 거래 플랫폼 접속 장애 발생",
+    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "published": "Wed, 16 Dec 2026 22:11:21 GMT",
+    "fetched_at": "2026-12-17 10:59:07",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "핀테크"
+    ],
+    "keywords": [
+      "찰스 슈밥",
+      "플랫폼 장애",
+      "씽크오어스윔"
+    ],
+    "reason": "개별 브로커리지 플랫폼의 일시적 기술 결함으로, 글로벌 매크로 환경이나 전체 금융 시장에 미치는 구조적 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "title_ko": "마이크로소프트와 아마존, 트럼프의 자발적 AI 안전 협약 동참",
+    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "published": "Thu, 17 Dec 2026 01:22:57 GMT",
+    "fetched_at": "2026-12-17 10:59:11",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "소프트웨어",
+      "빅테크"
+    ],
+    "keywords": [
+      "AI 안전",
+      "규제",
+      "마이크로소프트",
+      "아마존"
+    ],
+    "reason": "자발적인 AI 안전 협약 참여는 단기적으로 빅테크 기업에 큰 재무적 타격을 주지 않으나, 향후 공식 규제 환경 변화에 선제적으로 대응하는 요인으로 작용합니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "title_ko": "인디아 뉴스레터 내부: 트럼프는 인도에서 보잉의 호황을 원하지만, 인도 항공사들은 아직 준비되지 않았을 수 있다",
+    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "published": "Thu, 17 Dec 2026 01:14:18 GMT",
+    "fetched_at": "2026-12-17 10:59:20",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "항공",
+      "방산/우주항공",
+      "물류"
+    ],
+    "keywords": [
+      "보잉",
+      "인도 항공시장",
+      "트럼프",
+      "수익성"
+    ],
+    "reason": "인도의 가파른 항공 수요 성장에도 불구하고 구조적 수익성 악화 우려가 상존하여 보잉 등 관련 제조사에 미치는 실질적 단기 수혜는 제한적일 것임",
+    "action_point": "보잉 관련 투자 시 인도 항공사의 재무 건전성과 발주 실현 가능성을 보수적으로 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "(설명) 서울경제, \"노동장관도 정년 연장 부작용 인정…대책은 나랏돈 땜질인가\" 기사 관련 - 대한민국 정책브리핑",
+    "title_ko": "서울경제 '노동장관도 정년 연장 부작용 인정…대책은 나랏돈 땜질인가' 기사 관련",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTjV4RWR6bmRDNnhJUWV4eXhQNUh6Q05Tdy0xSS1LRG1TRzUyaVgxeHZhTXV3OXVFYTB0ajRTdFdDOHFocW1rV0g1X1VROXdxM3hHeTl5SlQ3TnNaZkcwUVoyakhaWnlqQjFKWHctbw?oc=5",
+    "published": "Thu, 17 Dec 2026 01:50:22 GMT",
+    "fetched_at": "2026-12-17 10:59:38",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "고용시장",
+      "재정정책"
+    ],
+    "keywords": [
+      "정년 연장",
+      "노동장관",
+      "재정부담",
+      "고용정책"
+    ],
+    "reason": "정년 연장에 따른 부작용과 재정 투입 논란은 장기적인 연금 및 재정 건전성에 영향을 미치나, 단기 금융시장 및 자산 가격에 미치는 직접적인 충격은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 로이터 發 - 전남일보|진일보",
+    "title_ko": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 로이터 발",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YYVh1dlhweDVSeS1NYl9ZY2ZpYUxMeEN0Y2NaRHVHOWFLT1VDbkZrVDhoMmExLUdhdEZqdlBOQW5GYVBVMlcyelFBR3VnalNZNTJvY053Sm9xTTRhWmREa3JLT2VpZ051WlJWUW95WQ?oc=5",
+    "published": "Wed, 16 Dec 2026 22:46:10 GMT",
+    "fetched_at": "2026-12-17 10:59:41",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "지정학 리스크"
+    ],
+    "keywords": [
+      "트럼프",
+      "시진핑",
+      "북한",
+      "지정학적 리스크"
+    ],
+    "reason": "미·중 정상 간 북한 관련 논의는 한반도 지정학적 리스크에 간접적 영향을 줄 수 있으나, 구체적인 정책이나 충돌로 이어지지 않아 시장에 미치는 실질적 파급력은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "이 대통령, 19일 트럼프 대통령과 정상회담…경제·안보 협력 논의 - 정책브리핑",
@@ -2547,309 +2849,5 @@
     ],
     "reason": "AI 투자 거품론과 미국의 추가 긴축 우려로 인해 증권사들이 국내 증시 전망을 하향 조정하며 변동성 장세가 확대되고 있습니다.",
     "action_point": "국내 주식 포트폴리오의 변동성 대비 위험 관리를 강화하고 현금 비중을 점진적으로 확대하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-    "title_ko": "오픈AI, 이전 모델의 미지근한 반응 이후 GPT-6.3 아스트라 공개",
-    "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "published": "Fri, 11 Dec 2026 19:00:01 GMT",
-    "fetched_at": "2026-12-12 06:35:32",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "인공지능",
-      "반도체"
-    ],
-    "keywords": [
-      "OpenAI",
-      "GPT-6.3 Astra",
-      "인공지능"
-    ],
-    "reason": "오픈AI의 신속한 신제품 출시는 AI 소프트웨어 경쟁 심화와 관련 밸류체인에 대한 투자 심리를 회복시키는 요인으로 작용함.",
-    "action_point": "AI 하드웨어 및 관련 소프트웨어 섹터의 기술 경쟁력과 수혜주 모니터링 강화"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-    "title_ko": "넷플릭스, 아마존과 폭스-유비시온 제치고 2030·2034년 월드컵 미국 중계권 확보",
-    "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-    "published": "Fri, 11 Dec 2026 19:48:24 GMT",
-    "fetched_at": "2026-12-12 06:35:35",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "미디어",
-      "엔터테인먼트",
-      "스트리밍"
-    ],
-    "keywords": [
-      "넷플릭스",
-      "월드컵",
-      "중계권",
-      "스포츠중계"
-    ],
-    "reason": "넷플릭스가 대형 스포츠 이벤트 중계권을 확보하며 라이브 콘텐츠 시장으로 적극 진출, 가입자 락인 및 광고 수익 다변화에 긍정적입니다.",
-    "action_point": "미디어 스트리밍 섹터 내 넷플릭스의 경쟁력 강화 수혜주 점검 및 비중 유지."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "이란, 미국의 경제 압박 속 전국 관공서 또 폐쇄 - VOA 한국어 홈페이지",
-    "title_ko": "이란, 미국의 경제 압박 속 전국 관공서 또 폐쇄",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMlk4X3FWcnZvSFBkNm9IN1k4ZzV1YWI0Z3RKYlFPUWFLMm1TYk1Mbk1DSlJvV0g5SC1EeXRpUV9Kd1RSNlgyaWFOV0dWWVVGT3dJVEpBQjNyQ2PSAV5BVV95cUxPRko0ZWNUdzVpMjhqNlA1Tll0VTV3X2U0VS1zczZvaWVPS2lRdXBCRmR5dFAwT3p4azBNZ1oyb1o5OUg4R0VDYXVnRUNTdzJFR2FNVG10X01henhseEJB?oc=5",
-    "published": "Fri, 11 Dec 2026 20:34:53 GMT",
-    "fetched_at": "2026-12-12 06:35:39",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "원자재"
-    ],
-    "keywords": [
-      "이란",
-      "미국",
-      "경제제재",
-      "중동 리스크"
-    ],
-    "reason": "이란의 경제적 혼란 가중과 미국의 압박 지속은 중동 지정학적 리스크를 높여 국제 유가 변동성을 확대할 수 있습니다.",
-    "action_point": "국제 유가 변동성 확대에 대비해 에너지 및 방산 섹터의 포트폴리오 비중을 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "‘푸틴과 함께 하는 한 해의 성과’ 무엇?···전쟁 지속 의지 보이는 푸틴에 국민은 “전쟁 언제 끝나나” - 경향신문",
-    "title_ko": "‘푸틴과 함께 하는 한 해의 성과’ 무엇?···전쟁 지속 의지 보이는 푸틴에 국민은 “전쟁 언제 끝나나”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSNVJBNUcyalJpWjBGbFhhMDMyTk9LTFpudWtna2dOYk95elY3X3hiUmJnU0UwQUc3aUxKRGZ5Q0VtbUttX284dzBRakQzVDB5Q21RdUppd3QtUQ?oc=5",
-    "published": "Fri, 11 Dec 2026 08:25:00 GMT",
-    "fetched_at": "2026-12-12 06:35:45",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "원자재"
-    ],
-    "keywords": [
-      "푸틴",
-      "우크라이나 전쟁",
-      "지정학적 리스크",
-      "에너지 가격"
-    ],
-    "reason": "러시아의 우크라이나 전쟁 장기화 의지 표명은 글로벌 공급망 불안과 원자재 및 에너지 가격의 변동성을 지속시키는 요인으로 작용합니다.",
-    "action_point": "방산 및 에너지 섹터의 지정학적 리스크 헤지 비중을 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "title_ko": "프린시펄 시스템 장애: 아메리칸 익스프레스와 맥코믹, 401(k) 제공업체 중단 사태 지속 경고",
-    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-    "published": "Fri, 11 Dec 2026 17:19:37 GMT",
-    "fetched_at": "2026-12-12 06:35:19",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "핀테크"
-    ],
-    "keywords": [
-      "Principal Financial",
-      "401k",
-      "미국 퇴직연금",
-      "시스템 장애"
-    ],
-    "reason": "주요 퇴직연금(401k) 서비스 제공업체의 전산 장애로 인한 기업들의 행정 차질은 해당 금융사의 운영 리스크 및 신뢰도 하락 요인으로 작용합니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-    "title_ko": "주식시장이 조용한 금요일, 누군가 VIX '아마겟돈' 콜옵션을 대거 매수하다",
-    "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-    "published": "Fri, 11 Dec 2026 20:15:33 GMT",
-    "fetched_at": "2026-12-12 06:35:26",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "옵션 및 파생상품",
-      "변동성"
-    ],
-    "keywords": [
-      "VIX",
-      "옵션",
-      "아마겟돈 콜",
-      "변동성"
-    ],
-    "reason": "기관 또는 고액 자산가의 특정 헤지 베팅으로 보이며, 시장 전반의 방향성 변화보다는 단기 tail risk에 대한 방어 성격이 강함.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "전쟁서 아들 잃은 아이젠코트, 취임 직후 \"이스라엘 치유하겠다\" - MBC 뉴스",
-    "title_ko": "전쟁서 아들 잃은 아이젠코트, 취임 직후 \"이스라엘 치유하겠다\"",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOVmZuSWlaV1ZZeGlUSHBfNGFzOXU1YVU0dzdPenhQcHEwWWtxQy1xWG9UZDUtVHhmZXFGN2VuSzNRRmI0ZVVTYTE3UjdMVXRhVk0tZ0lLNm5CbEZILS1kTmZOQ0FqLUpoMUMwRXNEZzh1WjVrbmfSAXZBVV95cUxOa0lXcFRLNzAtcnZmQ3poMjVQeEd0dFp6bTVwYXhsT2JHYmVJWHVtN0xFeDEtOF9Ram9MUnFHU1Q0WnRxSm1Fa2VXbEpmZ09nSzVyM2ZqS1Q3em9YeDU1MG1FYWxMNHZ1QnVXTnM2OXp5Ukl0bkRn?oc=5",
-    "published": "Fri, 11 Dec 2026 16:32:28 GMT",
-    "fetched_at": "2026-12-12 06:35:41",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "에너지"
-    ],
-    "keywords": [
-      "이스라엘",
-      "아이젠코트",
-      "중동정세"
-    ],
-    "reason": "이스라엘 내부 정치 변화가 중동 지정학적 리스크에 미치는 영향은 제한적이며 글로벌 금융시장에 직접적인 충격은 크지 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동 - MBC 뉴스",
-    "title_ko": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0d0tfT3pHUUl3dDVzLXZIazF0VEFXWm9yU0hOUXBUc0VKTGdfRnRCWERQQ1IxSjNkVkJadWpzU2pGY05Db2h6VUtHOGE5VmQwVVVLcXRfMGlKUzBNZE5ZcV9FOTVFUU45N0gzZ255Ym1tRVdO0gF0QVVfeXFMTWVkQlE0RWowRnFZNmtmdzktbjcxUVZqRXpzWThVX0N0Sm1kaVRKaGV5ekJmZkVPWlJxdXd6b0pQcXhXSURtclZOWFZrNVVCUXNUaHI0TF84MTlPLWxheGZpeS1oVWQyaGRpMUxRTmdJV0o2RnY?oc=5",
-    "published": "Fri, 11 Dec 2026 00:08:48 GMT",
-    "fetched_at": "2026-12-11 13:11:54",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "증권",
-      "금융",
-      "전체 주식시장"
-    ],
-    "keywords": [
-      "코스피",
-      "급락",
-      "사이드카",
-      "매도"
-    ],
-    "reason": "시장 급락으로 인한 매도 사이드카 발동은 투자 심리 위축과 단기 변동성 확대 및 추가 하락 압력을 가중시킵니다.",
-    "action_point": "레버리지 상품 정리 및 현금 비중 점검 후 추가 매수 자제."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락 - 조선일보",
-    "title_ko": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3Axb2JaaVcwU1RtVHA0YjBIWlQzb1A5WGpMVUNNRTlvMHpRcG4zRmZrRzdpVEgwWjY1Z1FwRF9zVEQzcjRPRnk4M2EyWi1RZEZiRVBQWkFldi1zX0R6Wm9kRGRjbDdkYWg4QnJNcTc4cll1czgzeXNkWXdwMWFUNUtocDlkX1dVQ0hn?oc=5",
-    "published": "Fri, 11 Dec 2026 00:41:00 GMT",
-    "fetched_at": "2026-12-11 13:12:00",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "테크",
-      "AI/데이터센터",
-      "금융"
-    ],
-    "keywords": [
-      "일론 머스크",
-      "부채 위기",
-      "데이터센터",
-      "미 증시 급락"
-    ],
-    "reason": "머스크의 부채 위기 경고와 대형 IT 인프라 악재가 겹치며 미국 증시가 급락, 글로벌 위험자산 투자 심리가 급격히 위축될 것임.",
-    "action_point": "미국 테크 및 고부채 기업 비중을 축소하고 현금 비중을 확대하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
-    "title_ko": "목요일 대규모 매도세로 주요 지수 흔들린 후 주가 선물 하락",
-    "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-    "published": "Fri, 11 Dec 2026 03:29:13 GMT",
-    "fetched_at": "2026-12-11 13:11:32",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "인공지능",
-      "기술주"
-    ],
-    "keywords": [
-      "주가지수 선물",
-      "엔비디아",
-      "AI 테마"
-    ],
-    "reason": "AI 관련 주도주의 차익실현 매물 출회와 기술주 중심의 매도세가 전반적인 증시 투자 심리를 위축시키고 있습니다.",
-    "action_point": "고평가된 대형 기술주 및 AI 관련 섹터의 단기 변동성 확대에 대비해 포트폴리오 리스크 관리를 점검하십시오."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-    "title_ko": "백악관과 리사 쿡 연준 이사 측, 청문회를 앞두고 증거 공유를 두고 충돌",
-    "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-    "published": "Fri, 11 Dec 2026 00:22:24 GMT",
-    "fetched_at": "2026-12-11 13:11:35",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "통화정책"
-    ],
-    "keywords": [
-      "연방준비제도",
-      "리사 쿡",
-      "백악관",
-      "통화정책 독립성"
-    ],
-    "reason": "연준 고위 인사의 거취와 관련된 정치적 마찰은 통화정책의 독립성 우려를 자극하여 금융시장의 불확실성을 증폭시킬 수 있습니다.",
-    "action_point": "연준의 정치적 리스크 확대에 따른 통화정책 변동성을 주시하고 안전자산 비중을 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]헌재, 오후 3시 조희대 탄핵 첫 브리핑···노경필 “비통” - 경향신문",
-    "title_ko": "[속보] 헌재, 오후 3시 조희대 탄핵 첫 브리핑···노경필 '비통'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ac0h5SHQyV1BLSDNPUFo5UnpVV1lJT3c1Rkd4VXhYdUZCOEdfVjZwTDV1c0NDel9uU3p0Vkh1alJMTGVENGdmUnV5QU9ETnc3d2llODdCQ0VXZw?oc=5",
-    "published": "Fri, 11 Dec 2026 01:23:00 GMT",
-    "fetched_at": "2026-12-11 13:11:57",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "국내증시"
-    ],
-    "keywords": [
-      "탄핵",
-      "헌법재판소",
-      "조희대",
-      "정치적 불확실성"
-    ],
-    "reason": "사법부 수장 관련 탄핵 이슈는 국내 정치적 불안정을 가중시키고 외국인 투자 심리에 부정적 영향을 미쳐 원화 약세 및 증시 변동성 확대 요인으로 작용합니다.",
-    "action_point": "국내 자산 비중을 일시적으로 축소하고 환율 변동성 확대에 대비하라."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "title_ko": "미국 AI 라이벌들이 성능을 지배하고 비용 격차를 극복함에 따라 중국 AI 모델들은 입지를 잃고 있음",
-    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-    "published": "Fri, 11 Dec 2026 01:35:49 GMT",
-    "fetched_at": "2026-12-11 13:11:27",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "테크"
-    ],
-    "keywords": [
-      "중국 AI",
-      "미국 AI",
-      "Artificial Analysis",
-      "AI 성능 경쟁"
-    ],
-    "reason": "미국 빅테크 및 AI 기업들의 기술적 우위와 비용 효율성 개선이 입증되면서 글로벌 AI 시장에서 미국 주도권이 더욱 공고해지고 있음.",
-    "action_point": "미국 주도 AI 및 반도체 밸류체인 관련주 비중 유지 및 확대 고려"
   }
 ]
