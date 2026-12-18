@@ -2,6 +2,189 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "title_ko": "마이크론, 연말 AI 인프라 투자에 대해 안심시켜... 그러나 회의론은 여전해",
+    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+    "published": "Fri, 18 Dec 2026 12:10:24 GMT",
+    "fetched_at": "2026-12-18 22:30:37",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT/기술"
+    ],
+    "keywords": [
+      "마이크론",
+      "AI",
+      "실적",
+      "반도체"
+    ],
+    "reason": "마이크론의 강력한 매출 전망은 AI 인프라 투자 둔화 우려를 완화하며 반도체 섹터 전반에 긍정적 모멘텀을 제공합니다.",
+    "action_point": "AI 반도체 관련 대형주 및 밸류체인 비중 유지."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+    "title_ko": "미 의회 청문회 이후 엔비디아의 향방은?",
+    "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+    "published": "Fri, 18 Dec 2026 13:24:32 GMT",
+    "fetched_at": "2026-12-18 22:30:41",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "엔비디아",
+      "주가 급등",
+      "미 의회"
+    ],
+    "reason": "규제 우려 속에서도 엔비디아 주가가 12% 급등하며 AI 섹터 전반의 투자 심리를 강하게 견인하고 있습니다.",
+    "action_point": "AI 반도체 대장주인 엔비디아의 모멘텀 회복을 확인하고 관련 기술주 비중을 유지 또는 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+    "title_ko": "한국은행, 76년 역사상 첫 파업 위기에 직면한 이유",
+    "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+    "published": "Fri, 18 Dec 2026 06:19:28 GMT",
+    "fetched_at": "2026-12-18 22:30:44",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "통화당국"
+    ],
+    "keywords": [
+      "한국은행",
+      "파업",
+      "이전 반대"
+    ],
+    "reason": "중앙은행의 내부 갈등과 파업 가능성은 정책 수행의 연속성에 대한 우려를 키우고 대외 신인도에 미세한 부정적 요인으로 작용할 수 있습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "北, 일본 '핵잠 추진'에 \"위험천만한 전쟁도박‥표적 지역만 늘 것\" - MBC 뉴스",
+    "title_ko": "북한, 일본 '핵잠 추진'에 \"위험천만한 전쟁도박…표적 지역만 늘 것\"",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11TUlqTGRtRDlVR0l0emkwbFdqWTQ0MmZxTmpOdFhwZnRPQTNBQ2RyNXFkMFVkSTNsd1FzcjQ0QmJKd2lnLUdYTHIyUzdVNUI5NHdlLW1KWWxuQk4yWVJDMWpGMWVKVDQ2a0ZxeHFDNEhPcVBhcDdmNGZB0gF6QVVfeXFMTXBXNDJUOVcwVnNVZVRCMHNndUtZZWtnMGFfNW5nbWdfa1U2bGhFcW5oN3dUNjVDbldxN01WUlMtcU1xTmw1OFp2OTJuTlpGbUkyRzJKT183Qjdsa2JvVElCYmNKbWk2dDN0UVpnUUk3NnA1bUJybGJpMnc?oc=5",
+    "published": "Fri, 18 Dec 2026 06:21:41 GMT",
+    "fetched_at": "2026-12-18 22:30:51",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "북한",
+      "일본",
+      "핵잠수함",
+      "지정학적 리스크"
+    ],
+    "reason": "한반도 주변 지정학적 긴장감을 높이는 발언이나, 실질적인 군사 충돌로 이어질 가능성이 낮아 글로벌 금융시장이나 국내 자산에 미치는 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "수십조 경제효과 G20…부산이 가져올까 - 부산경남대표방송 KNN 뉴스",
+    "title_ko": "수십조 경제효과 G20…부산이 가져올까",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QNUNuZWxGQmZtNVJwN2w2Tmp4aXlZalJ2OFhpME1yYWUtcUFRanJEdjEyOGNQRDB3eVlXWTgzVGY2OEF6bWZ1QW1scmJ2QlBfOGpIZw?oc=5",
+    "published": "Fri, 18 Dec 2026 10:52:00 GMT",
+    "fetched_at": "2026-12-18 22:30:53",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "지역경제",
+      "건설",
+      "관광·호텔"
+    ],
+    "keywords": [
+      "G20",
+      "부산",
+      "경제효과"
+    ],
+    "reason": "부산시의 G20 유치 추진은 장기적으로 지역 인프라 투자 및 관광 산업 활성화에 긍정적이나, 국가 거시경제나 글로벌 금융시장에 즉각적인 파급 효과를 미치기는 어렵습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임 - 대구MBC",
+    "title_ko": "중국 경제 규모 2위 '장쑤성', 'AI·뷰티' 교류 움직임",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RbDVKMzNJSHNPRlM3dTJCT0pwVHpXVmtrM2hGekE5NW1sUmZvMjFvZXpPWVpKMUlhcnBGdWhUWHQzaVhPV1Q4SjNvUVM?oc=5",
+    "published": "Fri, 18 Dec 2026 07:24:40 GMT",
+    "fetched_at": "2026-12-18 22:30:56",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "화장품",
+      "인공지능"
+    ],
+    "keywords": [
+      "중국",
+      "장쑤성",
+      "AI",
+      "뷰티",
+      "지방정부교류"
+    ],
+    "reason": "중국 주요 경제 지역과의 AI 및 뷰티 산업 교류 확대는 관련 개별 섹터에 제한적인 온기를 불어넣을 수 있으나, 거시경제 전반에 미치는 영향은 미미함.",
+    "action_point": "대구·경북 지역 내 대중국 뷰티 및 AI 수출 관련주의 실적 연계성 점검"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "식약처, 임상시험약 GMP 개정…PIC/S 국제기준 반영 - 데일리팜",
+    "title_ko": "식약처, 임상시험약 GMP 개정…PIC/S 국제기준 반영",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LUU5fMnROMllWc3dFblNMNFV2RzNCY1dtem03dGpxVGdPWDBvZXE1MnRBN2VkRXFjU2ZQN3lUOGZUTDdjODVUYWFwejhxTThl?oc=5",
+    "published": "Fri, 18 Dec 2026 12:22:42 GMT",
+    "fetched_at": "2026-12-18 22:30:58",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "제약",
+      "바이오"
+    ],
+    "keywords": [
+      "식약처",
+      "임상시험약",
+      "GMP",
+      "PIC/S"
+    ],
+    "reason": "임상시험용 의약품 제조 및 품질관리기준(GMP)의 국제기준 부합화로 국내 제약·바이오 기업의 글로벌 신약 개발 및 해외 진출 경쟁력이 강화될 것입니다.",
+    "action_point": "국내 제약·바이오 중 글로벌 임상 진행 기업의 품질 경쟁력 수혜 여부 주시"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "다시 돌아온 ‘택진이형 원톱 시대’ …성장에 올인하겠다는 엔씨",
+    "title_ko": "다시 돌아온 ‘택진이형 원톱 시대’ …성장에 올인하겠다는 엔씨",
+    "link": "https://www.mk.co.kr/news/it/12238121",
+    "published": "Fri, 18 Dec 2026 21:11:32 +09:00",
+    "fetched_at": "2026-12-18 22:31:09",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "게임",
+      "엔터테인먼트"
+    ],
+    "keywords": [
+      "엔씨소프트",
+      "김택진",
+      "단독대표",
+      "리더십 개편"
+    ],
+    "reason": "엔씨소프트의 단독대표 체제 전환은 경영 효율성 제고와 위기 대응을 위한 조치이나, 신작 흥행 여부가 본질적인 주가 반등의 키이므로 매크로 파급력은 제한적이다.",
+    "action_point": "엔씨소프트 주식 보유자는 신작 출시 성과를 확인한 후 대응하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
     "title_ko": "미 의회, 미국 내 중국산 차량 금지 법안 통과 및 트럼프에게 송부",
     "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
@@ -2656,195 +2839,5 @@
     ],
     "reason": "G20 회의에서 미중 간 충돌이 발생함에 따라 향후 무역 분쟁 재점화 여부 및 글로벌 공급망 불확실성이 확대될 수 있습니다.",
     "action_point": "미중 무역협상 타결 여부를 주시하며 수출 주도형 대형주 비중을 조절하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "다카이치, 시진핑 면전에 날린 '돌직구'…전쟁 위기일발 [지금이뉴스] - YTN",
-    "title_ko": "다카이치, 시진핑 면전에 날린 '돌직구'…전쟁 위기일발",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5adEJZRmZNV2ViUDR1SW45LVlkb2RSelJMUDZWX2dzTnQyUmZ3MEY3eEJjYXBuLUVrWVVPWGswbjlDWUM5QXVCSzhSV00xVGdpNldYV1dzb1licmlIUkZmQkp3WWRqeTVIUGZNOWNUVWdHcDk1b2c?oc=5",
-    "published": "Mon, 14 Dec 2026 22:16:00 GMT",
-    "fetched_at": "2026-12-15 14:55:01",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "외교/지정학",
-      "글로벌 증시"
-    ],
-    "keywords": [
-      "다카이치",
-      "시진핑",
-      "지정학적 리스크",
-      "중일갈등"
-    ],
-    "reason": "한중일 및 미중 간 지정학적 긴장감이 고조되면서 아시아 지역의 안보 리스크가 부각되고 글로벌 금융시장의 변동성이 확대될 수 있습니다.",
-    "action_point": "방산주 비중을 점검하고 지정학적 리스크에 대비한 안전자산 보유 비율을 확대하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전 - 경향신문",
-    "title_ko": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Z9IBX0FVX3lxTE1IYy1rUk0tNk5lTUFIVHZScE0xaEZJam4xdXpUdEtRYk1NTWVjZ1psTmNtU3dGUmdjd05BaE91dHlHMGpFdUo0VkZMZV9jeG1JRjJyM1psNGxZTWc3cGhn?oc=5",
-    "published": "Mon, 14 Dec 2026 22:47:00 GMT",
-    "fetched_at": "2026-12-15 14:55:12",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "글로벌 무역",
-      "반도체"
-    ],
-    "keywords": [
-      "G20",
-      "관세",
-      "AI",
-      "우크라이나",
-      "지정학적 리스크"
-    ],
-    "reason": "G20 정상회의에서 관세, AI, 우크라이나 전쟁 등을 둘러싼 주요국 간의 갈등이 노출되며 글로벌 공급망 불확실성과 지정학적 리스크가 심화되고 있습니다.",
-    "action_point": "글로벌 무역 갈등 심화에 대비해 수출주 비중을 점검하고 지정학적 헤지 자산 비중을 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "title_ko": "오라클, 클라우드 매출 80% 급증으로 실적 및 가이드라인 상회",
-    "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-    "published": "Mon, 14 Dec 2026 23:51:05 GMT",
-    "fetched_at": "2026-12-15 14:54:48",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "클라우드",
-      "기술주"
-    ],
-    "keywords": [
-      "오라클",
-      "클라우드",
-      "실적",
-      "AI 인프라"
-    ],
-    "reason": "자본비용 상승 우려 속에서도 오라클의 클라우드 매출이 급증하며 AI 및 엔터프라이즈 IT 인프라 수요가 여전히 강탄함을 증명함.",
-    "action_point": "클라우드 및 AI 인프라 관련 핵심 기술주 비중 유지 또는 확대 고려"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "title_ko": "미국 24개주 연합, 연방 규제기관의 예측 시장 규칙 저지 소송 제기",
-    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "published": "Tue, 15 Dec 2026 00:06:26 GMT",
-    "fetched_at": "2026-12-15 14:54:23",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "금융규제",
-      "파생상품"
-    ],
-    "keywords": [
-      "CFTC",
-      "예측 시장",
-      "규제",
-      "파생상품거래소"
-    ],
-    "reason": "상품선물거래위원회(CFTC)의 예측 시장 관련 규제를 두고 주 정부들과 연방 기관 간의 법적 공방이 시작되었으나, 광범위한 거시경제나 금융시장 전체에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-    "title_ko": "트럼프 미디어 주주들, 자금난에 시달린 핵융합 기업과의 합병 승인",
-    "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-    "published": "Mon, 14 Dec 2026 23:29:10 GMT",
-    "fetched_at": "2026-12-15 14:54:51",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "미디어",
-      "에너지",
-      "신기술"
-    ],
-    "keywords": [
-      "트럼프 미디어",
-      "핵융합",
-      "TAE",
-      "기업 합병"
-    ],
-    "reason": "상업화된 원자로가 없는 적자 기업과의 합병으로 트럼프 미디어의 재무 변동성이 확대될 수 있으나 거시경제 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "\"전쟁 끝내고 싶다\"‥'트럼프 리조트' 사익 추구 논란 - MBC 뉴스",
-    "title_ko": "\"전쟁 끝내고 싶다\"‥'트럼프 리조트' 사익 추구 논란",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vNzFuT2NZYUJsQzdCWWt6NzRIT1MwYUYta0xtbmFfZmQxOU9YWU13OUc2YTZLcUtIekhJZkh2SGpUN3NkcXZHV1YtUy1tS3FXbGRkTnFxbGllMUszeGh5a2FuZFhFaFZ2MjU5aFI4aEdKVnJ0YVdNTmJn0gF6QVVfeXFMT1dlWjhObV9tZll0Vjl4RGdqR1RhZndRRnV2YnNQeGxQQ0wtemRsY21ZMGdUR2RzSzBlc3pzT1duT0NZY1R5MkxKeFpjZEt3TjJKRkczZ0Iyck1zSmZ6a0tpOGVUV1BUcmhiLUgyT0RERnpxUl9IUy1uTnc?oc=5",
-    "published": "Tue, 15 Dec 2026 03:21:17 GMT",
-    "fetched_at": "2026-12-15 14:55:08",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "외교"
-    ],
-    "keywords": [
-      "트럼프",
-      "전쟁",
-      "리조트",
-      "사익 추구"
-    ],
-    "reason": "정치 지도자의 개인 사업 관련 논란으로, 글로벌 매크로 경제나 금융 시장에 직접적인 구조적 충격을 주기는 어렵습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“눈 높아진 2030”…현대백화점 식품관 매출 21.8% 늘었다",
-    "title_ko": "“눈 높아진 2030”…현대백화점 식품관 매출 21.8% 늘었다",
-    "link": "https://www.mk.co.kr/news/business/12234635",
-    "published": "Tue, 15 Dec 2026 14:52:23 +09:00",
-    "fetched_at": "2026-12-15 14:55:25",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "유통",
-      "식음료"
-    ],
-    "keywords": [
-      "현대백화점",
-      "2030세대",
-      "식품관",
-      "프리미엄 소비"
-    ],
-    "reason": "2030세대의 프리미엄 식품 및 홈스토랑 소비 증가가 백화점 식품관 실적 개선을 견인하며 유통 섹터의 펀더멘털에 긍정적으로 작용함.",
-    "action_point": "프리미엄 식음료 및 유통 실적 개선주 모니터링"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "BTS 매출, 비욘세 뛰어넘었다...하이브 주가도 기대감 모락모락",
-    "title_ko": "BTS 매출, 비욘세 뛰어넘었다...하이브 주가도 기대감 모락모락",
-    "link": "https://www.mk.co.kr/news/stock/12234634",
-    "published": "Tue, 15 Dec 2026 14:48:43 +09:00",
-    "fetched_at": "2026-12-15 14:55:28",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "엔터테인먼트",
-      "미디어"
-    ],
-    "keywords": [
-      "BTS",
-      "하이브",
-      "월드투어",
-      "엔터주"
-    ],
-    "reason": "BTS의 글로벌 투어 성공과 매출 경신은 하이브의 실적 개선 기대감을 높이며 엔터테인먼트 섹터 전반에 긍정적 모멘텀을 제공합니다.",
-    "action_point": "하이브 및 주요 엔터테인먼트 주식 비중 유지 또는 저가 매수 검토"
   }
 ]
