@@ -1,5 +1,265 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보]트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력” - 동아일보",
+    "title_ko": "[속보] 트럼프 “美 무역적자 논의할 것”… 이재명 “경제-안보 협력”",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSXZxeE44RzdiUEtfY2x6c3RQTndINTVkZ0hkbUI1SVA1UF8zeVkxZkY2QnktX2FkTlE5SlVNN3BBOS1qMkhsb05Wc1F3WXJrTzlPVVFKMUw4OXZxbndBbGFJT2hYelRIQ0JuUjlqMl8zSXJCeFFv0gFmQVVfeXFMTUxLQ3p1YzBkbF9tRkNWd2FaQjhpMFdwOFBpYlFpQkNDN2syQzJJUEk1UzdoSTJNZTdkTEhNMG5oNlBQMDlSRjhxRjJrSzE0NEM2dWlTRjZQaktNQkVzSDVzWHVuRGh3?oc=5",
+    "published": "Fri, 18 Dec 2026 21:31:00 GMT",
+    "fetched_at": "2026-12-19 07:32:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "자동차",
+      "철강",
+      "반도체",
+      "방위산업"
+    ],
+    "keywords": [
+      "트럼프",
+      "무역적자",
+      "관세",
+      "한미동맹"
+    ],
+    "reason": "트럼프 미 대통령 당선인의 보호무역주의 및 무역적자 해소 압박은 대미 수출 비중이 높은 국내 제조업과 환율 변동성에 직접적인 부담으로 작용합니다.",
+    "action_point": "대미 수출 비중이 높은 대형 제조업 종목의 단기 변동성 확대에 대비해 리스크 관리 강화."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의” - 경향신문",
+    "title_ko": "[속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의”",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTkxVQXBsbE5jQUNod3lzTUpFQXQ5RVNXRVc1YllMMGxSaTVwcU1FVnJ3RFRjcEtVR0U4MGZPemx6YnhqRWhVaXllZjBsX3dZa0dHcGxnVjZsUdIBX0FVX3lxTE9naTlzS1VCQmt2ZFNzbzIwenVlTW9QT1hzdFVxR25Gb21qaTNZZGtHY3RTVFNFNElYSHJBcnNqcnRQbmFNR2hreWxGeURBNkhkeDVRamNpSEt4QktMTXVZ?oc=5",
+    "published": "Fri, 18 Dec 2026 21:39:00 GMT",
+    "fetched_at": "2026-12-19 07:33:02",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "자동차",
+      "철강",
+      "외교/무역"
+    ],
+    "keywords": [
+      "한미정상회담",
+      "무역적자",
+      "안보비용",
+      "관세"
+    ],
+    "reason": "한미 간 경제 및 안보 현안이 동시에 테이블에 오르면서 무역 협상 및 방위비 분담금 관련 불확실성이 대두되어 관련 수출 주력 업종의 변동성이 확대될 수 있음.",
+    "action_point": "대미 수출 비중이 높은 자동차 및 철강 섹터의 무역 정책 리스크를 모니터링하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "title_ko": "상원 청문회 이후 러트닉 상무장관의 사임 예측 시장 확률 하락",
+    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "published": "Fri, 18 Dec 2026 22:22:48 GMT",
+    "fetched_at": "2026-12-19 07:32:37",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "정부정책"
+    ],
+    "keywords": [
+      "하워드 러트닉",
+      "상무장관",
+      "반도체 수출 통제",
+      "도널드 트럼프"
+    ],
+    "reason": "러트닉 상무장관이 상원 청문회에서 반도체 수출 통제 관련 질의를 방어해냄에 따라 정책 불확실성이 다소 완화되었습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 한미 정상, 경제·안보 협력 논의…트럼프 “내년 김정은과 회동 가능” - 강원일보",
+    "title_ko": "한미 정상, 경제·안보 협력 논의…트럼프 “내년 김정은과 회동 가능”",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12VVpmT1RRbHFkNFprcWVXRENWcUdBQ1pMZXF1RG5DYklIdlU1Ujd2M1RFamY2VUs0d0pveFZlUFVQOWRFcUlzZG5fcmVkYm5VX1p5TXM0YWJId0U?oc=5",
+    "published": "Fri, 18 Dec 2026 21:22:43 GMT",
+    "fetched_at": "2026-12-19 07:32:51",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "남북경협"
+    ],
+    "keywords": [
+      "한미정상회담",
+      "트럼프",
+      "김정은",
+      "경제안보"
+    ],
+    "reason": "한미 간 경제 및 안보 협력 기대감이 형성되는 동시에 지정학적 리스크 완화 또는 변동성 확대 가능성이 공존하는 재료임.",
+    "action_point": "방산 및 대북 관련주의 변동성에 대비하되 포트폴리오 비중 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "이 대통령 \"미국 협조로 한국 경제·안보 안정…트럼프 위대한 리더십으로 미국 경제 살아나\" - JTBC",
+    "title_ko": "이 대통령 \"미국 협조로 한국 경제·안보 안정…트럼프 위대한 리더십으로 미국 경제 살아나\"",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTbEVEWm82NHBSRVhISTJ0Sk1UcG52LVp4bktEWTZGZHZYaVVkM3BoX2dIbExJS2hIalJBT1dTaUNyNnZyd2lGU0xQZ3FhT09mUGFLUA?oc=5",
+    "published": "Fri, 18 Dec 2026 22:03:00 GMT",
+    "fetched_at": "2026-12-19 07:33:15",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "외교·안보",
+      "무역",
+      "국내 증시"
+    ],
+    "keywords": [
+      "한미 동맹",
+      "트럼프",
+      "경제 안정"
+    ],
+    "reason": "한미 관계의 우호적 기조 유지는 지정학적 리스크를 완화하고 외국인 투자자의 국내 자산 신뢰도를 높여 국내 금융시장에 긍정적으로 작용합니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "제목/19일/“美 AI 큰손과 캡틴 아메리카 뭉쳤다” … 베팅한 곳은 데이터센터 아닌 ‘이것’",
+    "title_ko": "미국 AI 거물들이 데이터센터가 아닌 다른 곳에 투자했다",
+    "link": "https://www.mk.co.kr/news/it/12237838",
+    "published": "Sat, 19 Dec 2026 07:00:00 +09:00",
+    "fetched_at": "2026-12-19 07:33:25",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "소프트웨어",
+      "인공지능",
+      "데이터센터"
+    ],
+    "keywords": [
+      "AI",
+      "인사이트 파트너스",
+      "소프트웨어 투자",
+      "데이터센터"
+    ],
+    "reason": "AI 빅테크 중심의 인프라 투자에서 실제 수익 창출이 가능한 소프트웨어 및 응용 분야로 투자 영역이 다변화되고 있음을 시사합니다.",
+    "action_point": "AI 하드웨어 외에 유망 소프트웨어 및 응용 섹터로 투자 다변화 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\" - 연합뉴스",
+    "title_ko": "이 대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZYm1Wa3RjUUpzN0RsbUdhYjRKVzE4bHVTYmNSa25kTE5jOWVUbEFvcFEzc1VyOGJPX0Q0alFPd21pVU1wb0c2TUdFWFBFSzhRNVNUWFJpOXJGb3PSAWBBVV95cUxNTC1oZWE4M3IwZnE0Uk9JSHhLWERiZXVMcnVfV2lPTjhWYUFBU0pMRDA0VmpJWDlHQ212WVcxeHdvN1BISVEyc1hXd3BPODJ1WWxOQWdkUjBBVEZBMTU4UnE?oc=5",
+    "published": "Fri, 18 Dec 2026 21:37:11 GMT",
+    "fetched_at": "2026-12-19 07:32:48",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "외교/정책",
+      "수출입"
+    ],
+    "keywords": [
+      "미국 협조",
+      "경제 안정",
+      "트럼프 리더십"
+    ],
+    "reason": "한미 동맹 및 경제 협력의 지속 가능성을 시사하여 지정학적 리스크를 완화하고 대외 경제 불확실성을 축소함.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 트럼프 \"김정은과의 관계 매우 좋다…한국에도 좋은 일\" - 연합뉴스TV",
+    "title_ko": "[속보] 트럼프 \"김정은과의 관계 매우 좋다…한국에도 좋은 일\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10N1ptUmNyS1hZOV85OG4tcE1YT3Bvb3FKdkRvbkdUbHVBQk9iME5FZlo4R1cxYVBvYkUtNHhoMmdTbFpROF9od0dXZlRMd2ZiemlpOVFVRC1DcFFWeEpxb0o4RHdxNVk?oc=5",
+    "published": "Fri, 18 Dec 2026 21:18:00 GMT",
+    "fetched_at": "2026-12-19 07:32:56",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방산",
+      "건설",
+      "지정학적 리스크 관련주"
+    ],
+    "keywords": [
+      "트럼프",
+      "김정은",
+      "북미관계",
+      "지정학"
+    ],
+    "reason": "미국 대선 주자의 북한 관련 발언은 한반도 지정학적 리스크에 단기적 영향을 줄 수 있으나, 구체적인 정책 변화로 이어지기 전까지는 시장에 미치는 실질적 파급력이 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 李대통령 “美협조로 韓안보·경제안정” - 문화일보",
+    "title_ko": "[속보] 이 대통령 \"美 협조로 韓 안보·경제 안정\"",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0SXU1NlFDQVVsOEFOUVVTMVNaaFhOcjNXSjJLT01GQm52bE9fb0xwVlhXSDNNNVNpaVFsaVQ1cnY0TFRYZUNia3JFS0ttUm1Q?oc=5",
+    "published": "Fri, 18 Dec 2026 21:48:08 GMT",
+    "fetched_at": "2026-12-19 07:33:10",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "국내 증시",
+      "외환시장",
+      "방위산업"
+    ],
+    "keywords": [
+      "한미 공조",
+      "안보",
+      "경제 안정"
+    ],
+    "reason": "한미 간 긴밀한 공조 유지는 지정학적 리스크를 완화하고 외국인 투자자의 국내 자산 신뢰도를 높여 환율 안정과 증시에 긍정적으로 작용합니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 李대통령 \"경제·안보분야 우리가 할 수있는 역할 논의\" - 연합뉴스 한민족센터",
+    "title_ko": "[속보] 李대통령 \"경제·안보분야 우리가 할 수있는 역할 논의\"",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5d3FweTJWcXZ0c3E0djdub0lCYi1idUhmdldDVExSYkxVWTZtOUt4MUpMNjNOYkdFa2ViVlJaTkRseUNMRC1QRm9vcm1wRjRNU2pOdkhrc3poVC1DLWhnTnc0a0pKbU53UUFJYm45OEpTQ1J4?oc=5",
+    "published": "Fri, 18 Dec 2026 21:24:20 GMT",
+    "fetched_at": "2026-12-19 07:33:13",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "외교/정책"
+    ],
+    "keywords": [
+      "대통령",
+      "경제",
+      "안보",
+      "지정학"
+    ],
+    "reason": "대통령의 원론적인 경제·안보 관련 발언으로, 단기적으로 금융시장 및 특정 자산 가격에 미치는 직접적인 실질적 충격은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 19일)",
+    "title_ko": "매경이 전하는 세상의 지식 (매-세-지, 12월 19일)",
+    "link": "https://www.mk.co.kr/news/society/12237884",
+    "published": "Sat, 19 Dec 2026 07:00:00 +09:00",
+    "fetched_at": "2026-12-19 07:33:30",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "유통",
+      "부동산"
+    ],
+    "keywords": [
+      "반도체",
+      "성과급",
+      "지역 소비",
+      "상권"
+    ],
+    "reason": "반도체 업황 회복에 따른 대규모 성과급 유입이 지역 내 소비 진작과 상권 활성화로 직결되며 내수 경기 일부에 긍정적 파급효과를 미치고 있습니다.",
+    "action_point": "반도체 대형주 비중 유지 및 수혜 지역 중심의 내수·유통주 실적 모니터링"
+  },
+  {
     "source": "CNBC_Finance",
     "market": "US",
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -2579,266 +2839,5 @@
     ],
     "reason": "만성적인 글로벌 분쟁과 지정학적 불안정성은 공급망 교란을 상시화하고 원자재 및 에너지 가격 변동성을 높여 글로벌 경제에 하방 압력으로 작용합니다.",
     "action_point": "방산 및 원자재 섹터의 포트폴리오 비중을 일정 수준 유지하며 지정학적 리스크에 대비하라."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-    "title_ko": "예측 시장, S&P 500의 연말 플러스 마감 가능성 하향 조정",
-    "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-    "published": "Tue, 15 Dec 2026 19:25:23 GMT",
-    "fetched_at": "2026-12-16 10:45:00",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "주식",
-      "자산운용"
-    ],
-    "keywords": [
-      "S&P 500",
-      "예측 시장",
-      "연말 전망",
-      "투자 심리"
-    ],
-    "reason": "S&P 500의 연말 상승 마감 확률이 급감하며 글로벌 증시 전반의 투자 심리 위축과 변동성 확대가 예상됨.",
-    "action_point": "주식 포트폴리오의 리스크 노출도를 점검하고 방어적 자산 비중을 확대하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Oracle pops 10% as analysts applaud earnings momentum",
-    "title_ko": "오라클, 실적 모멘텀 호평에 10% 급등",
-    "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-    "published": "Tue, 15 Dec 2026 21:01:02 GMT",
-    "fetched_at": "2026-12-16 10:45:08",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "클라우드",
-      "기술주"
-    ],
-    "keywords": [
-      "오라클",
-      "실적",
-      "클라우드",
-      "소프트웨어"
-    ],
-    "reason": "오라클의 실적 개선이 재무적 부담에 대한 우려를 일부 상쇄하며 기술주 및 클라우드 섹터 전반에 긍정적 모멘텀을 제공함.",
-    "action_point": "클라우드 및 인프라 소프트웨어 섹터의 대형주 실적 개선세에 주목하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-    "title_ko": "수요일 주요 주식 뉴스: 다음 거래 세션에서 시장을 움직일 요인들",
-    "link": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-    "published": "Wed, 16 Dec 2026 00:14:11 GMT",
-    "fetched_at": "2026-12-16 10:45:23",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "전체 주식시장",
-      "금융주"
-    ],
-    "keywords": [
-      "다우지수 급락",
-      "뉴욕증시",
-      "시장 변동성"
-    ],
-    "reason": "다우지수가 800포인트 가까이 급락하며 연간 수익률이 마이너스로 돌아선 것은 투자 심리 위축과 변동성 확대 시그널을 시사합니다.",
-    "action_point": "포트폴리오 내 리스크 관리 수준을 점검하고 변동성 확대에 대비하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
-    "title_ko": "월스트리트 전략가들, 2027년 AI 강세장 부활 전망",
-    "link": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
-    "published": "Tue, 15 Dec 2026 17:00:33 GMT",
-    "fetched_at": "2026-12-16 10:45:34",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "기술주",
-      "반도체",
-      "인공지능"
-    ],
-    "keywords": [
-      "AI 강세장",
-      "S&P 500",
-      "월스트리트 전망"
-    ],
-    "reason": "장기적인 AI 모멘텀 지속 전망으로 위험 자산 선호 심리가 지지되며, 대형 기술주 중심의 상승세가 연장될 가능성을 시사함.",
-    "action_point": "AI 및 반도체 섹터의 핵심 우량주 비중을 유지하고 중장기 성장 포트폴리오를 지속 강화하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-    "title_ko": "가스 가격 3초순 이후 최저치로 하락했으나 12월 중순 기준 여전히 높은 수준",
-    "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-    "published": "Tue, 15 Dec 2026 18:04:42 GMT",
-    "fetched_at": "2026-12-16 10:45:21",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "원자재",
-      "운송"
-    ],
-    "keywords": [
-      "가스 가격",
-      "중동 리스",
-      "유가",
-      "공급망"
-    ],
-    "reason": "연료 가격 하락은 인플레이션 압력을 완화하는 요인이지만, 중동 지역의 지정학적 리스크와 이란의 유조선 공격 우려가 상존하여 에너지 가격의 변동성 위험이 지속되고 있습니다.",
-    "action_point": "에너지 섹터 변동성 확대를 대비해 포트폴리오 내 원자재 비중을 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-    "title_ko": "칼시, 스포츠 계약 관련 판결을 항소법원으로 파기환송해 줄 것을 대법원에 요청",
-    "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-    "published": "Tue, 15 Dec 2026 22:25:03 GMT",
-    "fetched_at": "2026-12-16 10:45:28",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "대체투자",
-      "규제산업"
-    ],
-    "keywords": [
-      "칼시",
-      "CFTC",
-      "이벤트 계약",
-      "규제",
-      "대법원"
-    ],
-    "reason": "예측 시장 플랫폼 칼시와 규제 당국 간의 법적 공방은 신흥 파생상품 및 이벤트 계약 섹터의 규제 불확실성을 높이는 요인이나 거시경제 전반에 미치는 파급력은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "저가 매수·달러 약세에 국제 금값 1.3% 반등 - 한국경제",
-    "title_ko": "저가 매수·달러 약세에 국제 금값 1.3% 반등",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TXZLM1hGQ2RCMXFXY2M1M1plbGdNVXVXSDVuc2tadGxEVDd0N1VkMmVTdzZfQnBxQndiVWl2WUtXSVR5T3pJSXl5YlJ2WU1GUFVpSWZvUjVoQQ?oc=5",
-    "published": "Tue, 15 Dec 2026 22:41:36 GMT",
-    "fetched_at": "2026-12-16 10:45:49",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "원자재",
-      "귀금속"
-    ],
-    "keywords": [
-      "금값",
-      "저가 매수",
-      "달러 약세"
-    ],
-    "reason": "달러화 약세 전환과 저가 매수세 유입으로 금 등 안전자산 가격이 반등함.",
-    "action_point": "달러 약세 추세에 연동된 금 및 원자재 ETF 분할 매수 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "경북도, 경제혁신 500일…투자펀드 1조5453억원 유치 - 대한경제",
-    "title_ko": "경북도, 경제혁신 500일…투자펀드 1조5453억원 유치",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LcDNJVEJJSHZZa2JyTXRNalhlTzNudHZJQmppRnRlYVc1aWV4MHp5YkJtRjg4TkpaeGctb1UxdFJacDVxci1LYVBLYmtJVjVKM0xBZDlCZUVYZVpSdi1TdEdYTkozOWRpVWlGX1hOYXI5VW8?oc=5",
-    "published": "Wed, 16 Dec 2026 01:03:41 GMT",
-    "fetched_at": "2026-12-16 10:45:55",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "지역경제",
-      "벤처투자",
-      "인프라"
-    ],
-    "keywords": [
-      "경북도",
-      "경제혁신",
-      "투자펀드",
-      "지방 자금 유치"
-    ],
-    "reason": "대규모 지방 투자 펀드 조성을 통해 지역 경제 활성화 및 관련 벤처·인프라 기업에 긍정적 모멘텀을 제공합니다.",
-    "action_point": "해당 지역 기반의 수혜 중소기업 및 벤처 투자 펀드 참여 기회 주시"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "배터와이, 세계 첫 조직형 에이전트 ‘마루온 AI’ 출시",
-    "title_ko": "배터와이, 세계 첫 조직형 에이전트 '마루온 AI' 출시",
-    "link": "https://www.mk.co.kr/news/society/12235374",
-    "published": "Wed, 16 Dec 2026 10:36:26 +09:00",
-    "fetched_at": "2026-12-16 10:46:04",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "소프트웨어",
-      "인공지능",
-      "이차전지"
-    ],
-    "keywords": [
-      "조직형 AI",
-      "배터와이",
-      "마루온 AI",
-      "AI 에이전트"
-    ],
-    "reason": "AI 기술의 확장성이 단순 1인 비서를 넘어 기업 내 협업 조직 형태로 진화하며 관련 소프트웨어 및 배터리 진단 산업의 효율성을 제고할 잠재력이 있음.",
-    "action_point": "AI 응용 소프트웨어 및 기업용 B2B 솔루션 관련 수혜주 모니터링"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“이런 날이 오네요”…경기 아파트값 상승률, 서울의 3배",
-    "title_ko": "경기 아파트값 상승률, 서울의 3배 기록",
-    "link": "https://www.mk.co.kr/news/realestate/12235373",
-    "published": "Wed, 16 Dec 2026 10:35:54 +09:00",
-    "fetched_at": "2026-12-16 10:46:06",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "건설"
-    ],
-    "keywords": [
-      "경기 아파트값",
-      "서울 부동산",
-      "상승폭 둔화",
-      "수도권 주택가격"
-    ],
-    "reason": "서울의 부동산 상승세가 둔화되는 반면, 경기 일부 지역은 키맞추기 장세로 상승률이 확대되며 수도권 내 온기가 확산되고 있음을 시사함.",
-    "action_point": "서울 중심의 편중 투자에서 수도권 외곽 및 광역 교통 호재 지역으로의 선별적 접근 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워” - 한겨레",
-    "title_ko": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
-    "published": "Mon, 14 Dec 2026 22:16:00 GMT",
-    "fetched_at": "2026-12-15 14:55:04",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "수출입",
-      "무역",
-      "글로벌 증시",
-      "환율",
-      "원자재"
-    ],
-    "keywords": [
-      "트럼프",
-      "시진핑",
-      "관세",
-      "보호주의",
-      "무역전쟁"
-    ],
-    "reason": "미중 최고 통수권자들이 관세와 보호주의를 두고 정면충돌하며 글로벌 무역 갈등이 심화될 것을 시사하여, 글로벌 공급망 불안과 수출 중심 국가들의 증시 변동성을 확대시키는 주요 요인으로 작용합니다.",
-    "action_point": "미중 무역 분쟁 수혜 및 피해 예상 섹터를 분류하여 포트폴리오 내 수출주 비중을 점검하고 방어주 비중을 확대하라."
   }
 ]
