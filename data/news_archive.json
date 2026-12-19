@@ -1,5 +1,28 @@
 [
   {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "11차례 투표했지만 선출 실패...유엔, 65년 만에 사무총장 대행 체제",
+    "title_ko": "11차례 투표했지만 선출 실패...유엔, 65년 만에 사무총장 대행 체제",
+    "link": "https://www.mk.co.kr/news/world/12238448",
+    "published": "Sat, 19 Dec 2026 21:08:43 +09:00",
+    "fetched_at": "2026-12-20 05:55:20",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "국제금융"
+    ],
+    "keywords": [
+      "유엔",
+      "사무총장 대행",
+      "안보리",
+      "지정학적 리스크"
+    ],
+    "reason": "유엔 상임이사국 간의 극심한 갈등과 리더십 공백은 글로벌 거버넌스 약화 및 지정학적 불확실성을 증폭시켜 안전자산 선호 심리를 자극할 수 있습니다.",
+    "action_point": "지정학적 리스크 확대에 대비해 안전자산 및 방어주 비중을 점검하라."
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" - 연합인포맥스",
@@ -2817,28 +2840,5 @@
     ],
     "reason": "AI 기술이 고도화된 사이버 공격에 악용되면서 금융 및 퇴직연금 시스템의 보안 취약성이 부각되어 관련 섹터의 리스크 프리미엄이 상승할 수 있습니다.",
     "action_point": "사이버 보안 관련주 비중 확대 검토 및 보유 금융주의 인프라 보안 리스크 점검"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-    "title_ko": "제프리스, AI '권리 장전' 발표… 민주당의 기술 규제 계획 공개",
-    "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-    "published": "Wed, 16 Dec 2026 19:46:38 GMT",
-    "fetched_at": "2026-12-17 06:33:30",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "기술",
-      "인공지능"
-    ],
-    "keywords": [
-      "AI 규제",
-      "민주당",
-      "미국 의회",
-      "테크 기업"
-    ],
-    "reason": "미국 민주당이 내년 의회 다수당 탈환 시 AI 규제를 최우선 과제로 추진하겠다고 밝히며 빅테크 및 AI 관련 기업들의 밸류에이션 부담이 가중될 전망입니다.",
-    "action_point": "AI 관련 테크주의 규제 리스크를 반영하여 단기 비중 조정을 검토하라."
   }
 ]
