@@ -2,6 +2,269 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "title_ko": "루비오, 호르무즈 공격 지속되는 가운데 미국이 이란 전쟁 해결에 근접하지 않았다고 확인",
+    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+    "published": "Mon, 21 Dec 2026 05:04:04 GMT",
+    "fetched_at": "2026-12-21 17:05:50",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "해운/물류",
+      "외환"
+    ],
+    "keywords": [
+      "호르무즈 해협",
+      "이란 전쟁",
+      "마코 루비오",
+      "지정학적 리스크",
+      "유가"
+    ],
+    "reason": "중동 지정학적 리스크가 장기화되면서 호르무즈 해협 봉쇄 우려로 원유 공급 차질 및 에너지 가격 변동성이 극대화될 전망입니다.",
+    "action_point": "에너지 섹터 비중을 유지하고 방어적 자산 및 달러화 헤지 포지션을 강화하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "AI 투자 붐 우려 확산…\"미국경제 미래 건 수천조원 도박\" - 연합뉴스",
+    "title_ko": "AI 투자 붐 우려 확산…미국경제 미래 건 수천조원 도박",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BZkpqcGdUbTFSRTFHWnltUlR5MTFucmJJWWd6RG1wUUFSaHo3eTM2bFNROXFJbkR1cWNLTEVBcHZIcUo3S3k4dThxcEJWNEVRMURSbXRMZlZTMUlIUjYyetIBYEFVX3lxTE1BZkpqcGdUbTFSRTFHWnltUlR5MTFucmJJWWd6RG1wUUFSaHo3eTM2bFNROXFJbkR1cWNLTEVBcHZIcUo3S3k4dThxcEJWNEVRMURSbXRMZlZTMUlIUjYyeg?oc=5",
+    "published": "Mon, 21 Dec 2026 02:03:29 GMT",
+    "fetched_at": "2026-12-21 17:05:53",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "인공지능",
+      "반도체",
+      "빅테크",
+      "벤처캐피털"
+    ],
+    "keywords": [
+      "AI 투자",
+      "거품 우려",
+      "빅테크",
+      "자본적 지출(CapEx)"
+    ],
+    "reason": "AI 인프라에 대한 과도한 투자가 수익성으로 이어지지 않을 경우 빅테크 기업들의 실적 부담 및 주가 조정으로 이어져 글로벌 증시에 하방 압력을 가할 수 있음.",
+    "action_point": "AI 관련 빅테크 및 반도체 밸류체인의 밸류에이션 부담을 점검하고 포트폴리오 리스크 관리 강화."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Investors are betting on a bond bounce in 2027. Here's why",
+    "title_ko": "투자자들, 2027년 채권 반등에 베팅... 이유는?",
+    "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+    "published": "Mon, 21 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-21 17:05:44",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "채권",
+      "자산관리",
+      "고정수익"
+    ],
+    "keywords": [
+      "채권",
+      "금리",
+      "인플레이션",
+      "수익률"
+    ],
+    "reason": "인플레이션 완화와 높은 금리로 인해 2027년 채권 시장의 매력도가 높아지며 자산 관리 포트폴리오에서 채권 수익률 개선이 기대됨.",
+    "action_point": "중기채(5~7년물) 중심의 분할 매수 전략 검토."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "title_ko": "휴장 앞둔 주간 시작과 함께 미 국채 금리 보행세 유지",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "published": "Mon, 21 Dec 2026 07:40:59 GMT",
+    "fetched_at": "2026-12-21 17:05:47",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "채권",
+      "금융",
+      "거시경제"
+    ],
+    "keywords": [
+      "미 국채 금리",
+      "인플레이션",
+      "휴장",
+      "통화정책"
+    ],
+    "reason": "주요 인플레이션 지표 발표와 연휴를 앞두고 시장 경계감이 유입되며 미 국채 금리가 보합세를 기록해 단기적인 시장 방향성은 제한적임.",
+    "action_point": "인플레이션 지표 발표 전까지 채권 및 금리 민감 자산의 포트폴리오 비중을 유지하며 관망하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "파운드리 더 힘주는 삼성전자…'올인원 AI칩' 제국 꿈꾼다",
+    "title_ko": "파운드리 더 힘주는 삼성전자…'올인원 AI칩' 제국 꿈꾼다",
+    "link": "https://www.mk.co.kr/news/business/12239447",
+    "published": "Mon, 21 Dec 2026 16:54:05 +09:00",
+    "fetched_at": "2026-12-21 17:06:33",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "소부장",
+      "IT전자기기"
+    ],
+    "keywords": [
+      "삼성전자",
+      "파운드리",
+      "AI칩",
+      "비메모리",
+      "시스템반도체"
+    ],
+    "reason": "삼성전자가 비메모리 및 파운드리 경쟁력 강화에 사총력을 기울이며, 국내 반도체 생태계 전반의 밸류체인 확대와 실적 개선 기대감이 높아짐.",
+    "action_point": "삼성전자 파운드리 수혜가 예상되는 국내 반도체 소부장(소재·부품·장비) 종목 선별 매수 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "기후위기가 금융 손실로…\"은행·보험사 기후위험 정량화 확대\" - ESG경제",
+    "title_ko": "기후위기가 금융 손실로…은행·보험사 기후위험 정량화 확대",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15dlZKZ3J6dnJaTWl6VGdQWGVwRU5wcXc4dU1GbFJHcGdKWmpRMkVaOGpPbGxGeXlSZ2NabS1GTnY2R0ZZdnptak9TdEU5SWI5ODVjX3Q5cTl4Rm4xTGUyNHN6S3NvUWozSHNZcw?oc=5",
+    "published": "Mon, 21 Dec 2026 05:34:38 GMT",
+    "fetched_at": "2026-12-21 17:05:55",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "보험",
+      "ESG"
+    ],
+    "keywords": [
+      "기후위기",
+      "금융손실",
+      "보험사",
+      "ESG경제"
+    ],
+    "reason": "기후 리스크의 금융권 정량화 확대는 장기적으로 친환경/ESG 관련 대출 및 투자 심사에 영향을 미치나, 단기적 자산 시장 변동성은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "'사드 작전 정보 유출' 文정부 안보라인 정의용·정경두 1심 선고유예 - MBC 뉴스",
+    "title_ko": "'사드 작전 정보 유출' 문정부 안보라인 정의용·정경두 1심 선고유예",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yTVVhLURHMWR2RXFSSDFLZlhaVnBvRm5DTnJ1VDM5bTNPUUd5YXMxal9mNjJCQXVLUkVlWXowcUtuLXlaNWE4Rlg4aWNnZ29rZ09xbWVKem5laWxKbnFTalZFaVZHSTBxV0diMzlSN3R3SUpEc1VDetIBeEFVX3lxTE9ueEZvQTdtVUc4VkpORHlkS25oNW1DalEzeWlIRXY3bGU2d3AtNEtnQUlSODBmM2Zfd1FHUTRQVUs1NC1JSWtwOVY0OHpJTlRNbzdVSE92aTZDWl9GVTBNWm5mSERnRDY4TEtjSjVpMWlyczlUR00zcg?oc=5",
+    "published": "Mon, 21 Dec 2026 06:13:02 GMT",
+    "fetched_at": "2026-12-21 17:05:58",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치",
+      "방위산업"
+    ],
+    "keywords": [
+      "사드",
+      "정의용",
+      "정경두",
+      "선고유예",
+      "안보라인"
+    ],
+    "reason": "전직 고위 안보라인에 대한 사법 리스크가 해소 국면에 접어들었으나, 거시경제 및 금융 시장에 미치는 직접적인 실물 경제적 영향은 미미함.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보]조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야” - 경향신문",
+    "title_ko": "[속보]조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야”",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2VGRXaHZacDRkWDZSdGVULURTQW1RdzFTajZvRWRVMm9pLUtUdEFfbC1zVGNsZlp1SmFhNUIxWktMMi1uc19aUzVnSEZTTGFIWnNDTTBmd2tSZ9IBX0FVX3lxTE00d0pyMHVwSmYtcThMN3lmZlk2QzdJT2xyNzE0TXNHdnYyU293UGpZcEdFVGtXa2tmVHNTQnV0YzQzeTBEVEhzYW9Bb29BRUZXLWxNUTdFNmhUeDgtRmc4?oc=5",
+    "published": "Mon, 21 Dec 2026 05:00:00 GMT",
+    "fetched_at": "2026-12-21 17:06:03",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "국내 정치",
+      "금융시장"
+    ],
+    "keywords": [
+      "조희대",
+      "탄핵소추",
+      "사법부",
+      "헌법재판소"
+    ],
+    "reason": "사법부 수장의 탄핵소추 관련 법적 공방은 국내 정치적 불확실성을 높이나, 글로벌 거시경제나 자산 시장에 미치는 직접적인 실물 경제적 충격은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형 - YTN",
+    "title_ko": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0JXeDBNR1RTOU5LbEU3Ql9yMjAxRUZPLXNlTm9HaXVuTFVINXlKM21LSlRpb0lqcVpubXA5N1FGZkg0dEl1LU9KVDNIT2dQNDR0NDhINjJsS1hFUFRMbmlCeWxPUFAxNkdZSTNTVQ?oc=5",
+    "published": "Mon, 21 Dec 2026 05:45:00 GMT",
+    "fetched_at": "2026-12-21 17:06:14",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치/정책",
+      "국내 금융시장"
+    ],
+    "keywords": [
+      "특검",
+      "구형",
+      "정치적 불확실성"
+    ],
+    "reason": "국내 정치 관련 사법 리스크로 거시경제 지표나 글로벌 자산 가격에 미치는 직접적인 실물 경제적 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "서울병 걸렸다고 울더니 이제는 “이곳이 더 좋다”…마음 바꾼 일본인들",
+    "title_ko": "서울병 걸렸다고 울더니 이제는 “이곳이 더 좋다”…마음 바꾼 일본인들",
+    "link": "https://www.mk.co.kr/news/world/12239454",
+    "published": "Mon, 21 Dec 2026 17:00:32 +09:00",
+    "fetched_at": "2026-12-21 17:06:18",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "여행",
+      "항공",
+      "면세점"
+    ],
+    "keywords": [
+      "엔화 약세",
+      "일본인 해외여행",
+      "관광 수급"
+    ],
+    "reason": "엔화 약세와 고물가로 일본인의 해외여행 패턴이 변화하면서 국내 인바운드(방한 외국인) 관광객의 씀씀이나 여행 수요에 미세한 변화를 줄 수 있으나, 거시경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "야권공조·원로들 만남 모두 원내대표가… 정점식 광폭행보",
+    "title_ko": "야권공조·원로들 만남 모두 원내대표가… 정점식 광폭행보",
+    "link": "https://www.mk.co.kr/news/politics/12239450",
+    "published": "Mon, 21 Dec 2026 16:56:58 +09:00",
+    "fetched_at": "2026-12-21 17:06:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치",
+      "정책"
+    ],
+    "keywords": [
+      "원내대표",
+      "국민의힘",
+      "정치 리스크",
+      "여당"
+    ],
+    "reason": "여당 내부의 권력 구조 변화와 당내 갈등 시사는 국내 정치 불확실성을 높이나, 직접적인 거시경제 및 금융시장 펀더멘털에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
     "title_ko": "데스 크로스 등 무의미한 지표는 무시하라 — 시장의 회복력 신호는 어디에나 있다",
     "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
@@ -2568,264 +2831,5 @@
     ],
     "reason": "임상시험용 의약품 제조 및 품질관리기준(GMP)의 국제기준 부합화로 국내 제약·바이오 기업의 글로벌 신약 개발 및 해외 진출 경쟁력이 강화될 것입니다.",
     "action_point": "국내 제약·바이오 중 글로벌 임상 진행 기업의 품질 경쟁력 수혜 여부 주시"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "다시 돌아온 ‘택진이형 원톱 시대’ …성장에 올인하겠다는 엔씨",
-    "title_ko": "다시 돌아온 ‘택진이형 원톱 시대’ …성장에 올인하겠다는 엔씨",
-    "link": "https://www.mk.co.kr/news/it/12238121",
-    "published": "Fri, 18 Dec 2026 21:11:32 +09:00",
-    "fetched_at": "2026-12-18 22:31:09",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "게임",
-      "엔터테인먼트"
-    ],
-    "keywords": [
-      "엔씨소프트",
-      "김택진",
-      "단독대표",
-      "리더십 개편"
-    ],
-    "reason": "엔씨소프트의 단독대표 체제 전환은 경영 효율성 제고와 위기 대응을 위한 조치이나, 신작 흥행 여부가 본질적인 주가 반등의 키이므로 매크로 파급력은 제한적이다.",
-    "action_point": "엔씨소프트 주식 보유자는 신작 출시 성과를 확인한 후 대응하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "title_ko": "미 의회, 미국 내 중국산 차량 금지 법안 통과 및 트럼프에게 송부",
-    "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-    "published": "Thu, 17 Dec 2026 19:58:18 GMT",
-    "fetched_at": "2026-12-18 15:01:54",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "자동차",
-      "배터리",
-      "미중 무역"
-    ],
-    "keywords": [
-      "중국산 차량 금지",
-      "연결된 차량 보안법",
-      "보호무역주의"
-    ],
-    "reason": "미국의 대중국 규제가 자동차 및 공급망 전반으로 확대되면서 글로벌 공급망 재편과 관련 기업들의 불확실성이 증대됨.",
-    "action_point": "중국 자동차 및 부품 관련 공급망에 노출된 기업의 비중을 축소하고 미국 국내 자국 생산 중심의 자동차주를 선별하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]정부, 텍사스 가스발전소에 76억달러 추가 송금키로···누적액 100억달러 - 경향신문",
-    "title_ko": "[속보]정부, 텍사스 가스발전소에 76억달러 추가 송금키로···누적액 100억달러",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQXZISFh2SVRfZ3dtbUJ1OUtTeWVvN253ZF9sTjBla1NPaFp3NmcxSlkwa0xQSmFBZFVOY282ZjIteGJRYnFQMjNnMU9DcWF2ek1uTnY1YkRfZ9IBX0FVX3lxTE9hem9LVmljUW5sOFBqWnlSdWFkLVRCZUNaWFJIX1FZanBsay1uS3hINUZzMnlodFc3U19hYkQzTFJpTl80cElnRWQ0ZlZCRGpCcXFQcmRqUE43Y3FRcXdR?oc=5",
-    "published": "Fri, 18 Dec 2026 02:28:00 GMT",
-    "fetched_at": "2026-12-18 15:02:00",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "외환",
-      "국가재정",
-      "에너지"
-    ],
-    "keywords": [
-      "텍사스",
-      "가스발전소",
-      "외환보유고",
-      "대외송금"
-    ],
-    "reason": "대규모 달러 유출로 인해 단기적으로 국내 외환시장 변동성이 확대되고 외환보유고 관리에 부담으로 작용할 수 있습니다.",
-    "action_point": "환율 변동성 확대에 대비해 원/달러 포트폴리오를 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[단독] 세계적 경제 석학들, 한은 지방이전에 우려 표명 \"韓 경제 신뢰도 흔들 것\" - 조선일보",
-    "title_ko": "[단독] 세계적 경제 석학들, 한은 지방이전에 우려 표명 \"韓 경제 신뢰도 흔들 것\"",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2F3eVA4cnlTQVVvcjJQV19uM1dwX0tqYldpSVU4cVlzeGFkbVl2dGNNVk54S29HTlM5OGJKNFBrX1BtZ2h5bzlrUFdYbm91dzdycHRsQVlrZG1LczRVLXp2UlVfMnA3M25MZnZUZ1lpa3hUVzlhX3BCc0JPRWEyZnVGaGxQa01GQnlIT3dR?oc=5",
-    "published": "Fri, 18 Dec 2026 04:31:00 GMT",
-    "fetched_at": "2026-12-18 15:02:10",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "금융",
-      "국내 증시",
-      "원화 자산"
-    ],
-    "keywords": [
-      "한국은행",
-      "지방이전",
-      "경제 신뢰도",
-      "통화정책"
-    ],
-    "reason": "중앙은행의 독립성과 통화정책 신뢰도 저하는 외국인 투자자들의 한국 자산(원화, 주식, 채권) 이탈을 유발할 수 있는 잠재적 리스크 요인입니다.",
-    "action_point": "원화 자산 비중 점검 및 외국인 수급 동향 모니터링"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
-    "title_ko": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
-    "link": "https://www.mk.co.kr/news/stock/12237762",
-    "published": "Fri, 18 Dec 2026 15:00:05 +09:00",
-    "fetched_at": "2026-12-18 15:02:26",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "파생상품",
-      "테크",
-      "증권"
-    ],
-    "keywords": [
-      "마녀의 날",
-      "동시만기일",
-      "레버리지 ETF",
-      "변동성"
-    ],
-    "reason": "올해 마지막 선물옵션 동시 만기일을 맞아 일시적인 수급 변동성과 변동성 확대가 예상되나 구조적 추세 변화보다는 수급 이벤트에 국한됨.",
-    "action_point": "고변동성 레버리지 ETF의 단기 매매를 자제하고 만기일 수급에 따른 노출 위험을 관리하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "How managers can coach their teams as AI changes the job",
-    "title_ko": "AI가 일자리를 바꿈에 따라 관리자들이 팀을 코칭하는 방법",
-    "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-    "published": "Fri, 18 Dec 2026 05:01:01 GMT",
-    "fetched_at": "2026-12-18 15:01:57",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "소프트웨어",
-      "인적자원(HR)",
-      "교육"
-    ],
-    "keywords": [
-      "AI 도입",
-      "생산성",
-      "직무 교육"
-    ],
-    "reason": "기업들의 AI 도입 가속화에 따른 업무 방식 변화를 다룬 내용으로, 단기적인 거시경제 충격보다는 구조적 노동 변화 트렌드에 가깝습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "식약처, 임상시험약 GMP 개정…PIC/S 국제기준 반영 - 데일리팜",
-    "title_ko": "식약처, 임상시험약 GMP 개정…PIC/S 국제기준 반영",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fdm1SSXU1VUZJdmoxWUkzbE11VEJxaXhVRU1wc2VMalVMUktSWWN2bm9FWmRUMVNUNTJDTktHUEFLY3h5LWRIMVpYcDlwQWtteWlzN0V3?oc=5",
-    "published": "Fri, 18 Dec 2026 04:10:26 GMT",
-    "fetched_at": "2026-12-18 15:02:03",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "제약",
-      "바이오"
-    ],
-    "keywords": [
-      "식약처",
-      "임상시험약",
-      "GMP",
-      "PIC/S"
-    ],
-    "reason": "임상시험용 의약품 제조 및 품질관리기준(GMP)의 국제기준 조화로 국내 제약·바이오 기업의 글로벌 신약 개발 경쟁력과 해외 진출 역량이 강화됨.",
-    "action_point": "글로벌 임상 진행 중인 국내 제약·바이오 대장주 중심의 수혜 여부 주시."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "유엔총장 \"국제사회 핵비확산 이중잣대…北에 관대\" - 연합뉴스TV",
-    "title_ko": "유엔총장 \"국제사회 핵비확산 이중잣대…북한에 관대\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wRTExTlYzTXhQeU9fQ2hwMTltRmNNaFRZT3RQNGxyWlFSakxMZC1ncDVJOTFWd3haTVpoSE83VlRIak9YcTAwdm9qMDVYMElXdkR2eGZNVzk2UG1hSWtkNGVmbF81Wm8?oc=5",
-    "published": "Fri, 18 Dec 2026 04:14:00 GMT",
-    "fetched_at": "2026-12-18 15:02:13",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "유엔총장",
-      "핵비확산",
-      "북한",
-      "지정학적 리스크"
-    ],
-    "reason": "국제사회의 북핵 대응 관련 외교적 발언으로, 한반도 지정학적 리스크에 제한적인 심리적 영향만 미칠 것으로 예상됨.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "한-페루, 정상회담에 조선협력 기대감…중남미 시장 진출 확대",
-    "title_ko": "한-페루, 정상회담 계기 조선 협력 기대감… 중남미 시장 진출 확대",
-    "link": "https://www.mk.co.kr/news/world/12237764",
-    "published": "Fri, 18 Dec 2026 15:01:23 +09:00",
-    "fetched_at": "2026-12-18 15:02:20",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "조선",
-      "조선기자재",
-      "방산"
-    ],
-    "keywords": [
-      "한-페루 정상회담",
-      "조선협력",
-      "중남미 시장",
-      "소부장"
-    ],
-    "reason": "한-페루 정상회담을 계기로 국내 조선 및 소부장 기업들의 중남미 방산·상선 시장 진출 교두보가 마련되며 관련 섹터에 긍정적 모멘텀으로 작용합니다.",
-    "action_point": "국내 중소형 조선기자재 및 방산 관련 수혜주 선별 매수 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "비앤비스틸·엔씽, 수직농장 자동화 로봇 공동 개발",
-    "title_ko": "비앤비스틸·엔씽, 수직농장 자동화 로봇 공동 개발",
-    "link": "https://www.mk.co.kr/news/economy/12237760",
-    "published": "Fri, 18 Dec 2026 14:59:44 +09:00",
-    "fetched_at": "2026-12-18 15:02:31",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "농업테크",
-      "로봇",
-      "스마트팜"
-    ],
-    "keywords": [
-      "수직농장",
-      "자율주행",
-      "사족로봇",
-      "스마트팜"
-    ],
-    "reason": "농업 자동화 및 스마트팜 기술 실증을 위한 개별 기업 간 협력 건으로, 거시경제나 전체 금융 시장에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "저축성보험 비과세 한도 축소되나…“노후준비 위축 우려”",
-    "title_ko": "저축성보험 비과세 한도 축소되나…“노후준비 위축 우려”",
-    "link": "https://www.mk.co.kr/news/economy/12237761",
-    "published": "Fri, 18 Dec 2026 14:59:44 +09:00",
-    "fetched_at": "2026-12-18 15:02:35",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "보험",
-      "금융",
-      "자산관리"
-    ],
-    "keywords": [
-      "저축성보험",
-      "비과세 한도",
-      "세제개편",
-      "노후준비"
-    ],
-    "reason": "저축성보험 비과세 혜택 축소 검토는 보험 상품의 매력도를 떨어뜨려 장기 자산 형성과 보험업권의 저축성 상품 판매에 부정적인 영향을 미칩니다.",
-    "action_point": "법 개정 전 비과세 저축성보험 가입 수요 조기 집행 여부 검토"
   }
 ]
