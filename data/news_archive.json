@@ -2,6 +2,266 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "title_ko": "미 상원 민주당 의원, 이란 전쟁 관련 헤그세스 국방장관의 의회 증언 요구",
+    "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+    "published": "Tue, 22 Dec 2026 18:44:50 GMT",
+    "fetched_at": "2026-12-23 06:44:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학적 리스크"
+    ],
+    "keywords": [
+      "피트 헤그세스",
+      "상원 군사위원회",
+      "이란 전쟁",
+      "지정학적 리스크"
+    ],
+    "reason": "미국의 대외 군사 개입 및 중동 지정학적 긴장감이 고조되면서 방산주 변동성 확대 및 유가 불안정성이 높아질 수 있음.",
+    "action_point": "중동 지정학적 리스크에 대비해 원유 및 방산 관련 자산의 변동성을 주시하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+    "title_ko": "스페이스X, 테스트 비행에서 스타십 부스터와 우주선 회수 최초 성공",
+    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+    "published": "Tue, 22 Dec 2026 21:20:44 GMT",
+    "fetched_at": "2026-12-23 06:44:48",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "우주항공",
+      "방산",
+      "테크"
+    ],
+    "keywords": [
+      "스페이스X",
+      "스타십",
+      "우주항공",
+      "재사용 로켓"
+    ],
+    "reason": "스페이스X의 스타십 완전 재사용 기술 진전은 우주 산업 전반의 비용 절감 가속화 및 민간 우주 경제 확대를 견인할 강력한 촉매제임.",
+    "action_point": "글로벌 우주항공 및 방산 밸류체인 관련주에 대한 장기 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+    "title_ko": "오픈AI와 앤스로픽, 연말 쏟아지는 모델 출시로 2027년의 혼란스러운 국면 예고",
+    "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+    "published": "Tue, 22 Dec 2026 12:54:40 GMT",
+    "fetched_at": "2026-12-23 06:44:52",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "인공지능",
+      "반도체",
+      "소프트웨어"
+    ],
+    "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI 모델",
+      "기술 경쟁"
+    ],
+    "reason": "AI 선도 기업들의 가속화된 모델 출시 경쟁은 관련 기술주의 변동성을 확대하고 전력 및 반도체 인프라 수요를 지속적으로 자극할 것입니다.",
+    "action_point": "AI 밸류체인 내 실적 가시성이 높은 상위 기업 중심으로 포트폴리오를 압축하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다 - KBS 뉴스",
+    "title_ko": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRnl5cmVzYXpfT3pCbXp4VERncVhTSWVkeVlJdkRVd1R2LVBIb1NQdW53cHhMc2I5ZTJXRnkwRkJfSF9NbmZRUUN1LVR0WUFFb3JHbXVzVUwzdnc?oc=5",
+    "published": "Tue, 22 Dec 2026 12:36:00 GMT",
+    "fetched_at": "2026-12-23 06:45:06",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "증권",
+      "부동산"
+    ],
+    "keywords": [
+      "경제부총리",
+      "내년 경제전망",
+      "부동산",
+      "증시"
+    ],
+    "reason": "정부의 내년 거시경제 정책 방향과 반도체, 부동산 시장에 대한 정책적 가이던스를 확인할 수 있는 이벤트이나 구체적 수치가 아직 확정되지 않아 영향력은 중립적입니다.",
+    "action_point": "경제부총리 발언 중 내년 부동산 규제 기조와 반도체 지원 정책 내용을 확인하고 대응하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "위성이 좌우하는 러·우전쟁, 우주 자립이 필요한 이유 [궤도 밖 시큐리티] - 주간조선",
+    "title_ko": "위성이 좌우하는 러·우전쟁, 우주 자립이 필요한 이유 [궤도 밖 시큐리티]",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YQ0JQQjcxS0xJd2hIbTFSdnlqU0hlZmRTbGRmUTFvdXVYNzNaQ1JsWGc5SlRyT2NqYTJDUUtwOUVhalNpLTl0RU5qYmxyWFN3dE5KRGtVSVdyNHRJQU5XSDhrRXFWSGs0UWFr?oc=5",
+    "published": "Tue, 22 Dec 2026 20:00:00 GMT",
+    "fetched_at": "2026-12-23 06:45:25",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "우주항공",
+      "방위산업",
+      "통신"
+    ],
+    "keywords": [
+      "위성",
+      "우주 자립",
+      "러우전쟁",
+      "방산"
+    ],
+    "reason": "현대 전장에서 위성과 우주 인프라의 중요성이 커지면서 국가 안보와 직결된 우주항공 및 방산 부문의 전략적 투자 가치가 높아지고 있습니다.",
+    "action_point": "우주항공 및 방위산업 섹터 내 기술력을 갖춘 밸류체인 기업 비중 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "문 닫은 사장님 벌써 10만명…마지막 보루 폐업공제금 1.6조 받아갔다",
+    "title_ko": "문 닫은 사장님 벌써 10만명…마지막 보루 폐업공제금 1.6조 받아갔다",
+    "link": "https://www.mk.co.kr/news/business/12240869",
+    "published": "Wed, 23 Dec 2026 06:34:11 +09:00",
+    "fetched_at": "2026-12-23 06:45:32",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "내수",
+      "소비재",
+      "금융",
+      "자영업"
+    ],
+    "keywords": [
+      "노란우산",
+      "폐업공제금",
+      "경기침체",
+      "내수부진"
+    ],
+    "reason": "자영업자 폐업과 공제금 지급액의 급증은 내수 경기 침체와 한계 기업의 부실화가 임계점에 달했음을 시사하며, 이는 은행권의 건전성 우려 및 국내 내수 소비 둔화로 직결됩니다.",
+    "action_point": "국내 내수 소비 관련주 및 자영업자 대출 비중이 높은 금융주 비중 축소."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+    "title_ko": "올해 S&P 500 최고의 승자는 AI가 아니다: 모더나 주가 급등과 향후 투자 전략",
+    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+    "published": "Tue, 22 Dec 2026 20:17:23 GMT",
+    "fetched_at": "2026-12-23 06:45:00",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "헬스케어",
+      "바이오텍"
+    ],
+    "keywords": [
+      "모더나",
+      "바이오",
+      "S&P 500"
+    ],
+    "reason": "모더나의 단기 급등은 AI 외 섹터에서도 모멘텀 장세가 형성될 수 있음을 보여주나, 개별 바이오 기업의 변동성이 매우 크므로 매크로 전체의 방향성보다는 종목 장세의 성격이 강합니다.",
+    "action_point": "모더나 등 개별 바이오주 추격 매수 자제 및 포트폴리오 내 헬스케어 비중 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“자원과 전력 공급 역량 연계가 관건…광물로 경제안보도 중요” - 에너지경제신문",
+    "title_ko": "자원과 전력 공급 역량 연계가 관건…광물로 경제안보도 중요",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NWpFdzExNEhmLWh2X0dGNXZSZEIzb3k5cVhNMkhWMVJqNzlvVzVEaThWR1JPY2Y3LXk2Mm45Y3djYTJOM19YZkNIWV9jS0diNFRGOE9Td3dCNjVNbDhrSjVHaw?oc=5",
+    "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+    "fetched_at": "2026-12-23 06:45:14",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "광물/소재"
+    ],
+    "keywords": [
+      "자원안보",
+      "전력공급",
+      "핵심광물"
+    ],
+    "reason": "자원과 전력 인프라의 연계 중요성이 강조되었으나, 단기적인 금융 시장이나 자산 가격에 즉각적인 충격을 주는 요인은 아님.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "한-에콰도르 경제협력협정, 28일 발효…대국민 설명회 - 연합뉴스",
+    "title_ko": "한-에콰도르 경제협력협정, 28일 발효…대국민 설명회",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQkR6NDhiZ3JBT01OT3RabnhEdG5fUjNfS1Uzc01SY0hQQzFPSk5OMFUxdVZjd3FRdDdpbUJEeWdnazZSbldwSzhUaUFsZzJ6Z080ZG9ydC1KcFnSAWBBVV95cUxNeUVQRmR1bmZ4SUVGeDhQc1Y4RjVSN3phUmJMdnoweVZhcjZaX0FPWjVTY0dEWGJ6eklGZFY4VEVkWWwyV1VYT2hnbTBOeUkyaWtBUHBfT3hpQi1YVGh2Rzk?oc=5",
+    "published": "Tue, 22 Dec 2026 21:00:05 GMT",
+    "fetched_at": "2026-12-23 06:45:21",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "무역",
+      "중남미 수출입",
+      "물류"
+    ],
+    "keywords": [
+      "한-에콰도르",
+      "경제협력협정",
+      "SECA",
+      "수출"
+    ],
+    "reason": "한-에콰도르 경제협력협정(SECA) 발효로 양국 간 교역 및 투자 확대가 예상되며, 관련 중남미 수출 기업에 우호적인 환경이 조성됩니다.",
+    "action_point": "에콰도르 수출입 연계 기업 및 관련 수혜 업종의 실적 개선 여부 확인"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“1억 이상 버는 친구, 열 명 중 한 명”…중장년 절반은 3천만원 못 번다",
+    "title_ko": "중장년 소득 양극화 심화: 1억 이상 고소득자 10% 돌파 vs 절반은 연소득 3천만원 미만",
+    "link": "https://www.mk.co.kr/news/economy/12240833",
+    "published": "Wed, 23 Dec 2026 05:47:22 +09:00",
+    "fetched_at": "2026-12-23 06:45:46",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "내수주",
+      "금융업",
+      "유통"
+    ],
+    "keywords": [
+      "소득 양극화",
+      "중장년 소득",
+      "고소득자",
+      "가계부채"
+    ],
+    "reason": "중장년층의 소득 양극화 심화와 저소득층의 부채 증가는 내수 소비 여력 위축으로 이어져 경기 회복의 발목을 잡을 수 있습니다.",
+    "action_point": "내수 중심 기업의 비중을 축소하고 수출 주도형 우량주 중심의 포트폴리오를 유지하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
+    "title_ko": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
+    "link": "https://www.mk.co.kr/news/stock/12240832",
+    "published": "Wed, 23 Dec 2026 05:46:31 +09:00",
+    "fetched_at": "2026-12-23 06:45:48",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "IT"
+    ],
+    "keywords": [
+      "삼성전자",
+      "SK하이닉스",
+      "주가 동조화",
+      "반도체 쏠림"
+    ],
+    "reason": "삼성전자와 SK하이닉스의 주가 동조화 현상이 극심해지면서 국내 증시의 변동성이 확대되고 지수 하락 시 체감 충격이 가중되고 있습니다.",
+    "action_point": "국내 반도체 대형주 중심의 쏠림 현상에 대비해 포트폴리오 내 섹터 분산을 검토하세요."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
     "title_ko": "AI 수출 통제로 글로벌 반도체 주가 하락 및 외교적 반발 촉발",
     "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
@@ -2556,268 +2816,5 @@
     ],
     "reason": "방한 외국인 관광객 2000만 명 돌파로 국내 호텔 및 카지노 업종의 실적 개선 모멘텀이 강화되고 있습니다.",
     "action_point": "여행 및 카지노 관련 실적 개선주 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "11차례 투표했지만 선출 실패...유엔, 65년 만에 사무총장 대행 체제",
-    "title_ko": "11차례 투표했지만 선출 실패...유엔, 65년 만에 사무총장 대행 체제",
-    "link": "https://www.mk.co.kr/news/world/12238448",
-    "published": "Sat, 19 Dec 2026 21:08:43 +09:00",
-    "fetched_at": "2026-12-20 05:55:20",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "국제금융"
-    ],
-    "keywords": [
-      "유엔",
-      "사무총장 대행",
-      "안보리",
-      "지정학적 리스크"
-    ],
-    "reason": "유엔 상임이사국 간의 극심한 갈등과 리더십 공백은 글로벌 거버넌스 약화 및 지정학적 불확실성을 증폭시켜 안전자산 선호 심리를 자극할 수 있습니다.",
-    "action_point": "지정학적 리스크 확대에 대비해 안전자산 및 방어주 비중을 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\" - 연합인포맥스",
-    "title_ko": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\"",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QbGR5SHZxbGNIU1lFc2dVNVUtLXVrNTJ5OTJkY3ZtWHN2STJXMF9pUnBlLXhpVGx3a2x2MnY0UjBqcXpjNFo4dVdHQmN2SERKbWI0SjdOeTBFRjZNTG94cllhOGZHV3FDQVBaWmVxMWk?oc=5",
-    "published": "Fri, 18 Dec 2026 02:07:00 GMT",
-    "fetched_at": "2026-12-20 02:59:11",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "금융",
-      "IT"
-    ],
-    "keywords": [
-      "AI",
-      "금융위기",
-      "한국",
-      "대만",
-      "월가"
-    ],
-    "reason": "AI 관련 산업의 과잉 투자 및 부채 리스크가 아시아 주요 수출국인 한국과 대만의 금융 시스템으로 전이될 가능성이 제기됨.",
-    "action_point": "AI 관련 반도체 및 테크 섹터의 레버리지 투자 포지션을 축소하고 리스크 관리를 강화하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "민주당, 한·미 정상회담에 “핵잠·원자력·조선 등 경제·안보 협력 구체화” 평가 - 경향신문",
-    "title_ko": "민주당, 한·미 정상회담에 “핵잠·원자력·조선 등 경제·안보 협력 구체화” 평가",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwd9IBX0FVX3lxTFBLUzlNVHZ2YUMzWEt6SGxNM1pCYWg4OW5FalY3TFBuaERXdWpGVUFZMlhEQlRocFFWaUZlUHdoVjNtU1RJaFhFdlJVNm10eVlHU2JIRzJHNDFoeXpSeHAw?oc=5",
-    "published": "Sat, 19 Dec 2026 11:52:00 GMT",
-    "fetched_at": "2026-12-20 02:59:06",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "조선",
-      "원자력",
-      "방위산업"
-    ],
-    "keywords": [
-      "한미정상회담",
-      "조선",
-      "원자력",
-      "경제협력"
-    ],
-    "reason": "한미 양국 간 핵잠수함, 원자력, 조선 분야의 안보 및 경제 협력이 구체화되면서 관련 국내 방산 및 조선·원전 관련주의 수혜가 예상됩니다.",
-    "action_point": "조선 및 원자력 섹터 관련주 비중 유지 및 수혜주 실적 점검."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "창원 북면에 29만 평 국제복합도시 추진…내곡2지구 개발 재시동 - 서울경제TV",
-    "title_ko": "창원 북면에 29만 평 국제복합도시 추진…내곡2지구 개발 재시동",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTcXJ2cE5Cc054QkhzT3d5eTA5T3VJU0FIX1RhWFNQLXIxWXUyRUpCdElFYW5XblJSbVRnbGJhQ1ZwdE1qRUFzN2pIV1AyOVB2YzliZzRkWU15MkR5TmwycnV3R2c?oc=5",
-    "published": "Sat, 19 Dec 2026 12:22:06 GMT",
-    "fetched_at": "2026-12-20 02:59:09",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "건설",
-      "부동산"
-    ],
-    "keywords": [
-      "창원 북면",
-      "국제복합도시",
-      "내곡2지구",
-      "도시개발"
-    ],
-    "reason": "지방 도시의 대규모 복합도시 개발 추진은 해당 지역 건설 및 부동산 시장에 국지적인 호재이나, 거시경제나 국내 전체 자산시장에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "한·미 정상회담에 여당 “핵잠·원자력·조선 등 경제·안보 협력 구체화” - 경향신문",
-    "title_ko": "한·미 정상회담에 여당 “핵잠·원자력·조선 등 경제·안보 협력 구체화”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwdw?oc=5",
-    "published": "Sat, 19 Dec 2026 11:52:00 GMT",
-    "fetched_at": "2026-12-19 22:43:19",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "조선",
-      "원자력",
-      "방위산업"
-    ],
-    "keywords": [
-      "한미정상회담",
-      "핵잠수함",
-      "원자력",
-      "조선",
-      "경제안보"
-    ],
-    "reason": "한미 양국 간 경제 및 안보 협력이 구체화되면서 방산, 원전, 조선 등 관련 전략 산업의 대미 수출 및 수주 모멘텀이 강화될 것입니다.",
-    "action_point": "조선 및 원전, 방산 섹터의 대미 협력 수혜주 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-    "title_ko": "민주당 지지층 내 '모두를 위한 메디케어' 등 핵심 현안 추진 시급성 두고 이견 - CNBC 설문조사",
-    "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-    "published": "Sat, 19 Dec 2026 13:00:01 GMT",
-    "fetched_at": "2026-12-19 22:43:12",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "헬스케어",
-      "정치/정책"
-    ],
-    "keywords": [
-      "민주당",
-      "헬스케어",
-      "미국 대선",
-      "정책 리스크"
-    ],
-    "reason": "미국 민주당 내부의 정책 노선 갈등을 보여주는 설문 결과로, 헬스케어 섹터 전반에 미치는 직접적인 영향은 제한적이나 향후 입법 동향에 변수가 될 수 있음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    "title_ko": "'어벤져스: 둠스데이', 조쉬 다마로 CEO의 '원 디즈니' 전략에 주목하다",
-    "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-    "published": "Sat, 19 Dec 2026 12:00:01 GMT",
-    "fetched_at": "2026-12-19 22:43:16",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "미디어",
-      "엔터테인먼트",
-      "소비재"
-    ],
-    "keywords": [
-      "디즈니",
-      "어벤져스",
-      "IP",
-      "매출 성장"
-    ],
-    "reason": "인기 프랜차이즈의 흥행과 IP 확장이 디즈니의 플라이휠 효과를 가속화하여 실적 개선에 기여할 것으로 전망됨.",
-    "action_point": "디즈니(DIS) 주식의 미디어 섹터 비중 유지 및 콘텐츠 성과 모니터링."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 이 대통령 \"경제·안보분야 우리가 할 수있는 역할 논의\" - 연합뉴스TV",
-    "title_ko": "[속보] 이 대통령 \"경제·안보분야 우리가 할 수있는 역할 논의\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mQXVZWTdaRFFiSXlUS2JSMFRrQ3lOaDR5WEwtbkRNYmgwX3dpcHBHS21ZVXkzQUxsTWE1eVZ1c2MwWWZSb25BMXVJV25pOUFGb05sbkRoYldDb2pnQmZMRkZ1eXAyeGc?oc=5",
-    "published": "Fri, 18 Dec 2026 21:46:00 GMT",
-    "fetched_at": "2026-12-19 22:43:24",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "외교",
-      "거시경제"
-    ],
-    "keywords": [
-      "경제",
-      "안보",
-      "대통령",
-      "외교정책"
-    ],
-    "reason": "국가 안보 및 경제 협력과 관련된 원론적인 발언으로, 단기적으로 금융시장이나 특정 자산 가격에 미칠 실질적 충격은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안보 부담만 키워” - M이코노미뉴스",
-    "title_ko": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안보 부담만 키워”",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Lb09DZFFBd3FIUy1tMms2RTBySldUanVwRVY1QWU3ODZtV19EUHVCRnVJS3pvRnZUellncEZQUkd4d09Fblk5UG5ETmpyRmpvUVFIREFsWFlaRzlISmRLcUE2WXVUYXc?oc=5",
-    "published": "Sat, 19 Dec 2026 11:13:45 GMT",
-    "fetched_at": "2026-12-19 22:43:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "외교·안보"
-    ],
-    "keywords": [
-      "한미 정상회담",
-      "외교",
-      "정치 공방"
-    ],
-    "reason": "정상회담 성과에 대한 국내 정치권의 공방은 일회성 정치 뉴스로, 실제 글로벌 매크로 환경이나 국내 금융시장에 미치는 직접적인 실질 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-    "title_ko": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-    "link": "https://www.mk.co.kr/news/realestate/12238442",
-    "published": "Sat, 19 Dec 2026 20:40:31 +09:00",
-    "fetched_at": "2026-12-19 22:43:35",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "건설",
-      "부동산"
-    ],
-    "keywords": [
-      "도시정비",
-      "재건축",
-      "압구정",
-      "여의도",
-      "삼성물산",
-      "현대건설"
-    ],
-    "reason": "서울 주요 재건축 대어들의 수주 경쟁이 본격화되면서 대형 건설사들의 수주 잔고가 증가하고 국내 주택 공급 모멘텀이 강화될 것으로 전망됩니다.",
-    "action_point": "국내 대형 건설사 중심의 수혜주 실적 가시성을 점검하고 선별적 접근을 검토하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "외신들 “트럼프, 주한미군 철수 카드로 압박…무역적자 줄이기 협상 전술”",
-    "title_ko": "외신들 “트럼프, 주한미군 철수 카드로 압박…무역적자 줄이기 협상 전술”",
-    "link": "https://www.mk.co.kr/news/politics/12238383",
-    "published": "Sat, 19 Dec 2026 16:04:23 +09:00",
-    "fetched_at": "2026-12-19 16:14:07",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "방위산업",
-      "국내 증시",
-      "외환시장"
-    ],
-    "keywords": [
-      "트럼프",
-      "주한미군 철수",
-      "무역협상",
-      "지정학적 리스크",
-      "한미정상회담"
-    ],
-    "reason": "주한미군 철수 가능성과 방위비·무역 압박은 한반도 지정학적 리스크를 높여 원화 약세와 외국인 자금 이탈을 유발할 수 있습니다.",
-    "action_point": "국내 주식 비중을 축소하고 원화 약세 대비 환헤지 전략을 점검하라."
   }
 ]
