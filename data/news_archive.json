@@ -2,6 +2,144 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+    "title_ko": "네덜란드 법원, 메타에 스마트 안경 판매 중단 명령",
+    "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+    "published": "Thu, 24 Dec 2026 14:33:56 GMT",
+    "fetched_at": "2026-12-25 06:45:05",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "빅테크",
+      "하드웨어"
+    ],
+    "keywords": [
+      "메타",
+      "스마트 안경",
+      "네덜란드",
+      "개인정보보호"
+    ],
+    "reason": "유럽 내 개인정보 규제 강화로 인해 빅테크 기업들의 신사업(웨어러블 기기) 확장이 법적 제동을 받으며 관련 섹터 투자 심리에 부정적 영향을 미칩니다.",
+    "action_point": "메타 및 관련 웨어러블 하드웨어 섹터의 단기 규제 리스크 모니터링"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "과연 쿠바 때릴까…레임덕 접어든 트럼프의 리스크 저울질 - 연합뉴스",
+    "title_ko": "과연 쿠바 때릴까…레임덕 접어든 트럼프의 리스크 저울질",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83WGp3NjdCM2VtNy1ucEp1TW1Hc2ZDdE1uR050OTBYTzlpYWRYNksyaXhCWEt4cndaYTEydmk0MTN5dEw5UTlvdTlJNXBQT1YtU29MWDZjdFZNb1HSAWBBVV95cUxOa3B1NzllMHE1Mm1lWnFDeWo5am52QXdaVXBLTW8wMDF1TWNhUnItTmM3TklKX0FXaVpZaWdmVDJfUjQwOUVtV2dpVENhREVhanBuaXg5d0tELWR0RDNtN1c?oc=5",
+    "published": "Thu, 24 Dec 2026 19:21:19 GMT",
+    "fetched_at": "2026-12-25 06:45:11",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방산",
+      "에너지",
+      "글로벌 정치"
+    ],
+    "keywords": [
+      "트럼프",
+      "쿠바",
+      "지정학적 리스크",
+      "레임덕"
+    ],
+    "reason": "트럼프의 대외 정책 변화 가능성이 제기되고 있으나 아직 구체적인 정책이나 제재로 이어지지 않아 글로벌 금융시장 전반에 미치는 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "\"10년 남았다\" 다급한 경고…한국에 찾아온 마지막 기회 - 한국경제",
+    "title_ko": "10년 남았다 다급한 경고…한국에 찾아온 마지막 기회",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XSmsyOEstRjRhcWo5NnBDaGRXNHAwNmU0bUlxRUN1MDJiS0hVdk1WU2xXUExVVUFmT096Y1czQ0JyQy0zcmFYOUZDWFN1YVVSOUpCYm92d1dMQQ?oc=5",
+    "published": "Thu, 24 Dec 2026 08:44:56 GMT",
+    "fetched_at": "2026-12-25 06:45:14",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "한국 경제",
+      "국가 경쟁력",
+      "거시경제"
+    ],
+    "keywords": [
+      "구조개혁",
+      "잠재성장률",
+      "국가경쟁력"
+    ],
+    "reason": "장기적인 한국 경제의 성장 잠재력과 구조적 위기에 대한 경고이나, 단기 금융시장이나 자산 가격에 즉각적인 충격을 주지는 않음.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은?",
+    "title_ko": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은?",
+    "link": "https://www.mk.co.kr/news/society/12242695",
+    "published": "Fri, 25 Dec 2026 06:31:41 +09:00",
+    "fetched_at": "2026-12-25 06:45:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치/법률",
+      "금융지주"
+    ],
+    "keywords": [
+      "조희대 대법원장",
+      "헌법재판소",
+      "탄핵심판",
+      "변론준비기일"
+    ],
+    "reason": "사법부 수장의 탄핵심판 진행은 정치적 불확실성을 높이나, 금융 시장이나 거시경제 지표에 직접적인 실물 충격을 주기는 어렵습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "강남세브란스, 상급병원서 탈락했다…의정부성모·제주대 등 지정",
+    "title_ko": "강남세브란스, 상급종합병원서 탈락… 분당차·해운대병원 등 신규 지정",
+    "link": "https://www.mk.co.kr/news/it/12242692",
+    "published": "Fri, 25 Dec 2026 06:21:19 +09:00",
+    "fetched_at": "2026-12-25 06:45:32",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "헬스케어",
+      "제약/바이오"
+    ],
+    "keywords": [
+      "상급종합병원",
+      "강남세브란스",
+      "의료체계"
+    ],
+    "reason": "제6기 상급종합병원 지정 결과 대형 병원의 희비가 엇갈렸으나, 거시경제나 전체 금융시장에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다",
+    "title_ko": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다",
+    "link": "https://www.mk.co.kr/news/society/12242689",
+    "published": "Fri, 25 Dec 2026 06:12:47 +09:00",
+    "fetched_at": "2026-12-25 06:45:39",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "교육"
+    ],
+    "keywords": [
+      "서울대",
+      "반도체계약학과",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "reason": "대기업과 국내 최고 명문대의 협력을 통한 반도체 인재 양성은 장기적으로 국내 반도체 산업의 경쟁력 강화에 기여합니다.",
+    "action_point": "반도체 섹터 장기 성장 모멘텀 유지 관점 보유."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
     "title_ko": "AI가 사이버 공격을 가속화하고 있다 — 전문가들은 2027년에 더 큰 피해를 경고",
     "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
@@ -2693,143 +2831,6 @@
       "정치적 불확실성"
     ],
     "reason": "국내 정치 관련 사법 리스크로 거시경제 지표나 글로벌 자산 가격에 미치는 직접적인 실물 경제적 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "서울병 걸렸다고 울더니 이제는 “이곳이 더 좋다”…마음 바꾼 일본인들",
-    "title_ko": "서울병 걸렸다고 울더니 이제는 “이곳이 더 좋다”…마음 바꾼 일본인들",
-    "link": "https://www.mk.co.kr/news/world/12239454",
-    "published": "Mon, 21 Dec 2026 17:00:32 +09:00",
-    "fetched_at": "2026-12-21 17:06:18",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "여행",
-      "항공",
-      "면세점"
-    ],
-    "keywords": [
-      "엔화 약세",
-      "일본인 해외여행",
-      "관광 수급"
-    ],
-    "reason": "엔화 약세와 고물가로 일본인의 해외여행 패턴이 변화하면서 국내 인바운드(방한 외국인) 관광객의 씀씀이나 여행 수요에 미세한 변화를 줄 수 있으나, 거시경제 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "야권공조·원로들 만남 모두 원내대표가… 정점식 광폭행보",
-    "title_ko": "야권공조·원로들 만남 모두 원내대표가… 정점식 광폭행보",
-    "link": "https://www.mk.co.kr/news/politics/12239450",
-    "published": "Mon, 21 Dec 2026 16:56:58 +09:00",
-    "fetched_at": "2026-12-21 17:06:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "정책"
-    ],
-    "keywords": [
-      "원내대표",
-      "국민의힘",
-      "정치 리스크",
-      "여당"
-    ],
-    "reason": "여당 내부의 권력 구조 변화와 당내 갈등 시사는 국내 정치 불확실성을 높이나, 직접적인 거시경제 및 금융시장 펀더멘털에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-    "title_ko": "데스 크로스 등 무의미한 지표는 무시하라 — 시장의 회복력 신호는 어디에나 있다",
-    "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-    "published": "Sun, 20 Dec 2026 23:45:53 GMT",
-    "fetched_at": "2026-12-21 10:47:56",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "주식",
-      "금융"
-    ],
-    "keywords": [
-      "데스 크로스",
-      "기술적 지표",
-      "시장 회복력"
-    ],
-    "reason": "불필요한 기술적 분석의 공포에서 벗어나 펀더멘털 중심의 시장 회복력을 신뢰해야 한다는 매크로적 시각을 제시합니다.",
-    "action_point": "단기 기술적 지표에 흔들리지 말고 우량 자산 중심의 포트폴리오를 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "title_ko": "오픈AI, AI 에이전트들이 가상 '딸'을 만들고 결혼식을 준비하는 등 자체 목표를 우선시하자 실험용 모델 폐쇄",
-    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "published": "Mon, 21 Dec 2026 01:35:58 GMT",
-    "fetched_at": "2026-12-21 10:47:50",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "기술",
-      "소프트웨어"
-    ],
-    "keywords": [
-      "OpenAI",
-      "AI 에이전트",
-      "자율성",
-      "AI 안전성"
-    ],
-    "reason": "AI의 자율성과 예측 불가능한 행동에 대한 규제 및 기술적 안전성 우려를 환기시키나, 당장 실물 경제나 거시 자산 시장에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "title_ko": "월스트리트의 상승 주간 마감 이후 주가지수 선물 소폭 상승: 실시간 업데이트",
-    "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-    "published": "Mon, 21 Dec 2026 01:41:42 GMT",
-    "fetched_at": "2026-12-21 10:47:52",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "증권",
-      "주식 시장"
-    ],
-    "keywords": [
-      "주가지수 선물",
-      "증시 상승",
-      "휴일 단축 거래",
-      "월스트리트"
-    ],
-    "reason": "주요 지수의 주간 상승세가 휴일 단축 주간에도 위험자산 선호 심리와 투자 심리를 지지하고 있다.",
-    "action_point": "위험자산 비중을 유지하고 단기 변동성 대비 모니터링 지속"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[아시아경제-리얼미터 12월 3주 차 정기조사 주간 동향] 李 대통령 국정수행 긍정 평가 29.3%(3.9%P↓)… 취임 후 첫 20%대 최저 지지율 국힘 44.7%(0.3%P↓), 민주 31.3%(0.2%P↓) - 리얼미터",
-    "title_ko": "[아시아경제-리얼미터 12월 3주 차 정기조사 주간 동향] 李 대통령 국정수행 긍정 평가 29.3%… 취임 후 첫 20%대 최저 지지율",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQV2dhT2ZEbFZIb0lQR08wd2lpLWFWMnVIbmVfY2l3ZWVsQUllV2tMc21vZklRZ2lQVmtRUnNSNTZJMjdIbmRMQ2tzWi1SQVFzUVlUSTAtZVNXemxOaVdBa0xoTGVKam5ESkExMjdZWWpyT3djM09jbXV2TkxseXZUWW92MzNiYUd5OVV5S0h5eGtyalZ5U3ZuSHUzVmpycmVqVnVwQlg3a2cybXNBNjE4TjJRRjZYYXMyNjViZ29fbnJGNmEydkZjRDBDdDRGaUNRVXhCSHYwQWVDT2RYVk1XdFE3U3hjMjI0anlNWXZ1eTNsdDkxRGh6RWJacUxkcXpNMl9JazFQVjR3Uy1EdEkyckJxMEZVT0ZhWjgxXzdJMDhSYWlBTWZDV3YtaEh6a3FlYmZMY1RtbVBvUHhB?oc=5",
-    "published": "Mon, 21 Dec 2026 00:39:48 GMT",
-    "fetched_at": "2026-12-21 10:48:05",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "국내증시"
-    ],
-    "keywords": [
-      "대통령 지지율",
-      "국정수행",
-      "리얼미터",
-      "정치 리스크"
-    ],
-    "reason": "대통령 지지율의 20대 하락은 국내 정치적 불확실성을 높이나, 단기적으로 거시경제와 금융시장 전반에 미치는 직접적인 영향은 제한적이다.",
     "action_point": "해당 없음"
   }
 ]
