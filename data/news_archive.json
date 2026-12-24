@@ -2,6 +2,146 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "title_ko": "AI가 사이버 공격을 가속화하고 있다 — 전문가들은 2027년에 더 큰 피해를 경고",
+    "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "published": "Thu, 24 Dec 2026 06:00:02 GMT",
+    "fetched_at": "2026-12-25 01:56:00",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "사이버보안",
+      "소프트웨어",
+      "IT인프라"
+    ],
+    "keywords": [
+      "AI",
+      "사이버보안",
+      "해킹",
+      "IT보안예산"
+    ],
+    "reason": "AI 기술 발전으로 고도화된 사이버 공격이 증가함에 따라 기업 및 공공기관의 보안 리스크와 관련 비용이 급증할 것입니다.",
+    "action_point": "보안 관련 소프트웨어 및 인프라 기업에 대한 비중을 확대하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "레임덕 위기 트럼프, 4연임 여부 시진핑…최악은 피했다 - 경향신문",
+    "title_ko": "레임덕 위기 트럼프, 4연임 여부 시진핑…최악은 피했다",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSThURzVnREU5ZXRJekQxaS1Dc2xPR3JVRkk4bjdmckxuQVpBdzhLSEY3bjZGLUFQUXhRMlpkakE4Rm9ERHFNdWs1WmFiQTROaE1BbjhMTzAyd9IBX0FVX3lxTE1VS3czMGlveEtBSGIzXzljbTk2dHRnLWVrNHlvclJxTkluZDNwcE1ueVBLREZfYjFtZXlXeDFTRW5hUUhLa3psOTl4M2hENTNPbGgxNlk3Z1IwUDlrcTdF?oc=5",
+    "published": "Thu, 24 Dec 2026 12:13:00 GMT",
+    "fetched_at": "2026-12-25 01:56:12",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "국제정치",
+      "글로벌 매크로"
+    ],
+    "keywords": [
+      "트럼프",
+      "시진핑",
+      "레임덕",
+      "지정학 리스크"
+    ],
+    "reason": "미·중 정치 지도부의 불확실성이 일부 해소되며 글로벌 지정학적 긴장이 극단으로 치닫는 최악의 상황은 면함.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+    "title_ko": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+    "link": "https://www.mk.co.kr/news/stock/12242674",
+    "published": "Thu, 24 Dec 2026 22:59:47 +09:00",
+    "fetched_at": "2026-12-25 01:56:22",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "국내 증시",
+      "연기금/기관"
+    ],
+    "keywords": [
+      "국민연금",
+      "국내주식",
+      "허용범위",
+      "매도 압력 완화"
+    ],
+    "reason": "국민연금의 국내주식 이탈에 따른 기계적 대량 매도 압력이 해소되어 코스피 수급 부담이 완화됨.",
+    "action_point": "국내 주식 시장의 단기 수급 불안 완화를 반영해 포트폴리오를 유지하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "title_ko": "무기화된 AI로 인해 2027년 최고의 투자처는 사이버보안이 될 것이라고 초기 에어비앤비 투자자 릭 하이츠만이 밝혀",
+    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "published": "Thu, 24 Dec 2026 16:34:28 GMT",
+    "fetched_at": "2026-12-25 01:55:56",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "사이버보안",
+      "소프트웨어",
+      "인공지능"
+    ],
+    "keywords": [
+      "사이버보안",
+      "AI 공격",
+      "FirstMark Capital"
+    ],
+    "reason": "AI 기술 발전으로 사이버 위협이 급증함에 따라 관련 보안 섹터의 구조적 성장이 가속화될 전망이다.",
+    "action_point": "사이버보안 관련 기술주 및 ETF 비중 확대 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "석유 최고가, 2주 더 동결‥국제유가 보며 단계적 종료 수순 - MBC 뉴스",
+    "title_ko": "석유 최고가, 2주 더 동결‥국제유가 보며 단계적 종료 수순",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dTVJRlRHQXdncGdTY2MyeWNTbllHVllpckRCem9UTnZqS080RmIzRjlzNjluV0x5Qml3dmZOMWxQSmxKcEtWYkRTbmRwRnh6VmM3Q0ZYdDFmTUJYckJ3Wk1fWDd4QmJBUTFWRnNmZFdlLTlYTFHSAXZBVV95cUxNelZabU9XZ1F6R0FhamxKMUVhc0laNFoydFB6cWNHb1NFTG1xQUNZU1ZGbk9QcEw2czFOQkMwdjl6TUJrQ2lSeHBGSnQtemZGVDZjandjWExOeHR0aVktM2Fyc1JpR003a01QUnV2QUVCRGgxZk93?oc=5",
+    "published": "Thu, 24 Dec 2026 09:29:27 GMT",
+    "fetched_at": "2026-12-25 01:56:08",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정유",
+      "에너지",
+      "물류"
+    ],
+    "keywords": [
+      "국제유가",
+      "석유최고가",
+      "유류세동결",
+      "물가안정"
+    ],
+    "reason": "정유 가격 상한제 또는 관련 지원 조치가 국제유가 추이를 보며 단계적 종료 수순에 들어가, 에너지 및 물류 비용 관련 기업들의 비용 부담 변화가 예상됨.",
+    "action_point": "에너지 가격 변동에 따른 정유 및 운송 섹터 실적 영향 점검"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“사실상 간첩행위”…중국에 OLED 기술 넘긴 LG디스플레이 前직원 징역 8년",
+    "title_ko": "“사실상 간첩행위”…중국에 OLED 기술 넘긴 LG디스플레이 前직원 징역 8년",
+    "link": "https://www.mk.co.kr/news/society/12242672",
+    "published": "Thu, 24 Dec 2026 22:52:50 +09:00",
+    "fetched_at": "2026-12-25 01:56:28",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "디스플레이",
+      "IT 부품"
+    ],
+    "keywords": [
+      "OLED",
+      "기술 유출",
+      "LG디스플레이",
+      "중국 경쟁사"
+    ],
+    "reason": "핵심 기술 유출에 대한 사법부의 엄중한 처벌 의지를 재확인했으나, 개별 기업의 과거 범죄에 대한 항소심 판결로 전체 매크로 경제나 증시에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
     "title_ko": "KOSPI 호황에서 K팝 AI까지: 2026년 기술이 대한민국을 재편한 방식",
     "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -2690,148 +2830,6 @@
       "정치 리스크"
     ],
     "reason": "대통령 지지율의 20대 하락은 국내 정치적 불확실성을 높이나, 단기적으로 거시경제와 금융시장 전반에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 이 대통령 지지율, 29.3%로 떨어져...\"민생 경제 불안\" [리얼미터] - 이코노미스트",
-    "title_ko": "[속보] 대통령 지지율, 29.3%로 하락... \"민생 경제 불안\" [리얼미터]",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qT0VjUjdXTHUxQ2lqZnppWDFxdTd5M2JJaDU1X0xNazE5cUZoYk1CbzVnOXFVVnhNZWtyUVBaMmlvZHBWcGQwYzhFbnBaVzZEbEJRYmo4Y2RLcWNkNGpxc0FB?oc=5",
-    "published": "Mon, 21 Dec 2026 00:29:00 GMT",
-    "fetched_at": "2026-12-21 10:48:14",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "내수주",
-      "금융주",
-      "건설주"
-    ],
-    "keywords": [
-      "대통령 지지율",
-      "리얼미터",
-      "민생 경제",
-      "정책 불확실성"
-    ],
-    "reason": "대통령 지지율 하락은 정책 동력 약화로 이어져 내수 부양책 및 규제 완화 속도에 차질을 빚을 수 있으며, 국내 증시 전반의 투자 심리 위축 요인으로 작용합니다.",
-    "action_point": "국내 정책 수혜주 및 내수 민감주의 비중을 축소하고 방어적 포트폴리오를 유지하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“AI에 1000달러 맡겨 주식 투자했더니”…원금 3분의 1 날렸다",
-    "title_ko": "AI에 1000달러 맡겨 주식 투자했더니…원금 3분의 1 날렸다",
-    "link": "https://www.mk.co.kr/news/world/12239057",
-    "published": "Mon, 21 Dec 2026 10:38:39 +09:00",
-    "fetched_at": "2026-12-21 10:48:21",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "AI/소프트웨어",
-      "금융투자"
-    ],
-    "keywords": [
-      "AI 투자",
-      "인덱스펀드",
-      "월스트리트저널",
-      "알고리즘 매매"
-    ],
-    "reason": "AI 기반 공격적 투자 에이전트들의 실전 수익률이 인덱스펀드 대비 저조한 것으로 나타나며, 맹목적인 AI 알고리즘 투자에 대한 시장의 과도한 기대감이 조정받을 가능성을 시사합니다.",
-    "action_point": "개별 AI 알고리즘 매매에 대한 의존도를 낮추고 지수 추종 인덱스 중심의 분산 투자를 유지하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“돈 벌려고 친딸까지”…전쟁에 성착취 내몰린 우크라 아이들",
-    "title_ko": "전쟁 장기화 속 우크라이나 아동 성착취 급증",
-    "link": "https://www.mk.co.kr/news/world/12239044",
-    "published": "Mon, 21 Dec 2026 10:29:31 +09:00",
-    "fetched_at": "2026-12-21 10:48:23",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "사회",
-      "지정학"
-    ],
-    "keywords": [
-      "우크라이나 전쟁",
-      "아동 성착취",
-      "빈곤",
-      "지정학적 리스크"
-    ],
-    "reason": "러시아·우크라이나 전쟁의 장기화가 인도주의적 위기를 심화시키며 글로벌 지정학적 불확실성을 높이는 요인으로 작용함.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\" - 연합뉴스",
-    "title_ko": "中사회과학원 부원장 '내년 경제성장률 4.5∼4.6% 전망'",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11eU9KSWVLUDBxNGRkeUNjSjU1VDF4SWRmX292UkVhbTBTTHR2bDZOYUpXYXBka0FIeThQQmhVeHlPZE9QVlFMMERiUy1VUTc5RlJDT2NpbDlpUVHSAWBBVV95cUxOQXIzdGZ3dnlqQzc2ZUwxb0pVRU9Ed193TkRMblNSUGRXQXhobDZsbDBxR1JHb0ZYOW5vSlhBdU4xdmRjVk1CM0VaaEZOWUYzazJVZTJVZEVmMWI4bEtMcVE?oc=5",
-    "published": "Sun, 20 Dec 2026 12:11:16 GMT",
-    "fetched_at": "2026-12-21 07:57:53",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "중국 관련주",
-      "철강",
-      "화학",
-      "기계",
-      "부동산"
-    ],
-    "keywords": [
-      "중국 경제성장률",
-      "사회과학원",
-      "경기 둔화"
-    ],
-    "reason": "중국 국책 연구기관이 내년 성장률 4%대 중반 전망을 내놓으며 중국 경기 둔화 우려가 고착화됨에 따라, 대중국 수출 비중이 높은 국내 경기민감주와 원자재 수요에 부정적 영향을 미칩니다.",
-    "action_point": "중국 경기 민감 섹터(철강, 화학, 기계)의 비중을 축소하고 방어적 포트폴리오로 재편하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[국제 경제 흐름 읽기] 英 국고 26억파운드 vs 삼성물산 참여 SGE 민간 14기⋯소형원전 '자금 조달' 3국 3색 - 포커스온경제",
-    "title_ko": "[국제 경제 흐름 읽기] 英 국고 26억파운드 vs 삼성물산 참여 SGE 민간 14기⋯소형원전 '자금 조달' 3국 3색",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUVZBQnhPOExfQ1pSMkdiZWUzYV9wNGRXTlJYTzdaTktzUko5OUdrTkJkS1dFNzN1SU5kQnNjM0pWVXNVdTBpS0tXc3lKT25tMDVuaEFWRkdhTzdjeEJ3?oc=5",
-    "published": "Sun, 20 Dec 2026 20:14:52 GMT",
-    "fetched_at": "2026-12-21 07:58:09",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "원자력",
-      "건설/플랜트",
-      "에너지"
-    ],
-    "keywords": [
-      "소형원전",
-      "SMR",
-      "삼성물산",
-      "자금 조달"
-    ],
-    "reason": "영국 및 글로벌 소형모듈원자로(SMR) 시장에서 국가 재정과 민간 자본 투자가 확대되며 관련 기업들의 수주 모멘텀이 강화되고 있습니다.",
-    "action_point": "원전 및 SMR 관련 기자재 및 건설 섹터 비중 유지 및 수혜주 선별 매수."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SpaceX aborts Starship test flight due to fuel leak",
-    "title_ko": "스페이스X, 연료 누출로 스타십 시험 비행 중단",
-    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "published": "Sun, 20 Dec 2026 22:39:30 GMT",
-    "fetched_at": "2026-12-21 07:57:40",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "우주항공",
-      "방위산업"
-    ],
-    "keywords": [
-      "스페이스X",
-      "스타십",
-      "우주항공",
-      "연료누출"
-    ],
-    "reason": "민간 우주항공 섹터의 단기 이벤트성 지연으로, 글로벌 거시경제나 금융시장 전체에 미치는 영향은 제한적이다.",
     "action_point": "해당 없음"
   }
 ]
