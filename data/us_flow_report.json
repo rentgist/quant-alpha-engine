@@ -1,43 +1,43 @@
 {
-  "generated_at_kst": "2026-12-24 06:45:06",
+  "generated_at_kst": "2026-12-24 11:04:26",
   "market_as_of": "2026-12-23",
   "method": "daily_return_pct_x_volume_ratio_20d",
   "is_actual_fund_flow": false,
   "records": [
     {
-      "ticker": "RSP",
-      "name": "S&P 500 Equal Weight",
-      "pct": 0.5912772066476576,
-      "vol_ratio": 0.6222469142914431,
-      "flow_proxy": 0.36792041732736885
-    },
-    {
       "ticker": "SPY",
       "name": "S&P 500",
-      "pct": 0.40466206207849964,
-      "vol_ratio": 0.5833935471540102,
-      "flow_proxy": 0.23607723579463216
+      "pct": NaN,
+      "vol_ratio": 0.6193836760914312,
+      "flow_proxy": NaN
     },
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
-      "pct": -0.10766832538304177,
-      "vol_ratio": 0.6046720603444641,
-      "flow_proxy": -0.06510402814320203
+      "pct": NaN,
+      "vol_ratio": 0.6340469770291872,
+      "flow_proxy": NaN
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
-      "pct": -0.3064416964165253,
-      "vol_ratio": 0.6100194144185367,
-      "flow_proxy": -0.18693538420143174
+      "pct": NaN,
+      "vol_ratio": 0.644753305102361,
+      "flow_proxy": NaN
+    },
+    {
+      "ticker": "RSP",
+      "name": "S&P 500 Equal Weight",
+      "pct": NaN,
+      "vol_ratio": 0.6374321063171957,
+      "flow_proxy": NaN
     },
     {
       "ticker": "SOXX",
       "name": "Semiconductor",
-      "pct": -2.9758671790304194,
-      "vol_ratio": 0.4730576868002179,
-      "flow_proxy": -1.4077568439368202
+      "pct": NaN,
+      "vol_ratio": 0.4858999201108704,
+      "flow_proxy": NaN
     }
   ]
 }
