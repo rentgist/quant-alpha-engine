@@ -1,5 +1,75 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+    "title_ko": "중국 증시, 미국의 강화된 반도체 규제 여파로 2개월래 최악의 주간 하락세 기록",
+    "link": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+    "published": "Fri, 25 Dec 2026 05:23:17 GMT",
+    "fetched_at": "2026-12-25 17:40:23",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "기술주",
+      "중국 증시"
+    ],
+    "keywords": [
+      "미중 갈등",
+      "반도체 규제",
+      "리스크 회피",
+      "중국 증시"
+    ],
+    "reason": "미국의 대중국 반도체 규제 강화 우려가 투자 심리를 위축시키며 중국 증시의 하방 압력을 높이고 글로벌 기술주 전반에 부정적 영향을 미치고 있습니다.",
+    "action_point": "중국 관련 기술주 및 반도체 섹터의 비중을 축소하고 리스크 관리를 강화하십시오."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "title_ko": "구리 가격 하락에도 2050년까지 3,320억 달러 규모의 광산 투자 부족 직면",
+    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+    "fetched_at": "2026-12-25 17:40:25",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "원자재",
+      "광업",
+      "산업재"
+    ],
+    "keywords": [
+      "구리",
+      "공급 부족",
+      "원자재 투자",
+      "광산"
+    ],
+    "reason": "단기적인 가격 하락에도 불구하고 장기적인 구조적 공급 부족이 예상되어 향후 원자재 시장의 가격 상방 압력으로 작용할 것임.",
+    "action_point": "구리 및 원자재 관련 장기 인프라 펀드 분할 매수 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+    "title_ko": "이스라엘 총리 아이젠코트, 미 민주당 지도부 제프리스·슈머와 통화해 관계 재설정 도모",
+    "link": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+    "published": "Fri, 25 Dec 2026 05:49:54 GMT",
+    "fetched_at": "2026-12-25 17:40:29",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "지정학"
+    ],
+    "keywords": [
+      "이스라엘",
+      "미국 민주당",
+      "외교 관계"
+    ],
+    "reason": "이스라엘 새 총리와 미국 민주당 지도부 간의 관계 개선 시도는 중동 지정학적 불확실성을 완화할 수 있으나, 단기적으로 금융 시장에 미치는 영향은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명? - 에너지경제신문",
@@ -2752,78 +2822,6 @@
       "탄핵 규탄"
     ],
     "reason": "정치적 갈등 심화 및 사회적 혼란을 시사하나, 거시경제 지표나 직접적인 금융 시장에 미치는 영향은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "충남 경제자유구역 지정안 원안 의결…천안·아산·서산·당진 8.36㎢ - 에너지경제신문",
-    "title_ko": "충남 경제자유구역 지정안 원안 의결…천안·아산·서산·당진 8.36㎢",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsa3g5aFViRnhEUXV0cXdJRENYS1B4WWY5UjlpdnppRHNqOWVwODUteTlnd0NzaHdyX2FQOXEwNmlEZjVUVVlpTkFBMzZTWGFUMnllOTFOVnN4cVE?oc=5",
-    "published": "Mon, 21 Dec 2026 14:09:15 GMT",
-    "fetched_at": "2026-12-22 03:24:30",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "건설",
-      "지역 인프라"
-    ],
-    "keywords": [
-      "충남 경제자유구역",
-      "천안",
-      "아산",
-      "서산",
-      "당진",
-      "부동산 개발"
-    ],
-    "reason": "충남 주요 거점 지역의 경제자유구역 원안 의결로 해당 지역 내 산업 용지 개발 및 인프라 투자가 활성화되며 관련 부동산 및 건설 섹터에 긍정적 영향을 미침.",
-    "action_point": "천안·아산·서산·당진 지역의 산업용 및 물류용 부동산 개발 수혜주 선별 접근"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "[속보] 이 대통령, 김규하 합참의장 임명안 재가",
-    "title_ko": "이 대통령, 김규하 합참의장 임명안 재가",
-    "link": "https://www.mk.co.kr/news/politics/12239774",
-    "published": "Mon, 21 Dec 2026 22:23:53 +09:00",
-    "fetched_at": "2026-12-22 03:24:47",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방산",
-      "정부정책"
-    ],
-    "keywords": [
-      "합참의장",
-      "국방부",
-      "대장급 인사"
-    ],
-    "reason": "군 수뇌부 공백 해소로 안보 리스크가 안정화되었으나, 이는 통상적인 행정 절차로 금융 시장에 미치는 직접적인 거시경제적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
-    "title_ko": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
-    "link": "https://www.mk.co.kr/news/stock/12239753",
-    "published": "Mon, 21 Dec 2026 21:57:54 +09:00",
-    "fetched_at": "2026-12-22 03:25:05",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "증권",
-      "금융",
-      "ETF"
-    ],
-    "keywords": [
-      "소규모 ETF",
-      "상장폐지",
-      "레버리지",
-      "금융당국"
-    ],
-    "reason": "소규모 레버리지 ETF의 상장폐지 절차 간소화 논의는 시장의 구조조정 요인이지만, 거시경제나 전체 자산시장에 미치는 영향은 제한적이다.",
     "action_point": "해당 없음"
   }
 ]
