@@ -1,5 +1,149 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+    "title_ko": "핀란드, 이번 주 초 격추한 비행물체는 러시아 순항미사일일 가능성이 높다고 밝혀",
+    "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+    "published": "Fri, 25 Dec 2026 16:38:12 GMT",
+    "fetched_at": "2026-12-26 06:45:38",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학적 리스크 관련 자산"
+    ],
+    "keywords": [
+      "핀란드",
+      "러시아",
+      "순항미사일",
+      "지정학적 리스크"
+    ],
+    "reason": "나토(NATO) 회원국 영공 내로 러시아 미사일이 진입해 격추된 사건으로, 유럽 내 지정학적 긴장감이 고조되며 안전자산 선호 심리가 강화될 것입니다.",
+    "action_point": "유럽 지정학적 리스크 확대에 대비해 방산주 비중을 점검하고 안전자산 비중을 확대하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 - Chosunbiz",
+    "title_ko": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
+    "published": "Fri, 25 Dec 2026 21:00:00 GMT",
+    "fetched_at": "2026-12-26 06:45:50",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "채권",
+      "금융"
+    ],
+    "keywords": [
+      "반도체",
+      "물가",
+      "금리",
+      "글로벌 경제"
+    ],
+    "reason": "반도체 가격 상승 및 수요 확대로 인해 전반적인 물가 압력이 가중되면서, 주요국 중앙은행의 금리 인하 기대감이 약화되고 글로벌 금리 변동성이 확대될 수 있음.",
+    "action_point": "고금리 장기화 가능성에 대비해 채권 듀레이션을 축소하고 성장주 비중을 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+    "title_ko": "어디서 코스닥 투자했다 말도 못해… 올해 코스피 24%, 코스닥 -20%",
+    "link": "https://www.mk.co.kr/news/stock/12243088",
+    "published": "Sat, 26 Dec 2026 06:35:09 +09:00",
+    "fetched_at": "2026-12-26 06:46:04",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "코스닥",
+      "중소형주",
+      "벤처캐피탈"
+    ],
+    "keywords": [
+      "코스닥 부진",
+      "자금조달 위축",
+      "연기금 순매수 감소",
+      "부실기업 퇴출 지연"
+    ],
+    "reason": "코스닥 시장의 구조적 침체와 자금 조달 기능 저하로 인해 중소형 성장주의 투자 매력이 급감하고 시장 양극화가 심화되고 있습니다.",
+    "action_point": "코스닥 중소형주 비중을 축소하고 실적이 검증된 코스피 우량주 위주로 포트폴리오를 재편하십시오."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
+    "title_ko": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
+    "link": "https://www.mk.co.kr/news/economy/12243086",
+    "published": "Sat, 26 Dec 2026 06:23:47 +09:00",
+    "fetched_at": "2026-12-26 06:46:11",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "미국 빅테크",
+      "가상자산",
+      "중국 관련주"
+    ],
+    "keywords": [
+      "누리엘 루비니",
+      "빅테크",
+      "기준금리",
+      "중국 경제",
+      "비트코인"
+    ],
+    "reason": "미국 빅테크의 이익 창출력과 연준의 고금리 장기화 가능성이 미국 자산으로의 쏠림 현상을 심화시키는 반면, 중국 경제는 과잉 생산과 잠재성장률 하락 압력에 직면함.",
+    "action_point": "미국 빅테크 중심의 포트폴리오 유지를 검토하고 중국 관련 자산 비중은 보수적으로 접근하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요 - 경향신문",
+    "title_ko": "[경제뭔데] 산타는 코스닥 시장에 선물을 두고 갔을까요",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE3WVpsT1BOOW1GR3k0eXJOR0RER1NEQWdtUnNTMVVHOTk2dVB2OWtzTXVxdFFmc3J3cXZ0UE1nUmt1bUFXUkV4eUI1WG9ZUWhwZmEwanBJ?oc=5",
+    "published": "Fri, 25 Dec 2026 21:00:00 GMT",
+    "fetched_at": "2026-12-26 06:45:55",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "국내증시",
+      "코스닥"
+    ],
+    "keywords": [
+      "산타랠리",
+      "코스닥",
+      "연말증시"
+    ],
+    "reason": "연말 코스닥 시장의 계절성 효과(산타랠리) 여부를 점검하는 내용으로, 실질적인 매크로 충격보다는 심리적 요인에 국한된 가십성 기사임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "운전석 돌리면 거실, 온돌까지 깔았다…2억4000만원 국산차의 승부수",
+    "title_ko": "운전석 돌리면 거실, 온돌까지 깔았다…2억4000만원 국산차의 승부수",
+    "link": "https://www.mk.co.kr/news/business/12243087",
+    "published": "Sat, 26 Dec 2026 06:34:17 +09:00",
+    "fetched_at": "2026-12-26 06:46:08",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "전기차",
+      "이차전지"
+    ],
+    "keywords": [
+      "제네시스",
+      "GV90",
+      "네오룬",
+      "전기차 실내공간",
+      "프리미엄 차량"
+    ],
+    "reason": "전기차 플랫폼 특성을 활용한 프리미엄 실내 공간 혁신은 고부가가치 차량의 마진 개선 및 브랜드 프리미엄 강화를 견인합니다.",
+    "action_point": "프리미엄 전장 부품 및 자율주행·실내 인테리어 관련 수혜주 선별 매수"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
@@ -2684,143 +2828,5 @@
     ],
     "reason": "정부의 AI 활용 ESS 구축지원 사업 확대로 인해 관련 신재생에너지 및 스마트그리드 관련 기업들의 수주 증가와 실적 개선이 기대됨.",
     "action_point": "스마트그리드 및 ESS 관련주 수혜 여부 모니터링 및 선별적 접근"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 美하원, 반도체 수출통제 법안 만장일치 가결…트럼프에 송부 - 중앙일보",
-    "title_ko": "[속보] 美하원, 반도체 수출통제 법안 만장일치 가결…트럼프에 송부",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSGxhMTFiUFh0Mk1aVnBuWmRvS2JUY3BpTDJJU0tDZlhGVnEtN0xueURacjBtR0ZUaVVFMjM4a0xhSWZCTGowQVdxODRQVXVJS3drM1R3?oc=5",
-    "published": "Mon, 21 Dec 2026 21:46:09 GMT",
-    "fetched_at": "2026-12-22 10:06:51",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "반도체",
-      "IT/기술"
-    ],
-    "keywords": [
-      "반도체 수출통제",
-      "미국 하원",
-      "트럼프",
-      "무역전쟁"
-    ],
-    "reason": "미국의 대중국 반도체 규제가 더욱 제도화 및 강화되면서 글로벌 반도체 공급망 불확실성이 증대되고 국내 반도체 관련주의 투자 심리에 부정적 영향을 미칩니다.",
-    "action_point": "국내 반도체 섹터 및 대중국 익스포저가 높은 관련주의 단기 변동성 확대에 대비해 비중 조정을 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "title_ko": "미 하원, 엔비디아 스캔들 여파 속 대중국 AI 수출 통제 법안 통과시켜 트럼프에게 송부",
-    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "published": "Mon, 21 Dec 2026 22:08:11 GMT",
-    "fetched_at": "2026-12-22 10:06:24",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술",
-      "지정학"
-    ],
-    "keywords": [
-      "AI 수출 통제",
-      "엔비디아",
-      "중국",
-      "미국 하원"
-    ],
-    "reason": "미국의 대중국 AI 반도체 수출 규제가 더욱 제도화되고 강화되면서 글로벌 반도체 공급망 및 관련 빅테크 기업들의 불확실성이 증대됨.",
-    "action_point": "중국 매출 비중이 높은 반도체 장비 및 설계 기업의 비중을 축소하고 공급망 다변화 수혜주를 선별할 것"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia customer Megaspeed could face further action in Singapore",
-    "title_ko": "엔비디아 고객사 메가스피드, 싱가포르서 추가 제재 직면 가능성",
-    "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    "published": "Mon, 21 Dec 2026 03:38:01 GMT",
-    "fetched_at": "2026-12-22 10:06:42",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "엔비디아",
-      "메가스피드",
-      "수출 통제",
-      "반도체 우회 수출"
-    ],
-    "reason": "미국의 대중국 반도체 우회 수출 단속이 인도네시아를 넘어 싱가포르 등 아시아 전역으로 확산되면서 글로벌 반도체 공급망의 불확실성이 커지고 있음.",
-    "action_point": "글로벌 반도체 공급망 및 우회 수출 관련 규제 리스크에 노출된 관련주 비중 축소 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "title_ko": "크리스마스 트리 지표가 시사하는 신중한 소비자 지출",
-    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "published": "Mon, 21 Dec 2026 21:47:30 GMT",
-    "fetched_at": "2026-12-22 10:06:17",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "유통",
-      "소비재",
-      "리테일"
-    ],
-    "keywords": [
-      "크리스마스 트리",
-      "소비자 지출",
-      "연말 쇼핑"
-    ],
-    "reason": "연말 성수기 소비가 신중해진 양상을 보이며 경기 둔화 우려 및 소매업체 실적 부진 압력으로 작용.",
-    "action_point": "경기 소비재 섹터 비중 축소 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SpaceX launches Starship in bid for first full rocket recovery",
-    "title_ko": "스페이스X, 최초의 로켓 완전 회수를 목표로 스타십 발사",
-    "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
-    "published": "Mon, 21 Dec 2026 22:25:09 GMT",
-    "fetched_at": "2026-12-22 10:06:32",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "우주항공",
-      "방위산업"
-    ],
-    "keywords": [
-      "스페이스X",
-      "스타십",
-      "로켓 회수",
-      "우주 탐사"
-    ],
-    "reason": "민간 우주 탐사 및 재사용 발사체 기술의 진전을 보여주는 이벤트이나, 단기적으로 거시경제나 글로벌 증시에 미치는 직접적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-    "title_ko": "화요일 주요 주식 뉴스: 다음 거래장에서 시장을 움직일 요인",
-    "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-    "published": "Mon, 21 Dec 2026 23:33:10 GMT",
-    "fetched_at": "2026-12-22 10:06:45",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "기술주",
-      "대형주"
-    ],
-    "keywords": [
-      "S&P 500",
-      "기술주 랠리",
-      "증시 동향"
-    ],
-    "reason": "기술주 섹터의 강세로 S&P 500이 4거래일 연속 상승하며 투자 심리가 개선되었습니다.",
-    "action_point": "미국 기술주 중심의 성장주 포트폴리오 비중을 유지하라."
   }
 ]
