@@ -1,5 +1,168 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
+    "title_ko": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
+    "published": "Fri, 25 Dec 2026 11:20:00 GMT",
+    "fetched_at": "2026-12-26 01:06:42",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "중국 관련주",
+      "경기민감주",
+      "원자재"
+    ],
+    "keywords": [
+      "인민일보",
+      "중국 경제",
+      "성장세",
+      "경제 비관론"
+    ],
+    "reason": "중국 당국이 경기 침체 우려를 공식 반박하며 시장 심리 방어에 나섰으나, 실질적인 경기 부양책이나 펀더멘털 개선 증거가 부족해 제한적 영향에 그칠 것임.",
+    "action_point": "중국 경기 민감주 및 관련 펀드 추가 매수 자제 및 관망 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다 - 전자신문",
+    "title_ko": "미 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mSWZGeUNfekNXNkg1RUVfdGc3dzVVN0s4OGttbC10MXR4Tm5HYzctbXpPTGlEY1ViQV9mZUNVS2dtSW5GTHlwZ2twTmFxUQ?oc=5",
+    "published": "Fri, 25 Dec 2026 04:40:51 GMT",
+    "fetched_at": "2026-12-26 01:07:01",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "사이버보안",
+      "방위산업"
+    ],
+    "keywords": [
+      "사이버작전",
+      "민간협력",
+      "미국방부"
+    ],
+    "reason": "미국의 공세적 사이버 작전 확대와 민간 참여 증가는 관련 보안 및 방산 기업의 수주 증가와 실적 개선으로 이어질 가능성이 높습니다.",
+    "action_point": "국내외 사이버보안 및 방산 관련주 수혜 여부 점검 및 비중 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
+    "title_ko": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
+    "link": "https://www.mk.co.kr/news/economy/12243070",
+    "published": "Fri, 25 Dec 2026 21:14:16 +09:00",
+    "fetched_at": "2026-12-26 01:07:25",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "고용",
+      "내수",
+      "정부정책"
+    ],
+    "keywords": [
+      "청년실업",
+      "일자리 감소",
+      "내수 침착",
+      "정규직"
+    ],
+    "reason": "청년층 중심의 양질의 민간 일자리 급감과 고용시장 경색은 가계소득 위축으로 이어져 내수 경기 회복을 둔화시키는 요인으로 작용합니다.",
+    "action_point": "내수 소비재 및 경기 민감 섹터의 비중을 축소하고 방어주 위주로 포트폴리오를 재편하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
+    "title_ko": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
+    "link": "https://www.mk.co.kr/news/it/12243067",
+    "published": "Fri, 25 Dec 2026 20:32:06 +09:00",
+    "fetched_at": "2026-12-26 01:07:38",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "클라우드",
+      "IT보안",
+      "소프트웨어"
+    ],
+    "keywords": [
+      "네이버클라우드",
+      "해킹",
+      "개인정보유출",
+      "공공클라우드"
+    ],
+    "reason": "클라우드 서비스 보안 취약점 노출로 인해 관련 IT 기업들의 신뢰도 하락 및 보안 규제 강화가 예상됨.",
+    "action_point": "클라우드 및 보안 관련주 리스크 관리 및 보안 솔루션 기업 수혜 여부 모니터링"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "title_ko": "AI가 사이버 공격을 가속화하고 있다. 익숙한 공격 수법들이 반복된다",
+    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "published": "Fri, 25 Dec 2026 12:00:01 GMT",
+    "fetched_at": "2026-12-26 01:06:33",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "사이버보안",
+      "소프트웨어",
+      "정보기술"
+    ],
+    "keywords": [
+      "인공지능",
+      "사이버보안",
+      "해킹",
+      "IT보안"
+    ],
+    "reason": "AI 기술의 발전이 사이버 공격을 고도화하고 있으나, 전통적인 침입 수법이 병행되어 관련 보안 솔루션 수요가 구조적으로 증가할 전망이다.",
+    "action_point": "사이버보안 및 엔터프라이즈 소프트웨어 섹터의 실적 수혜주 선별 매수 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "산타 온 가자 성당 옆에서 '쾅'‥\"마지막 전쟁 속 성탄이길\" - MBC 뉴스",
+    "title_ko": "산타 온 가자 성당 옆에서 '쾅'‥\"마지막 전쟁 속 성탄이길\"",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRTdfUW1FWnZaOHhRTWlycExlOHRtNll0S2Jxdi1UdGptNDV6SWxJMGdyU3Z4elRiWldCZUtvMV9hbC1aaV9xS2FQNEg0NXVYa29hZ2RDaDJubjJBVVlEQXFDRFNNQXdmQUhyVXdyb2Y1R1hKckF4NVlR0gF6QVVfeXFMTi1iYlBSQ0JkQkJMNktkTG1QS2FsS2paWUVwSU1kNUR6U2tjcVdZWHlNUXdfcC11V1d5OWc5ZzNoaW5VeGdzRGlJYUF3a1Mwc3RWM3FDeFNZZWY5Nl9DcUV2OHBkRUdBYk4zRk9NMFlCbVh6bFpRXzFnUUE?oc=5",
+    "published": "Fri, 25 Dec 2026 11:09:59 GMT",
+    "fetched_at": "2026-12-26 01:06:52",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방산",
+      "에너지"
+    ],
+    "keywords": [
+      "가자지구",
+      "중동전쟁",
+      "지정학적 리스크"
+    ],
+    "reason": "중동 지역의 지정학적 긴장이 지속되고 있으나, 글로벌 금융시장에 직접적인 추가 충격을 주기보다는 인도주의적 측면의 국지적 이슈로 작용하고 있음.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”",
+    "title_ko": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”",
+    "link": "https://www.mk.co.kr/news/business/12243069",
+    "published": "Fri, 25 Dec 2026 21:12:27 +09:00",
+    "fetched_at": "2026-12-26 01:07:32",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "정유",
+      "에너지"
+    ],
+    "keywords": [
+      "석유최고가격제",
+      "정유업계",
+      "손실보전",
+      "배임논란"
+    ],
+    "reason": "정부가 석유 최고가격제에 따른 정유업계의 손실 보전액을 실제 손해액의 절반에도 못 미치는 수준으로 확정하면서, 정유사의 수익성 악화 및 정책 불확실성이 확대됨.",
+    "action_point": "정유 섹터 비중 축소 검토"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
@@ -2659,169 +2822,5 @@
     ],
     "reason": "기술주 섹터의 강세로 S&P 500이 4거래일 연속 상승하며 투자 심리가 개선되었습니다.",
     "action_point": "미국 기술주 중심의 성장주 포트폴리오 비중을 유지하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-    "title_ko": "미 상원, 첨단 AI 반도체 수출 통제 강화 법안 만장일치 통과… AI 트레이드 집중 조명",
-    "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-    "published": "Mon, 21 Dec 2026 12:28:47 GMT",
-    "fetched_at": "2026-12-22 03:24:16",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "반도체",
-      "기술주",
-      "방산/지정학"
-    ],
-    "keywords": [
-      "AI칩",
-      "수출 통제",
-      "미 상원",
-      "엔비디아",
-      "반도체 규제"
-    ],
-    "reason": "미 상원의 첨단 AI 반도체 수출 통제 강화 법안 통과로 글로벌 반도체 공급망 재편 및 관련 기술주의 타격이 불가피하며, 지정학적 리스크가 심화됨.",
-    "action_point": "미국 대중국 반도체 규제 수혜 및 피해 종목을 선별하여 반도체 섹터 포트폴리오를 재조정하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과",
-    "title_ko": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과",
-    "link": "https://www.mk.co.kr/news/world/12239743",
-    "published": "Mon, 21 Dec 2026 21:36:41 +09:00",
-    "fetched_at": "2026-12-22 03:25:08",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "장비/소재"
-    ],
-    "keywords": [
-      "반도체 수출통제법",
-      "매치법",
-      "중국",
-      "삼성전자",
-      "SK하이닉스"
-    ],
-    "reason": "미국의 대중국 반도체 수출통제 강화로 중국 경쟁사(CXMT 등)의 증산에 제동이 걸려 단기적으로 국내 대형 반도체사에 반사이익이 예상되나, 중국향 매출 비중이 높은 국내 소부장 기업은 타격이 불가피하다.",
-    "action_point": "중국 매출 비중이 높은 국내 반도체 소부장 기업의 비중을 축소하고 대형주 위주로 포트폴리오를 재편하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    "title_ko": "오픈에이아이, 첨단 모델과 기능을 선별된 기업에 제공하는 '보이저' 출시",
-    "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-    "published": "Mon, 21 Dec 2026 14:37:49 GMT",
-    "fetched_at": "2026-12-22 03:24:11",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "소프트웨어",
-      "인공지능",
-      "빅테크"
-    ],
-    "keywords": [
-      "OpenAI",
-      "Voyager",
-      "GPT-Ada",
-      "AI 모델"
-    ],
-    "reason": "오픈에이아이의 신규 기업용 AI 모델과 플랫폼 출시는 관련 기술 생태계의 확장과 빅테크 기업들의 인공지능 상용화 속도를 가속화할 것입니다.",
-    "action_point": "인공지능 및 빅테크 섹터 내 수혜 기업 선별 투자 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-    "title_ko": "마이크로소프트 CEO, AI가 사이버 공격 방어 기업에 '영구적 세금' 부과할 수 있다고 경고",
-    "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-    "published": "Mon, 21 Dec 2026 15:16:25 GMT",
-    "fetched_at": "2026-12-22 03:24:13",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "사이버보안",
-      "소프트웨어",
-      "IT서비스"
-    ],
-    "keywords": [
-      "마이크로소프트",
-      "인공지능",
-      "사이버보안",
-      "보안비용"
-    ],
-    "reason": "AI 기술 발전으로 사이버 공격이 고도화되면서 기업들의 보안 관련 고정 비용 지출이 구조적으로 증가할 것임을 시사함.",
-    "action_point": "글로벌 사이버보안 섹터의 구조적 성장 수혜주 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "title_ko": "캐피털 원, 카스닷컴을 약 9억 9,300만 달러에 인수",
-    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "published": "Mon, 21 Dec 2026 16:36:03 GMT",
-    "fetched_at": "2026-12-22 03:23:59",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "자동차",
-      "핀테크"
-    ],
-    "keywords": [
-      "Capital One",
-      "Cars.com",
-      "M&A",
-      "자동차 금융"
-    ],
-    "reason": "캐피털 원의 이번 인수는 자동차 금융 포트폴리오 다각화에는 긍정적이나, 거시경제 전반에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "트럼프, 레임덕 위기에 또…\"선거 조작돼\" - 연합뉴스TV",
-    "title_ko": "트럼프, 레임덕 위기에 또…\"선거 조작돼\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83OEV4b3hWdF9BMWFNOWVTRTFUT2Z2QlNGcEF3Q29hck04RFAzVFJYclVMd3ZtNzZhV0hqN1Roa2xnNWtQZ3ZoYzBaWFdTRGplclpSc2lKWHRNekRDanhyRXZKdnU5aUk?oc=5",
-    "published": "Mon, 21 Dec 2026 14:25:00 GMT",
-    "fetched_at": "2026-12-22 03:24:22",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "국제외교"
-    ],
-    "keywords": [
-      "트럼프",
-      "미국 대선",
-      "레임덕"
-    ],
-    "reason": "미국 정치적 불확실성을 높일 수 있는 발언이나, 현재 시장의 주요 거시경제 방향성을 직접적으로 바꾸기에는 영향력이 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]‘이 대통령 모교’ 중앙대 13년만에 학생총회…2458명 채워 ‘탄핵 규탄’ 상정 - 경향신문",
-    "title_ko": "[속보] ‘이 대통령 모교’ 중앙대 13년 만에 학생총회… 2458명 채워 ‘탄핵 규탄’ 상정",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONTN5Wng4QWlieFZjZzllRDJYbklxYi1GNGZUekdYLWpEN2VtVG5RVkxNTG9tZFVPV2E2YUlMSEdRdnJLcWhBVENnYzFzay0zNm1aVi13WkJJd9IBX0FVX3lxTFB6LTBZM2ExbXpIcmZWNDB2X0pldENDV0tXUzB3MTlYbnpnb2gycVQyRDBQSUNrN2dFdEhxdVFMLXhhM2Q0QllMcUdRU2JNeUpPVlE1N3BTdGdhalBHUlFF?oc=5",
-    "published": "Mon, 21 Dec 2026 12:10:00 GMT",
-    "fetched_at": "2026-12-22 03:24:26",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치/사회"
-    ],
-    "keywords": [
-      "중앙대",
-      "학생총회",
-      "탄핵 규탄"
-    ],
-    "reason": "정치적 갈등 심화 및 사회적 혼란을 시사하나, 거시경제 지표나 직접적인 금융 시장에 미치는 영향은 제한적임.",
-    "action_point": "해당 없음"
   }
 ]
