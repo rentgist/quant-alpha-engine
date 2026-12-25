@@ -1,5 +1,215 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명? - 에너지경제신문",
+    "title_ko": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5",
+    "published": "Fri, 25 Dec 2026 00:47:03 GMT",
+    "fetched_at": "2026-12-25 10:59:30",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "반도체",
+      "IT/기술",
+      "외교/지정학"
+    ],
+    "keywords": [
+      "트럼프",
+      "반도체 수출금지",
+      "무역전쟁",
+      "미중 갈등"
+    ],
+    "reason": "미국의 대중국 반도체 수출 규제 강화 및 무역전쟁 우려는 글로벌 공급망을 타격하고 국내 반도체 수출 기업들의 실적 불확실성을 급격히 높임.",
+    "action_point": "반도체 섹터 비중 축소 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+    "title_ko": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+    "link": "https://www.mk.co.kr/news/stock/12242729",
+    "published": "Fri, 25 Dec 2026 09:46:13 +09:00",
+    "fetched_at": "2026-12-25 11:00:10",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "금융",
+      "대형주"
+    ],
+    "keywords": [
+      "코스피 전망",
+      "월가",
+      "외국인 순매도",
+      "AI 수익성"
+    ],
+    "reason": "주요 글로벌IB들이 한국 코스피 지수 목표치를 대폭 하향 조정하고 외국인 자금 이탈이 지속되면서 국내 증시 상방이 크게 제약될 것으로 전망됨.",
+    "action_point": "국내 대형주 및 반도체 섹터의 비중을 축소하고 보수적인 포트폴리오 리밸런싱을 시행하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "title_ko": "소스에 따르면, UAE '스파이 셰이크', 트럼프 가문의 암호화폐 은행 지분 49% 포기",
+    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "published": "Fri, 25 Dec 2026 00:22:25 GMT",
+    "fetched_at": "2026-12-25 10:59:22",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "금융",
+      "암호화폐"
+    ],
+    "keywords": [
+      "UAE",
+      "트럼프",
+      "World Liberty Financial",
+      "암호화폐"
+    ],
+    "reason": "미국 정치권의 이해충돌 조사 및 정치적 압박으로 인해 트럼프 관련 암호화폐 프로젝트의 자금 조달과 대외 신인도에 불확실성이 커지고 있습니다.",
+    "action_point": "트럼프 관련 암호화폐 테마주의 단기 변동성 확대에 주의하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "국제유가, 트럼프 대이란 신중론 속 혼조‥WTI 0.4%↓ - MBC 뉴스",
+    "title_ko": "국제유가, 트럼프 대이란 신중론 속 혼조… WTI 0.4%↓",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUkpUQ0o4V3V1NWNoRG1DVC1vZFVIVUMydkVFZkRZdlV3Z2FpcU43RjhLbFVLaTE0UG9UUTRvcTlscDZQU3lGZ0NhRVoya1MxMVJrMkFVaEdLc3hlYnJ1ZU13MTZGNzRValBhcFhLVVkzSW4ydWfSAXZBVV95cUxOeEtrZHZ2NzFZdTl3RUQxeTk0U0dMcmdXMkV0WVgwRUVzNVItNmt6S1VWM05FbHpkbE9VdVZ4MHhhVVFJdWkyRzVtZnFlazZPWnpDSy1PTm5uS1JwR19DbFo4Zk1GWjd6UmN5NW1HS0gzR2JLTXp3?oc=5",
+    "published": "Thu, 24 Dec 2026 22:16:35 GMT",
+    "fetched_at": "2026-12-25 10:59:33",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "에너지",
+      "정유/화학",
+      "항공/운송"
+    ],
+    "keywords": [
+      "국제유가",
+      "WTI",
+      "트럼프",
+      "이란"
+    ],
+    "reason": "트럼프의 대이란 신중론으로 지정학적 리스크가 일부 완화되며 유가가 혼조세를 보였으나, 하락 폭은 제한적이어서 매크로 전반에 미치는 영향은 중립적입니다.",
+    "action_point": "에너지 섹터 변동성 모니터링 외에 포트폴리오의 즉각적인 수정은 해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "미 전쟁부 새 사이버 전략 공개…중국 억제·본토 방어 집중 - VOA 한국어 홈페이지",
+    "title_ko": "미 전쟁부 새 사이버 전략 공개…중국 억제·본토 방어 집중",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43RGFTR2NGRVVkc3V1VFZRWllGWEZvcV8zVk01bDFtT0oybzUxUjJJWjF4RWM3V2VSbGNST1llemdYQ1pEMjNPd0puMzd2enFaVThXdGZ2amVEc0cydnBGSGpmT1I5emZqWHfSAWxBVV95cUxNRGd4SkVZYzRSOEtPU3luZF9ZZFpGcnlBYm1nUWV5MW80M2h5aGdpSG1zVDhRX29acHllOTZLNjMxbjZlS2tTdWp3Q3cteFcwd2cxTXVmUkpvdHBrWkFYNHRxVWNVRG5EOVNoT0U?oc=5",
+    "published": "Thu, 24 Dec 2026 22:11:21 GMT",
+    "fetched_at": "2026-12-25 10:59:36",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "사이버보안",
+      "테크"
+    ],
+    "keywords": [
+      "미국",
+      "중국",
+      "사이버 전략",
+      "방위산업"
+    ],
+    "reason": "미국의 대중국 사이버 견제 강화는 장기적으로 미·중 기술 디커플링을 심화시키나, 단기 시장 직접 영향력은 제한적이다.",
+    "action_point": "사이버보안 및 방산 섹터의 정책 수혜주 모니터링 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "국제유가, 트럼프 대이란 신중론 영향으로 이틀째 하락세 - 포커스온경제",
+    "title_ko": "국제유가, 트럼프 대이란 신중론 영향으로 이틀째 하락세",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zNHBGbVJIdm9abEVlYTY5S1c1c2VzVm5hZHNzbEYtQ3NsZzc4bXZCX0QxekctWTlLQzI5ZFQ1Ny1mWFBJUTN3S2dkbjRIMi15ZGtTbmlLT3lUdEktM29n?oc=5",
+    "published": "Thu, 24 Dec 2026 22:21:26 GMT",
+    "fetched_at": "2026-12-25 10:59:38",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "에너지",
+      "항공",
+      "정유화학"
+    ],
+    "keywords": [
+      "국제유가",
+      "트럼프",
+      "이란",
+      "지정학적 리스크"
+    ],
+    "reason": "트럼프의 대이란 신중론으로 중동발 공급 차질 우려가 완화되며 국제유가가 하락하여 인플레이션 압력을 낮추는 요인으로 작용합니다.",
+    "action_point": "유가 하락 수혜를 받는 항공 및 운송 섹터의 비중 확대 기회를 모색하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째 - KBS 뉴스",
+    "title_ko": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5",
+    "published": "Thu, 24 Dec 2026 23:31:00 GMT",
+    "fetched_at": "2026-12-25 10:59:44",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "미국 주식",
+      "자산관리"
+    ],
+    "keywords": [
+      "미국 증시",
+      "전망 격차",
+      "금융위기"
+    ],
+    "reason": "월가 내년 미국 증시 전망의 불확실성이 커지며 변동성 확대 가능성이 제기됨에 따른 리스크 관리 필요.",
+    "action_point": "미국 주식 포트폴리오 내 변동성 대비 방어주 비중 확대 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+    "title_ko": "투자자들이 인플레이션과 경제 상황을 저울질하는 가운데 미 국채 금리는 거의 변동이 없다",
+    "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+    "published": "Thu, 24 Dec 2026 18:05:01 GMT",
+    "fetched_at": "2026-12-25 10:59:26",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "채권",
+      "거시경제"
+    ],
+    "keywords": [
+      "미 국채 금리",
+      "인플레이션",
+      "크리스마스이브"
+    ],
+    "reason": "크리스마스이브 조기 폐장을 앞두고 매크로 방향성을 결정할 뚜렷한 모멘텀이 부재하여 채권 시장은 관망세를 보이고 있습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "美 전쟁부, 사이버 전략 발표...\"中·北 등 사이버 위협\" 경고 - SPN 서울평양뉴스",
+    "title_ko": "미 전쟁부, 사이버 전략 발표... '중·북 등 사이버 위협' 경고",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yWkk3emphM3doN1k3YUtNNUtKdktCSHZDOE9JQ3hPSjJZSTJPSUMxRjhUalc0N01CRWE3VXhaWTNfekFVRGRkclNFZU9yY0ZpYmZnLUJFWEY4OThzSTl4ZHF1d3hwWjZVT3U4?oc=5",
+    "published": "Thu, 24 Dec 2026 22:32:50 GMT",
+    "fetched_at": "2026-12-25 10:59:41",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "사이버보안",
+      "방위산업"
+    ],
+    "keywords": [
+      "사이버 전략",
+      "중국",
+      "북한",
+      "보안 위협"
+    ],
+    "reason": "미국의 대중·대북 사이버 경고는 지정학적 긴장감을 높이나, 실질적인 금융시장 쇼크나 자산 가격 변동을 유발할 만한 직접적 촉매는 아님.",
+    "action_point": "사이버보안 섹터 수혜 여부 점검 외 포트폴리오 변동 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
@@ -2614,223 +2824,6 @@
       "금융당국"
     ],
     "reason": "소규모 레버리지 ETF의 상장폐지 절차 간소화 논의는 시장의 구조조정 요인이지만, 거시경제나 전체 자산시장에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "title_ko": "루비오, 호르무즈 공격 지속되는 가운데 미국이 이란 전쟁 해결에 근접하지 않았다고 확인",
-    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-    "published": "Mon, 21 Dec 2026 05:04:04 GMT",
-    "fetched_at": "2026-12-21 17:05:50",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "해운/물류",
-      "외환"
-    ],
-    "keywords": [
-      "호르무즈 해협",
-      "이란 전쟁",
-      "마코 루비오",
-      "지정학적 리스크",
-      "유가"
-    ],
-    "reason": "중동 지정학적 리스크가 장기화되면서 호르무즈 해협 봉쇄 우려로 원유 공급 차질 및 에너지 가격 변동성이 극대화될 전망입니다.",
-    "action_point": "에너지 섹터 비중을 유지하고 방어적 자산 및 달러화 헤지 포지션을 강화하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "AI 투자 붐 우려 확산…\"미국경제 미래 건 수천조원 도박\" - 연합뉴스",
-    "title_ko": "AI 투자 붐 우려 확산…미국경제 미래 건 수천조원 도박",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BZkpqcGdUbTFSRTFHWnltUlR5MTFucmJJWWd6RG1wUUFSaHo3eTM2bFNROXFJbkR1cWNLTEVBcHZIcUo3S3k4dThxcEJWNEVRMURSbXRMZlZTMUlIUjYyetIBYEFVX3lxTE1BZkpqcGdUbTFSRTFHWnltUlR5MTFucmJJWWd6RG1wUUFSaHo3eTM2bFNROXFJbkR1cWNLTEVBcHZIcUo3S3k4dThxcEJWNEVRMURSbXRMZlZTMUlIUjYyeg?oc=5",
-    "published": "Mon, 21 Dec 2026 02:03:29 GMT",
-    "fetched_at": "2026-12-21 17:05:53",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "빅테크",
-      "벤처캐피털"
-    ],
-    "keywords": [
-      "AI 투자",
-      "거품 우려",
-      "빅테크",
-      "자본적 지출(CapEx)"
-    ],
-    "reason": "AI 인프라에 대한 과도한 투자가 수익성으로 이어지지 않을 경우 빅테크 기업들의 실적 부담 및 주가 조정으로 이어져 글로벌 증시에 하방 압력을 가할 수 있음.",
-    "action_point": "AI 관련 빅테크 및 반도체 밸류체인의 밸류에이션 부담을 점검하고 포트폴리오 리스크 관리 강화."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Investors are betting on a bond bounce in 2027. Here's why",
-    "title_ko": "투자자들, 2027년 채권 반등에 베팅... 이유는?",
-    "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-    "published": "Mon, 21 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-21 17:05:44",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "채권",
-      "자산관리",
-      "고정수익"
-    ],
-    "keywords": [
-      "채권",
-      "금리",
-      "인플레이션",
-      "수익률"
-    ],
-    "reason": "인플레이션 완화와 높은 금리로 인해 2027년 채권 시장의 매력도가 높아지며 자산 관리 포트폴리오에서 채권 수익률 개선이 기대됨.",
-    "action_point": "중기채(5~7년물) 중심의 분할 매수 전략 검토."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Treasury yields hold steady as holiday-shortened week begins",
-    "title_ko": "휴장 앞둔 주간 시작과 함께 미 국채 금리 보행세 유지",
-    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "published": "Mon, 21 Dec 2026 07:40:59 GMT",
-    "fetched_at": "2026-12-21 17:05:47",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "채권",
-      "금융",
-      "거시경제"
-    ],
-    "keywords": [
-      "미 국채 금리",
-      "인플레이션",
-      "휴장",
-      "통화정책"
-    ],
-    "reason": "주요 인플레이션 지표 발표와 연휴를 앞두고 시장 경계감이 유입되며 미 국채 금리가 보합세를 기록해 단기적인 시장 방향성은 제한적임.",
-    "action_point": "인플레이션 지표 발표 전까지 채권 및 금리 민감 자산의 포트폴리오 비중을 유지하며 관망하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "파운드리 더 힘주는 삼성전자…'올인원 AI칩' 제국 꿈꾼다",
-    "title_ko": "파운드리 더 힘주는 삼성전자…'올인원 AI칩' 제국 꿈꾼다",
-    "link": "https://www.mk.co.kr/news/business/12239447",
-    "published": "Mon, 21 Dec 2026 16:54:05 +09:00",
-    "fetched_at": "2026-12-21 17:06:33",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "소부장",
-      "IT전자기기"
-    ],
-    "keywords": [
-      "삼성전자",
-      "파운드리",
-      "AI칩",
-      "비메모리",
-      "시스템반도체"
-    ],
-    "reason": "삼성전자가 비메모리 및 파운드리 경쟁력 강화에 사총력을 기울이며, 국내 반도체 생태계 전반의 밸류체인 확대와 실적 개선 기대감이 높아짐.",
-    "action_point": "삼성전자 파운드리 수혜가 예상되는 국내 반도체 소부장(소재·부품·장비) 종목 선별 매수 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "기후위기가 금융 손실로…\"은행·보험사 기후위험 정량화 확대\" - ESG경제",
-    "title_ko": "기후위기가 금융 손실로…은행·보험사 기후위험 정량화 확대",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15dlZKZ3J6dnJaTWl6VGdQWGVwRU5wcXc4dU1GbFJHcGdKWmpRMkVaOGpPbGxGeXlSZ2NabS1GTnY2R0ZZdnptak9TdEU5SWI5ODVjX3Q5cTl4Rm4xTGUyNHN6S3NvUWozSHNZcw?oc=5",
-    "published": "Mon, 21 Dec 2026 05:34:38 GMT",
-    "fetched_at": "2026-12-21 17:05:55",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "보험",
-      "ESG"
-    ],
-    "keywords": [
-      "기후위기",
-      "금융손실",
-      "보험사",
-      "ESG경제"
-    ],
-    "reason": "기후 리스크의 금융권 정량화 확대는 장기적으로 친환경/ESG 관련 대출 및 투자 심사에 영향을 미치나, 단기적 자산 시장 변동성은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "'사드 작전 정보 유출' 文정부 안보라인 정의용·정경두 1심 선고유예 - MBC 뉴스",
-    "title_ko": "'사드 작전 정보 유출' 문정부 안보라인 정의용·정경두 1심 선고유예",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yTVVhLURHMWR2RXFSSDFLZlhaVnBvRm5DTnJ1VDM5bTNPUUd5YXMxal9mNjJCQXVLUkVlWXowcUtuLXlaNWE4Rlg4aWNnZ29rZ09xbWVKem5laWxKbnFTalZFaVZHSTBxV0diMzlSN3R3SUpEc1VDetIBeEFVX3lxTE9ueEZvQTdtVUc4VkpORHlkS25oNW1DalEzeWlIRXY3bGU2d3AtNEtnQUlSODBmM2Zfd1FHUTRQVUs1NC1JSWtwOVY0OHpJTlRNbzdVSE92aTZDWl9GVTBNWm5mSERnRDY4TEtjSjVpMWlyczlUR00zcg?oc=5",
-    "published": "Mon, 21 Dec 2026 06:13:02 GMT",
-    "fetched_at": "2026-12-21 17:05:58",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "방위산업"
-    ],
-    "keywords": [
-      "사드",
-      "정의용",
-      "정경두",
-      "선고유예",
-      "안보라인"
-    ],
-    "reason": "전직 고위 안보라인에 대한 사법 리스크가 해소 국면에 접어들었으나, 거시경제 및 금융 시장에 미치는 직접적인 실물 경제적 영향은 미미함.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야” - 경향신문",
-    "title_ko": "[속보]조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2VGRXaHZacDRkWDZSdGVULURTQW1RdzFTajZvRWRVMm9pLUtUdEFfbC1zVGNsZlp1SmFhNUIxWktMMi1uc19aUzVnSEZTTGFIWnNDTTBmd2tSZ9IBX0FVX3lxTE00d0pyMHVwSmYtcThMN3lmZlk2QzdJT2xyNzE0TXNHdnYyU293UGpZcEdFVGtXa2tmVHNTQnV0YzQzeTBEVEhzYW9Bb29BRUZXLWxNUTdFNmhUeDgtRmc4?oc=5",
-    "published": "Mon, 21 Dec 2026 05:00:00 GMT",
-    "fetched_at": "2026-12-21 17:06:03",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "국내 정치",
-      "금융시장"
-    ],
-    "keywords": [
-      "조희대",
-      "탄핵소추",
-      "사법부",
-      "헌법재판소"
-    ],
-    "reason": "사법부 수장의 탄핵소추 관련 법적 공방은 국내 정치적 불확실성을 높이나, 글로벌 거시경제나 자산 시장에 미치는 직접적인 실물 경제적 충격은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형 - YTN",
-    "title_ko": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0JXeDBNR1RTOU5LbEU3Ql9yMjAxRUZPLXNlTm9HaXVuTFVINXlKM21LSlRpb0lqcVpubXA5N1FGZkg0dEl1LU9KVDNIT2dQNDR0NDhINjJsS1hFUFRMbmlCeWxPUFAxNkdZSTNTVQ?oc=5",
-    "published": "Mon, 21 Dec 2026 05:45:00 GMT",
-    "fetched_at": "2026-12-21 17:06:14",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치/정책",
-      "국내 금융시장"
-    ],
-    "keywords": [
-      "특검",
-      "구형",
-      "정치적 불확실성"
-    ],
-    "reason": "국내 정치 관련 사법 리스크로 거시경제 지표나 글로벌 자산 가격에 미치는 직접적인 실물 경제적 영향은 제한적입니다.",
     "action_point": "해당 없음"
   }
 ]
