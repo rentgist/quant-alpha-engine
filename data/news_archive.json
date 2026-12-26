@@ -1,5 +1,97 @@
 [
   {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+    "title_ko": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+    "link": "https://www.mk.co.kr/news/stock/12243136",
+    "published": "Sat, 26 Dec 2026 10:27:08 +09:00",
+    "fetched_at": "2026-12-26 10:55:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "대형주"
+    ],
+    "keywords": [
+      "코스피",
+      "외국인 순매도",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "reason": "글로벌 반도체 업황 우려와 환율 요인 등으로 외국인 자금이 이탈하며 대형주 중심의 수급 악화가 지속되고 있음.",
+    "action_point": "국내 대형 반도체 주식의 추가 매수를 보류하고 수급 개선 여부를 확인하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "李대통령 “모두아이, 없으면 생존 불가능”",
+    "title_ko": "이 대통령 \"모두아이, 없으면 생존 불가능\"... 소버린 AI 육성 강조",
+    "link": "https://www.mk.co.kr/news/it/12243134",
+    "published": "Sat, 26 Dec 2026 10:24:16 +09:00",
+    "fetched_at": "2026-12-26 10:55:57",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "인공지능",
+      "소프트웨어",
+      "정부정책수혜주"
+    ],
+    "keywords": [
+      "소버린AI",
+      "모두아이",
+      "AI인프라",
+      "정부정책"
+    ],
+    "reason": "정부가 소버린 AI '모두아이' 육성을 국가적 생존 과제로 강조하며 관련 인프라 및 국내 AI 생태계에 대한 정책적·재정적 지원 확대가 기대됨.",
+    "action_point": "국내 소버린 AI 및 클라우드 인프라 관련 수혜주 비중 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
+    "title_ko": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
+    "link": "https://www.mk.co.kr/news/realestate/12243129",
+    "published": "Sat, 26 Dec 2026 09:58:15 +09:00",
+    "fetched_at": "2026-12-26 10:56:00",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "부동산",
+      "건설",
+      "은행/대출"
+    ],
+    "keywords": [
+      "잠실",
+      "집값 하락",
+      "송파구",
+      "부동산 침체"
+    ],
+    "reason": "대출 규제 및 금리 고등화 여파로 서울 핵심지 고가 아파트 중심의 가격 하락세가 뚜렷해지며 주택 시장 전반의 투자 심리가 위축되고 있음.",
+    "action_point": "서울 수도권 주택 매수 타이밍을 내년 이후로 늦추고 유동성 자산 비중 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
+    "title_ko": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZTdUcll4elRpZ2JvTFVTbURubjlTZklwZDNaT0ZmU3hSdUtRa3FBdFpzeFhoZThxS19uWHpZVTZCTWRxYUk3ZWJjcWh6NWd6dHBZeVY1aVRrZEhnOWxtNDBIZ2lsZw?oc=5",
+    "published": "Sat, 26 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-26 10:55:35",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "부동산"
+    ],
+    "keywords": [
+      "똘똘한한채",
+      "부동산정책",
+      "주택시장"
+    ],
+    "reason": "부동산 시장의 양극화 현상과 언론 보도 이면의 착시 효과를 다룬 분석 기사로, 거시경제나 금융시장에 직접적인 충격을 주지는 않음.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
@@ -2735,98 +2827,5 @@
     ],
     "reason": "기업 내부 이슈 및 CEO의 리더십 발언으로, 광범위한 매크로 경제나 글로벌 금융시장 전반에 미치는 영향은 제한적이다.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-    "title_ko": "세계가 주목하는 북유럽의 '총력 방위' 모델 내부",
-    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-    "published": "Tue, 22 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-22 17:12:49",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "사이버보안"
-    ],
-    "keywords": [
-      "총력방위",
-      "나토",
-      "사이버공격",
-      "방산주"
-    ],
-    "reason": "사이버 공격과 사보타주 위협 속에서 나토 동맹국들이 북유럽의 총력 방위 모델을 벤치마킹하며 방산 및 보안 투자 확대 가능성을 시사함.",
-    "action_point": "유럽 방산 및 사이버 보안 관련주에 대한 장기적 관심 유지"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "This e-commerce software stock is emerging as an unlikely AI winner",
-    "title_ko": "이 이커머스 소프트웨어 주식이 뜻밖의 AI 수혜주로 부상하고 있다",
-    "link": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
-    "published": "Mon, 21 Dec 2026 19:12:51 GMT",
-    "fetched_at": "2026-12-22 17:13:08",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "테크",
-      "이커머스",
-      "소프트웨어"
-    ],
-    "keywords": [
-      "Shopify",
-      "AI 쇼핑",
-      "매출 성장"
-    ],
-    "reason": "Shopify가 AI 기반 쇼핑 환경 구축과 견조한 매출 성장을 바탕으로 기술적 돌파를 목전에 두며 테크 섹터 내 투자 심리를 개선하고 있습니다.",
-    "action_point": "글로벌 이커머스 및 AI 소프트웨어 관련 성장주 편입 기회를 검토하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "반년 새 90억 넘는 전환사채 정리…시너지이노베이션, 주주가치 제고",
-    "title_ko": "반년 새 90억 넘는 전환사채 정리…시너지이노베이션, 주주가치 제고",
-    "link": "https://www.mk.co.kr/news/stock/12240470",
-    "published": "Tue, 22 Dec 2026 16:51:14 +09:00",
-    "fetched_at": "2026-12-22 17:14:27",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "바이오",
-      "제약"
-    ],
-    "keywords": [
-      "전환사채",
-      "오버행",
-      "주주가치 제고",
-      "시너지이노베이션"
-    ],
-    "reason": "전환사채(CB) 조기 상환 및 정리를 통해 잠재적 오버행(매도 대기 물량) 리스크가 해소되며 기존 주주의 지분 가치 희석 우려가 완화됨.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "브이피피랩 “제주서 검증 VPP·ESS 기술 전국 확대”",
-    "title_ko": "브이피피랩 “제주서 검증 VPP·ESS 기술 전국 확대”",
-    "link": "https://www.mk.co.kr/news/society/12240469",
-    "published": "Tue, 22 Dec 2026 16:50:53 +09:00",
-    "fetched_at": "2026-12-22 17:14:29",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "신재생에너지",
-      "전력설비",
-      "AI/소프트웨어"
-    ],
-    "keywords": [
-      "VPP",
-      "ESS",
-      "가상발전소",
-      "인공지능"
-    ],
-    "reason": "정부의 AI 활용 ESS 구축지원 사업 확대로 인해 관련 신재생에너지 및 스마트그리드 관련 기업들의 수주 증가와 실적 개선이 기대됨.",
-    "action_point": "스마트그리드 및 ESS 관련주 수혜 여부 모니터링 및 선별적 접근"
   }
 ]
