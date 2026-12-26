@@ -2,6 +2,78 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "title_ko": "미 해군 군함 쿠바 해상에서 포착, 군사 공격 우려 고조",
+    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "published": "Sat, 26 Dec 2026 17:15:53 GMT",
+    "fetched_at": "2026-12-27 04:13:25",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "해운/물류"
+    ],
+    "keywords": [
+      "지정학적 리스크",
+      "쿠바",
+      "미 해군",
+      "군사 충돌"
+    ],
+    "reason": "미국의 쿠바 관련 군사 옵션 검토 및 군함 포착 소식은 중남미 지정학적 긴장감을 급격히 고조시켜 글로벌 안전자산 선호 심리를 강화하고 유가 변동성을 확대할 수 있습니다.",
+    "action_point": "방산주 비중을 유지하고 지정학적 리스크 확산에 따른 원자재 시장 변동성을 주시하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진 - 더구루",
+    "title_ko": "중국, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSWVlcGR3a3JHMTVRc21RNEdEN3daM0FKYXVjTTZPUTZEYjVxTjMyZkZ6Uk1IbWlOY09FUkcwVmVxc0pXeEMxdTVUeEpDSmFnYTE3S0lMemkySHN5dUZTc0I2Zw?oc=5",
+    "published": "Sat, 26 Dec 2026 15:00:21 GMT",
+    "fetched_at": "2026-12-27 04:13:30",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "중국 관련주",
+      "소비재",
+      "철강·화학",
+      "산업재"
+    ],
+    "keywords": [
+      "중국 경제",
+      "내수 부양",
+      "산업 혁신",
+      "통화 정책"
+    ],
+    "reason": "중국 정부의 내수 중심 부양책과 산업 혁신 촉진은 글로벌 수요 회복에 긍정적이며, 특히 대중국 수출 비중이 높은 국내 소재 및 소비재 섹터에 실질적인 수혜로 작용할 것임.",
+    "action_point": "중국 내수 부양 수혜가 예상되는 대중 수출 비중 높은 경기민감주 및 소재 섹터 모니터링 강화"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행” - VOA 한국어 홈페이지",
+    "title_ko": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93R0gzbmVlZm13alBza2lJR0o1MjhUQmJWN2ZBWWdkMV9CTmw4LW94U1VOQVpTRzRTWWlSWVhQVnhlbkQ2QUN6VG1MZmJ0cHk00gFTQVVfeXFMT0pRcFltVUJhSkpack9ER2RMbnIxS2kxWHcxa3BfSWtUel9iR3NqOFRRRlRsbkVLQ2x4M0FUcjkzNW1QLVNnTXdkWXN5VGZxcmlobE0?oc=5",
+    "published": "Sat, 26 Dec 2026 17:42:19 GMT",
+    "fetched_at": "2026-12-27 04:13:33",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "에너지"
+    ],
+    "keywords": [
+      "쿠바",
+      "미 전쟁부",
+      "지정학적 리스크",
+      "군사 작전"
+    ],
+    "reason": "미국이 쿠바 인근 군함 출현을 일상적 활동으로 규정하며 군사적 긴장감이 제한적이어서 금융시장에 미치는 실질적 영향은 미미합니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
     "title_ko": "크리스마스 휴전 이후 러시아의 키이우 공습으로 1명 사망",
     "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
@@ -2758,76 +2830,5 @@
     ],
     "reason": "중장년층의 소득 양극화 심화와 저소득층의 부채 증가는 내수 소비 여력 위축으로 이어져 경기 회복의 발목을 잡을 수 있습니다.",
     "action_point": "내수 중심 기업의 비중을 축소하고 수출 주도형 우량주 중심의 포트폴리오를 유지하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
-    "title_ko": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
-    "link": "https://www.mk.co.kr/news/stock/12240832",
-    "published": "Wed, 23 Dec 2026 05:46:31 +09:00",
-    "fetched_at": "2026-12-23 06:45:48",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "반도체",
-      "IT"
-    ],
-    "keywords": [
-      "삼성전자",
-      "SK하이닉스",
-      "주가 동조화",
-      "반도체 쏠림"
-    ],
-    "reason": "삼성전자와 SK하이닉스의 주가 동조화 현상이 극심해지면서 국내 증시의 변동성이 확대되고 지수 하락 시 체감 충격이 가중되고 있습니다.",
-    "action_point": "국내 반도체 대형주 중심의 쏠림 현상에 대비해 포트폴리오 내 섹터 분산을 검토하세요."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
-    "title_ko": "AI 수출 통제로 글로벌 반도체 주가 하락 및 외교적 반발 촉발",
-    "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-    "published": "Tue, 22 Dec 2026 11:13:21 GMT",
-    "fetched_at": "2026-12-23 01:19:59",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술주",
-      "방산/지정학"
-    ],
-    "keywords": [
-      "AI 수출 통제",
-      "반도체 주식",
-      "나스닥",
-      "공급망"
-    ],
-    "reason": "미국의 대중국 AI 반도체 수출 통제 강화가 글로벌 기술주 전반의 투자 심리를 위축시키고 지정학적 리스크를 고조시킴.",
-    "action_point": "빅테크 및 반도체 섹터의 단기 변동성 확대에 대비해 비중 조절을 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "title_ko": "주요 인플레이션 지표 대기 속 10년물 미 국채 금리 5% 상회 유지",
-    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-    "published": "Tue, 22 Dec 2026 15:59:30 GMT",
-    "fetched_at": "2026-12-23 01:20:06",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "채권",
-      "금융",
-      "부동산"
-    ],
-    "keywords": [
-      "미 국채 금리",
-      "인플레이션",
-      "10년물",
-      "금리"
-    ],
-    "reason": "핵심 인플레이션 지표 발표를 앞두고 10년물 미 국채 금리가 5% 부근에서 높은 수준을 유지하며 전반적인 자산 시장의 밸류에이션 부담을 지속시키고 있음.",
-    "action_point": "고금리 장기화에 대비해 듀레이션이 긴 채권의 신규 매수를 보류하고 포트폴리오 리스크를 점검하라."
   }
 ]
