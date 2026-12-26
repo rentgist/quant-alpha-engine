@@ -1,5 +1,146 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스",
+    "title_ko": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5",
+    "published": "Sat, 26 Dec 2026 20:47:01 GMT",
+    "fetched_at": "2026-12-27 08:14:33",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "IT",
+      "금융"
+    ],
+    "keywords": [
+      "경제전망",
+      "AI",
+      "금리",
+      "성장률"
+    ],
+    "reason": "중장기적으로 한국 경제의 견조한 성장세가 예상되며, AI와 금리 경로가 핵심 변수로 작용해 관련 수혜 업종의 펀더멘털을 지지할 것임.",
+    "action_point": "AI 밸류체인 및 금리 인하 수혜 예상 섹터에 대한 장기 포트폴리오 비중 유지."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\" - 한국경제",
+    "title_ko": "AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Q3ctVVdZMEJfNGh1SGFqN2lGTHdfZnNZNTJnUU1kamp4UG4wUWhwTUs1NWg3UzZNM3pRM0VPbENJRWhQVHE3by1sYkQ5RzdQN2xNVy0xTmJwUQ?oc=5",
+    "published": "Sat, 26 Dec 2026 22:42:01 GMT",
+    "fetched_at": "2026-12-27 08:14:38",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "IT",
+      "종합증권"
+    ],
+    "keywords": [
+      "AI 거품",
+      "한국 경제",
+      "대만",
+      "글로벌 경제"
+    ],
+    "reason": "AI 산업의 밸류에이션 부담이 현실화될 경우 반도체 비중이 높은 한국과 대만 경제가 직격탄을 맞아 글로벌 증시 전반의 급락과 환율 변동성 확대가 우려됨.",
+    "action_point": "AI 및 반도체 관련주의 밸류에이션 점검 및 포트폴리오 내 리스크 헤지(위험 분산) 실행"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
+    "title_ko": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
+    "link": "https://www.mk.co.kr/news/stock/12243437",
+    "published": "Sun, 27 Dec 2026 08:07:38 +09:00",
+    "fetched_at": "2026-12-27 08:14:52",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "국내주식",
+      "개인투자자"
+    ],
+    "keywords": [
+      "원금손실",
+      "개인순매수",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "reason": "개인 투자자들의 주력 매수 종목들이 고점 대비 큰 폭으로 하락하면서 개인의 투자 여력과 시장 참여 기반이 약화되고 변동성 장기화가 우려됨.",
+    "action_point": "국내 대형주 레버리지 투자 축소 및 리스크 관리 강화"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[2027 경제전망] ⑤ 국내 주요 연구기관장 설문 결과(표) - 매일경제 마켓",
+    "title_ko": "[2027 경제전망] ⑤ 국내 주요 연구기관장 설문 결과",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSSzlzUGduTFlZMi1FZ0RFUS1pd0hMcU52UW5zei1uUmxXQ3VRVTQ3NDY0ajU4S2ViM0xXTWZhdDdUcHlGcjFpRFd4aVgwNkRfRnc?oc=5",
+    "published": "Sat, 26 Dec 2026 20:47:05 GMT",
+    "fetched_at": "2026-12-27 08:14:41",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "경제 전반",
+      "금융"
+    ],
+    "keywords": [
+      "2027 경제전망",
+      "연구기관장",
+      "한국경제"
+    ],
+    "reason": "국내 주요 기관장들의 장기 경제 전망은 거시 경제 방향성 파악에 참고가 되나, 당장의 시장 가격 변동성을 유발하는 직접적 요인은 아님.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+    "title_ko": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+    "link": "https://www.mk.co.kr/news/economy/12242938",
+    "published": "Sun, 27 Dec 2026 07:30:00 +09:00",
+    "fetched_at": "2026-12-27 08:14:55",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "배당주",
+      "반도체"
+    ],
+    "keywords": [
+      "고배당 ETF",
+      "삼성전자",
+      "SK하이닉스",
+      "변동성"
+    ],
+    "reason": "대형 반도체주의 주가 하락과 변동성 확대 속에서 안정적인 현금흐름을 창출하는 고배당 ETF로 자금 이동이 가속화되고 있음을 시사합니다.",
+    "action_point": "포트폴리오 내 변동성 높은 IT 비중을 일부 축소하고 배당주 ETF를 통한 현금흐름 다변화를 검토하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“동전 던져서 정하자”…13년 ‘샅바싸움’ 조선의 수도 이전 전쟁 돌아보니",
+    "title_ko": "수도권 공공기관 지방 이전 논란과 과거 조선시대 수도 이전 역사 재조명",
+    "link": "https://www.mk.co.kr/news/economy/12243425",
+    "published": "Sun, 27 Dec 2026 06:19:54 +09:00",
+    "fetched_at": "2026-12-27 08:15:07",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "건설",
+      "부동산",
+      "공공기관"
+    ],
+    "keywords": [
+      "수도 이전",
+      "공공기관 지방 이전",
+      "부동산",
+      "지역 균형 발전"
+    ],
+    "reason": "정부의 수도권 공공기관 지방 이전 추진은 장기적으로 지방 부동산 시장과 지역 경제에 영향을 미치나, 거시경제적 파급력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2689,146 +2830,5 @@
     ],
     "reason": "정부의 내년 거시경제 정책 방향과 반도체, 부동산 시장에 대한 정책적 가이던스를 확인할 수 있는 이벤트이나 구체적 수치가 아직 확정되지 않아 영향력은 중립적입니다.",
     "action_point": "경제부총리 발언 중 내년 부동산 규제 기조와 반도체 지원 정책 내용을 확인하고 대응하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "위성이 좌우하는 러·우전쟁, 우주 자립이 필요한 이유 [궤도 밖 시큐리티] - 주간조선",
-    "title_ko": "위성이 좌우하는 러·우전쟁, 우주 자립이 필요한 이유 [궤도 밖 시큐리티]",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YQ0JQQjcxS0xJd2hIbTFSdnlqU0hlZmRTbGRmUTFvdXVYNzNaQ1JsWGc5SlRyT2NqYTJDUUtwOUVhalNpLTl0RU5qYmxyWFN3dE5KRGtVSVdyNHRJQU5XSDhrRXFWSGs0UWFr?oc=5",
-    "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-    "fetched_at": "2026-12-23 06:45:25",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "우주항공",
-      "방위산업",
-      "통신"
-    ],
-    "keywords": [
-      "위성",
-      "우주 자립",
-      "러우전쟁",
-      "방산"
-    ],
-    "reason": "현대 전장에서 위성과 우주 인프라의 중요성이 커지면서 국가 안보와 직결된 우주항공 및 방산 부문의 전략적 투자 가치가 높아지고 있습니다.",
-    "action_point": "우주항공 및 방위산업 섹터 내 기술력을 갖춘 밸류체인 기업 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "문 닫은 사장님 벌써 10만명…마지막 보루 폐업공제금 1.6조 받아갔다",
-    "title_ko": "문 닫은 사장님 벌써 10만명…마지막 보루 폐업공제금 1.6조 받아갔다",
-    "link": "https://www.mk.co.kr/news/business/12240869",
-    "published": "Wed, 23 Dec 2026 06:34:11 +09:00",
-    "fetched_at": "2026-12-23 06:45:32",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "내수",
-      "소비재",
-      "금융",
-      "자영업"
-    ],
-    "keywords": [
-      "노란우산",
-      "폐업공제금",
-      "경기침체",
-      "내수부진"
-    ],
-    "reason": "자영업자 폐업과 공제금 지급액의 급증은 내수 경기 침체와 한계 기업의 부실화가 임계점에 달했음을 시사하며, 이는 은행권의 건전성 우려 및 국내 내수 소비 둔화로 직결됩니다.",
-    "action_point": "국내 내수 소비 관련주 및 자영업자 대출 비중이 높은 금융주 비중 축소."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-    "title_ko": "올해 S&P 500 최고의 승자는 AI가 아니다: 모더나 주가 급등과 향후 투자 전략",
-    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-    "published": "Tue, 22 Dec 2026 20:17:23 GMT",
-    "fetched_at": "2026-12-23 06:45:00",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "헬스케어",
-      "바이오텍"
-    ],
-    "keywords": [
-      "모더나",
-      "바이오",
-      "S&P 500"
-    ],
-    "reason": "모더나의 단기 급등은 AI 외 섹터에서도 모멘텀 장세가 형성될 수 있음을 보여주나, 개별 바이오 기업의 변동성이 매우 크므로 매크로 전체의 방향성보다는 종목 장세의 성격이 강합니다.",
-    "action_point": "모더나 등 개별 바이오주 추격 매수 자제 및 포트폴리오 내 헬스케어 비중 유지"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "“자원과 전력 공급 역량 연계가 관건…광물로 경제안보도 중요” - 에너지경제신문",
-    "title_ko": "자원과 전력 공급 역량 연계가 관건…광물로 경제안보도 중요",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NWpFdzExNEhmLWh2X0dGNXZSZEIzb3k5cVhNMkhWMVJqNzlvVzVEaThWR1JPY2Y3LXk2Mm45Y3djYTJOM19YZkNIWV9jS0diNFRGOE9Td3dCNjVNbDhrSjVHaw?oc=5",
-    "published": "Tue, 22 Dec 2026 21:00:00 GMT",
-    "fetched_at": "2026-12-23 06:45:14",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "광물/소재"
-    ],
-    "keywords": [
-      "자원안보",
-      "전력공급",
-      "핵심광물"
-    ],
-    "reason": "자원과 전력 인프라의 연계 중요성이 강조되었으나, 단기적인 금융 시장이나 자산 가격에 즉각적인 충격을 주는 요인은 아님.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "한-에콰도르 경제협력협정, 28일 발효…대국민 설명회 - 연합뉴스",
-    "title_ko": "한-에콰도르 경제협력협정, 28일 발효…대국민 설명회",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oQkR6NDhiZ3JBT01OT3RabnhEdG5fUjNfS1Uzc01SY0hQQzFPSk5OMFUxdVZjd3FRdDdpbUJEeWdnazZSbldwSzhUaUFsZzJ6Z080ZG9ydC1KcFnSAWBBVV95cUxNeUVQRmR1bmZ4SUVGeDhQc1Y4RjVSN3phUmJMdnoweVZhcjZaX0FPWjVTY0dEWGJ6eklGZFY4VEVkWWwyV1VYT2hnbTBOeUkyaWtBUHBfT3hpQi1YVGh2Rzk?oc=5",
-    "published": "Tue, 22 Dec 2026 21:00:05 GMT",
-    "fetched_at": "2026-12-23 06:45:21",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "무역",
-      "중남미 수출입",
-      "물류"
-    ],
-    "keywords": [
-      "한-에콰도르",
-      "경제협력협정",
-      "SECA",
-      "수출"
-    ],
-    "reason": "한-에콰도르 경제협력협정(SECA) 발효로 양국 간 교역 및 투자 확대가 예상되며, 관련 중남미 수출 기업에 우호적인 환경이 조성됩니다.",
-    "action_point": "에콰도르 수출입 연계 기업 및 관련 수혜 업종의 실적 개선 여부 확인"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“1억 이상 버는 친구, 열 명 중 한 명”…중장년 절반은 3천만원 못 번다",
-    "title_ko": "중장년 소득 양극화 심화: 1억 이상 고소득자 10% 돌파 vs 절반은 연소득 3천만원 미만",
-    "link": "https://www.mk.co.kr/news/economy/12240833",
-    "published": "Wed, 23 Dec 2026 05:47:22 +09:00",
-    "fetched_at": "2026-12-23 06:45:46",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "내수주",
-      "금융업",
-      "유통"
-    ],
-    "keywords": [
-      "소득 양극화",
-      "중장년 소득",
-      "고소득자",
-      "가계부채"
-    ],
-    "reason": "중장년층의 소득 양극화 심화와 저소득층의 부채 증가는 내수 소비 여력 위축으로 이어져 경기 회복의 발목을 잡을 수 있습니다.",
-    "action_point": "내수 중심 기업의 비중을 축소하고 수출 주도형 우량주 중심의 포트폴리오를 유지하라."
   }
 ]
