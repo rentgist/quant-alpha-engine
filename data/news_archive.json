@@ -1,5 +1,146 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+    "title_ko": "크리스마스 휴전 이후 러시아의 키이우 공습으로 1명 사망",
+    "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "published": "Sat, 26 Dec 2026 11:13:29 GMT",
+    "fetched_at": "2026-12-26 23:40:34",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "원자재",
+      "지정학 리스크"
+    ],
+    "keywords": [
+      "러시아",
+      "우크라이나",
+      "공습",
+      "휴전 종료",
+      "지정학적 리스크"
+    ],
+    "reason": "휴전 종료 직후 재개된 공습은 지정학적 긴장을 고조시키며 에너지 및 방산 섹터의 변동성을 확대할 요인입니다.",
+    "action_point": "방산 및 에너지 관련 자산의 비중을 점검하고 지정학적 리스크 헤지 수단을 유지하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
+    "title_ko": "외국인 팔자에도 '빚투' 증가 조짐…신용융자잔고 15거래일 연속 증가",
+    "link": "https://www.mk.co.kr/news/stock/12243402",
+    "published": "Sat, 26 Dec 2026 22:48:28 +09:00",
+    "fetched_at": "2026-12-26 23:40:57",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "증권",
+      "금융",
+      "코스닥"
+    ],
+    "keywords": [
+      "신용융자잔고",
+      "빚투",
+      "순환매",
+      "외국인 매도",
+      "코스닥"
+    ],
+    "reason": "외국인 순매도세 속에서도 개인의 레버리지 투자가 급증하며 시장의 변동성과 하락 반전 시 반대매매 리스크가 확대되고 있음.",
+    "action_point": "신용 레버리지 활용을 축소하고 레버리지 잔고가 높은 코스닥 개별주 비중을 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Buffett's children remain in control at Berkshire... for now",
+    "title_ko": "버핏의 자녀들, 당분간 버크셔 해서웨이 지배력 유지",
+    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+    "published": "Sat, 26 Dec 2026 13:52:10 GMT",
+    "fetched_at": "2026-12-26 23:40:31",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "지주사"
+    ],
+    "keywords": [
+      "워런 버핏",
+      "버크셔 해서웨이",
+      "지배구조",
+      "상속"
+    ],
+    "reason": "워런 버핏의 지분이 유산 관리 재단으로 이전되었으나 자녀들이 의결권을 유지하여 단기적인 경영권 및 주가 변동성은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "최태원이 다시 묻는 한국 경제의 성장 공식 - 주간조선",
+    "title_ko": "최태원이 다시 묻는 한국 경제의 성장 공식",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IV2F4YzlTZlhSc19lOTVwdTdiQ0JDQnZScnQxbmpHZVBsS1BseVRkRDMyU1NZRlk2TkJfa2FTZXktdUtXZkJUZWxpN3RuWkRyeU9mQWxfcFc3UXN0NmRJdVhUd3d0ZEU0WW5F?oc=5",
+    "published": "Sat, 26 Dec 2026 09:00:00 GMT",
+    "fetched_at": "2026-12-26 23:40:37",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "경제 전반",
+      "대기업"
+    ],
+    "keywords": [
+      "최태원",
+      "한국 경제",
+      "성장 공식"
+    ],
+    "reason": "경제계 리더의 화두 제시는 장기적 관점의 담론 형성에 기여하나, 단기 금융시장이나 자산 가격에 미치는 직접적이고 실질적인 파급력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
+    "title_ko": "한국, 2041년 세계 9위 경제 대국 오른다",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QVUNCcVd3cGZibnJoSVlxVW0yRjVVbGlOQ3pReklSclJjd19Wd2JOdlNJc3d1ZkJ6cjVoRXBGaUtFQ0ZQWF8xMXJqWWcwVC1fdy1jQnpQUE5ZT2M?oc=5",
+    "published": "Sat, 26 Dec 2026 11:36:39 GMT",
+    "fetched_at": "2026-12-26 23:40:42",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "국가경제",
+      "거시경제"
+    ],
+    "keywords": [
+      "경제 대국",
+      "GDP 순위",
+      "장기 전망"
+    ],
+    "reason": "장기적인 국가 경제 규모 성장에 대한 전망으로, 단기 금융 시장이나 자산 가격에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "이란, 전쟁중 내부단속 고삐…시위대 처형에 대규모 감시도 - 연합뉴스TV",
+    "title_ko": "이란, 전쟁 중 내부 단속 고삐…시위대 처형에 대규모 감시도",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZmhvc0UtbVhfVW5BUkxhU2Zkem1wckNac1VzOFJqVzdRdGdySldTcy1zZXQwTWVudGdhRWZpUjhQaTA1NjRnUi1sdlMzdXFoZDdBSDQxcjJIUjFDZXBQNEJMQ0picE0?oc=5",
+    "published": "Sat, 26 Dec 2026 05:01:00 GMT",
+    "fetched_at": "2026-12-26 23:40:51",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "방위산업"
+    ],
+    "keywords": [
+      "이란",
+      "지정학적 리스크",
+      "중동",
+      "원유"
+    ],
+    "reason": "이란의 내부 통제 강화는 중동 지역의 정치적 불안정을 심화시키나, 직접적인 원유 생산 차질이나 공급망 붕괴로 이어지지 않는 한 글로벌 금융 시장에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "[속보] 러시아, 우크라이나 미사일 공격 - 매일경제",
@@ -2688,143 +2829,5 @@
     ],
     "reason": "핵심 인플레이션 지표 발표를 앞두고 10년물 미 국채 금리가 5% 부근에서 높은 수준을 유지하며 전반적인 자산 시장의 밸류에이션 부담을 지속시키고 있음.",
     "action_point": "고금리 장기화에 대비해 듀레이션이 긴 채권의 신규 매수를 보류하고 포트폴리오 리스크를 점검하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "美, 동맹국에 '국방기술 이전' 장벽 낮춘다 … 한국도 포함",
-    "title_ko": "미국, 동맹국에 '국방기술 이전' 장벽 낮춘다… 한국도 포함",
-    "link": "https://www.mk.co.kr/news/world/12240786",
-    "published": "Tue, 22 Dec 2026 23:02:26 +09:00",
-    "fetched_at": "2026-12-23 01:21:00",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "항공우주"
-    ],
-    "keywords": [
-      "국방기술 이전",
-      "방산",
-      "한미동맹",
-      "DDTC"
-    ],
-    "reason": "미국의 국방 기술 이전 규제 완화로 국내 방산 기업들의 기술 경쟁력 강화 및 미국 방산 시장 진입 장벽이 낮아져 수출 모멘텀이 확대될 것이다.",
-    "action_point": "국내 방산 및 항공우주 섹터 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
-    "title_ko": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
-    "link": "https://www.mk.co.kr/news/business/12240747",
-    "published": "Tue, 22 Dec 2026 22:02:53 +09:00",
-    "fetched_at": "2026-12-23 01:21:04",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "조선"
-    ],
-    "keywords": [
-      "방산 기술이전",
-      "국제무기거래규정",
-      "방산 수출 규제 완화",
-      "한화 필리조선소"
-    ],
-    "reason": "미국의 방산 규제 완화로 국내 방산 및 조선 기업들의 미국 시장 진출과 기술 협력이 가속화되어 수혜가 예상됩니다.",
-    "action_point": "국내 대형 방산주 및 미국 조선소 수혜 관련주 비중 확대 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[초대석] 내년도 경제성장률 3.9%…\"양극화 해소 총력\" - 연합뉴스TV",
-    "title_ko": "[초대석] 내년도 경제성장률 3.9%…양극화 해소 총력",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QNnVpVi1SaGF1QXZpMlFPb1NISWEzckphY01VM2pPam9WU3ZtZVJTd0plY1YzVzFBVEdXdWRqM2JFbzYxd2tZemJhbzlnVVlvTFlNRlJ4LXlBMXhnZC1Db25EdndBekE?oc=5",
-    "published": "Tue, 22 Dec 2026 11:10:00 GMT",
-    "fetched_at": "2026-12-23 01:20:40",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "내수주",
-      "정부정책주",
-      "금융주"
-    ],
-    "keywords": [
-      "경제성장률",
-      "양극화 해소",
-      "내년 전망"
-    ],
-    "reason": "정부의 내년도 경제성장률 전망치 제시 및 양극화 해소 정책 의향 표명은 거시경제 전반의 방향성을 가늠하게 하나, 구체적인 예산 집행이나 실물경제 지표 확인이 선행되어야 하므로 시장에 미치는 직접적 영향은 중립적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
-    "title_ko": "파이퍼 샌들러, 변동성 큰 경제 대비해 2027년 리츠(REITs) 매수 권고... 추천 종목 3선",
-    "link": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
-    "published": "Tue, 22 Dec 2026 14:57:13 GMT",
-    "fetched_at": "2026-12-23 01:19:51",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "리츠"
-    ],
-    "keywords": [
-      "Piper Sandler",
-      "REITs",
-      "Curbline Properties",
-      "EastGroup Properties"
-    ],
-    "reason": "장기적인 경제 불확실성에 대비해 안정적인 현금흐름을 창출하는 리츠 섹터가 방어주 대안으로 부각되고 있음.",
-    "action_point": "우량 상업용 리츠(REITs) 분할 매수 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인 - ESG경제",
-    "title_ko": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
-    "published": "Tue, 22 Dec 2026 09:33:44 GMT",
-    "fetched_at": "2026-12-23 01:20:29",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "그린에너지",
-      "이차전지",
-      "태양광"
-    ],
-    "keywords": [
-      "그린테크",
-      "중국경제",
-      "무역흑자",
-      "ESG"
-    ],
-    "reason": "중국의 그린테크 산업 성장이 수출과 무역흑자를 견인하고 있으나, 글로벌 보호무역주의 및 과잉생산 이슈와 맞물려 섹터별 명암이 엇갈리고 있습니다.",
-    "action_point": "중국 그린테크 관련주 투자 시 글로벌 규제 리스크를 감안하여 선별적으로 접근하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "[속보] 300분을 기다린 끝에 터진 환호…서강대도 10년 만에 학생총회 성사",
-    "title_ko": "서강대 10년 만에 학생총회 성사…조희대 대법원장 탄핵소추 반발 등 대학가 움직임 확산",
-    "link": "https://www.mk.co.kr/news/society/12240746",
-    "published": "Tue, 22 Dec 2026 22:02:42 +09:00",
-    "fetched_at": "2026-12-23 01:21:12",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치/사회"
-    ],
-    "keywords": [
-      "학생총회",
-      "탄핵소추",
-      "대학가 총궐기",
-      "사법부 갈등"
-    ],
-    "reason": "정치적·사회적 갈등 심화는 단기적으로 국내 금융시장의 정치적 불확실성을 높일 수 있으나, 거시경제 지표나 기업 실적에 미치는 직접적인 영향은 제한적입니다.",
-    "action_point": "해당 없음"
   }
 ]
