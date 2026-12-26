@@ -1,5 +1,192 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 러시아, 우크라이나 미사일 공격 - 매일경제",
+    "title_ko": "[속보] 러시아, 우크라이나 미사일 공격",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rOEExRXJDZjNMUHhTWG9sS25GZ1NRWk1TYUhXckEwQm1Sa2NTR08yY20wSUVLN1p4R3ByUEF3OFdpWW5ZY0lQSlJsbURhS2ZxVGc?oc=5",
+    "published": "Sat, 26 Dec 2026 01:41:33 GMT",
+    "fetched_at": "2026-12-26 16:58:34",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "농산물",
+      "안전자산"
+    ],
+    "keywords": [
+      "러시아",
+      "우크라이나",
+      "미사일 공격",
+      "지정학적 리스크"
+    ],
+    "reason": "러시아의 우크라이나 공격으로 지정학적 긴장이 고조되며 글로벌 에너지 및 곡물 가격 변동성 확대와 위험 자산 회피 심리가 강화될 것임.",
+    "action_point": "방산 및 에너지 섹터 비중을 점검하고 안전자산(달러, 금) 보유 비율을 확대하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "title_ko": "중앙은행과 마이애미의 UBS를 겨냥한 AI 공격? 한 은행의 2027년 10가지 파격적 전망",
+    "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "published": "Sat, 26 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-26 16:58:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "사이버보안",
+      "필수소비재"
+    ],
+    "keywords": [
+      "AI 공격",
+      "중앙은행",
+      "사이버보안",
+      "비만치료제"
+    ],
+    "reason": "2027년 장기 전망을 다룬 가상의 시나리오로, 단기 금융 시장과 거시경제에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
+    "title_ko": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRl9fQjRraGdXSGd2NzdHR1dyTVh0VTVIRnRKVTRXM09XNUhIYmQwd1FKS0RNZkVlbU1FeWt3aEFJNlRPSGFsdXJxd2daUFRSS0RuQUpZcHBwSjA?oc=5",
+    "published": "Sat, 26 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-26 16:58:31",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "부동산"
+    ],
+    "keywords": [
+      "똘똘한 한 채",
+      "부동산 시장",
+      "주택 가격"
+    ],
+    "reason": "부동산 시장의 양극화 현상과 언론 보도에 대한 해석의 오류를 다룬 내용으로, 거시경제나 자산 시장 전반에 직접적인 충격을 주기보다는 심리적 요인에 국한됨.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "경제·산업 데이터 연계·협력할 ‘국가 IP 수석경제분석관 체계’ 구축… 제43차 국가지식재산위원회 - IPDaily",
+    "title_ko": "경제·산업 데이터 연계·협력할 ‘국가 IP 수석경제분석관 체계’ 구축… 제43차 국가지식재산위원회",
+    "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOeUhTYmJtbmNZU1hhOXZjTkxPVGN5VGpJZ3MzZzYtTVBWbUk3aWQ4X2I2OGRsOFptSk1pa2ZZR0dzUkhiU0dneUkxYmp1TkJKSW9SVTdsNlE2ek50bnlUR1N1MGhrcnRYZzN3MWNveGgzTDg0WFUxRlVfSVE0QTNCYUVNai1RaDF4dHBsYjhrZUVFTmM2U0lUcERQTVBQV0Fvbk95Z1NidVp6OVZDNFFycnpiOWhFVG10MC1Bem1HTndwaDJMTXhfYWZuR3pjM0RoQU9ZNldtTHJqNVNGZGN5MWx0SGplcXgxNF9FMFJaYVlfaGd4bHNtMWxJZnd4RmZ0cmtEVWVfU2dRdDVJM1RENW9qeXItb3V6QzNuZVhFSENneS0xMHhMZXJmV0lTdFFwdGI1TEJKcHlmOF9nNTFOT1NnNzNMUzRkRWJBUlJOSTl4Um82cFBVNU9MWlZvcFdT?oc=5",
+    "published": "Sat, 26 Dec 2026 03:34:24 GMT",
+    "fetched_at": "2026-12-26 16:58:37",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "지식재산",
+      "제조업",
+      "IT"
+    ],
+    "keywords": [
+      "국가 IP 수석경제분석관",
+      "국가지식재산위원회",
+      "지식재산",
+      "경제데이터"
+    ],
+    "reason": "국가 차원의 지식재산과 경제 데이터 연계 체계 구축은 장기적으로 무형자산 가치 평가와 산업 경쟁력 강화에 기여하나, 단기 자산시장이나 매크로 변수에 미치는 실질적 영향은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "“이란 전쟁 없었으면 어떡할 뻔”…기후위기 대응의 역설 [이슈+] - 에너지경제신문",
+    "title_ko": "“이란 전쟁 없었으면 어떡할 뻔”…기후위기 대응의 역설",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EOEpqVWJxOGw2UzR1UU9vT2RiMmo3Ti1ZS2ZyeWtDYWJFVEh0WWVaMWxKQ2Z3NDFsZ2hjcTd4b0t6ODUyTnBfd0lTTHpJRDN3R0ozSnYxblMtaWc?oc=5",
+    "published": "Sat, 26 Dec 2026 03:04:08 GMT",
+    "fetched_at": "2026-12-26 16:58:41",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "신재생에너지",
+      "방산"
+    ],
+    "keywords": [
+      "기후위기",
+      "이란 전쟁",
+      "에너지 안보"
+    ],
+    "reason": "지정학적 리스크가 전통 에너지 수요를 지지하는 역설적 상황이 부각되며 에너지 시장의 변동성을 자극하고 있음.",
+    "action_point": "전통 에너지와 신재생에너지 섹터 간의 포트폴리오 비중을 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“적극 입증할 것”…曺 탄핵소추단, ‘격려금·업추비’ 사실조회 비롯 24건 신청",
+    "title_ko": "“적극 입증할 것”…曺 탄핵소추단, ‘격려금·업추비’ 사실조회 비롯 24건 신청",
+    "link": "https://www.mk.co.kr/news/society/12243208",
+    "published": "Sat, 26 Dec 2026 16:37:45 +09:00",
+    "fetched_at": "2026-12-26 16:58:47",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치/정책",
+      "금융지주/은행"
+    ],
+    "keywords": [
+      "조희대",
+      "대법원장",
+      "탄핵소추단",
+      "사법 리스크",
+      "정치적 불확실성"
+    ],
+    "reason": "사법부 수장에 대한 탄핵 추진과 사실조회 신청은 국내 정치적 불확실성을 높이나, 거시경제나 금융시장 전체의 펀더멘털에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "AI로 얼굴 훔친 北 해커들…4억달러 가상화폐 탈취",
+    "title_ko": "AI로 얼굴 훔친 北 해커들…4억달러 가상화폐 탈취",
+    "link": "https://www.mk.co.kr/news/society/12243206",
+    "published": "Sat, 26 Dec 2026 16:30:33 +09:00",
+    "fetched_at": "2026-12-26 16:58:49",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "보안",
+      "가상화폐",
+      "인공지능"
+    ],
+    "keywords": [
+      "북한 해커",
+      "AI 딥페이크",
+      "가상화폐 탈취",
+      "사이버 보안"
+    ],
+    "reason": "AI 기술 악용을 통한 사이버 공격과 가상화폐 탈취가 가중되면서 관련 보안 섹터의 중요성이 부각되는 동시에 가상화폐 시장의 규제 강화 우려가 제기됩니다.",
+    "action_point": "사이버 보안 관련주 비중을 확대하고 가상화폐 거래소 및 지갑 보안 리스크를 점검하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“지갑 꺼내기 무섭다”…겨울 간식 호떡·핫도그·고구마 가격 줄인상",
+    "title_ko": "지갑 꺼내기 무섭다…겨울 간식 호떡·핫도그·고구마 가격 줄인상",
+    "link": "https://www.mk.co.kr/news/society/12243199",
+    "published": "Sat, 26 Dec 2026 15:55:41 +09:00",
+    "fetched_at": "2026-12-26 16:58:53",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "음식료",
+      "유통"
+    ],
+    "keywords": [
+      "밥상물가",
+      "간식가격",
+      "인플레이션"
+    ],
+    "reason": "겨울철 대표 간식류의 가격 인상은 가계의 체감 물가 상승을 부추겨 소비 심리를 위축시키고, 음식료 기업들의 원가 부담 압박을 반영합니다.",
+    "action_point": "음식료 섹터 내 가격 전가력이 높은 대형 브랜드 중심의 포트폴리오 재편을 검토하라."
+  },
+  {
     "source": "Maeil_Business",
     "market": "KR",
     "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
@@ -2638,194 +2825,6 @@
       "사법부 갈등"
     ],
     "reason": "정치적·사회적 갈등 심화는 단기적으로 국내 금융시장의 정치적 불확실성을 높일 수 있으나, 거시경제 지표나 기업 실적에 미치는 직접적인 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
-    "title_ko": "미국의 대중 반도체 수출 규제가 칩 부족을 심화하고 중국의 자립을 가속화할 것이라고 ASML이 경고",
-    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "published": "Tue, 22 Dec 2026 07:57:16 GMT",
-    "fetched_at": "2026-12-22 17:12:53",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "반도체 장비"
-    ],
-    "keywords": [
-      "ASML",
-      "수출 규제",
-      "반도체 부족",
-      "중국 공급망"
-    ],
-    "reason": "미국의 대중국 반도체 장비 규제 강화는 글로벌 공급망 차질과 반도체 수급 불균형을 심화시키는 동시에, 중국의 독자적 장비 개발을 촉진해 장기적으로 글로벌 장비사의 시장 점유율을 위협할 수 있습니다.",
-    "action_point": "중국 매출 비중이 높은 반도체 장비주에 대한 리스크를 점검하고 비중을 축소 검토하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "title_ko": "중국 국채 금리 역대 최저 경신, 일본식 장기 침체 우려 고조",
-    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "published": "Tue, 22 Dec 2026 02:48:32 GMT",
-    "fetched_at": "2026-12-22 17:13:17",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "금융",
-      "부동산",
-      "국채",
-      "소비재"
-    ],
-    "keywords": [
-      "중국 경제",
-      "국채 금리",
-      "일본식 침체",
-      "유동성 함정"
-    ],
-    "reason": "중국의 가계 저축 증가와 기업 투자 부진으로 유동성이 국채로만 몰리며 일본식 장기 침체(Balance Sheet Recession) 진입 우려가 커지고 있어 글로벌 수요 둔화 압력으로 작용합니다.",
-    "action_point": "중국 관련 경기 민감주 및 중국 소비재 비중을 축소하고 안전자산 중심으로 포트폴리오를 재편하십시오."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
-    "title_ko": "테크 랠리의 지속 가능성 점검 속 주가지수 선물 혼조세: 라이브 업데이트",
-    "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-    "published": "Tue, 22 Dec 2026 07:39:58 GMT",
-    "fetched_at": "2026-12-22 17:12:56",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "기술주",
-      "대형주"
-    ],
-    "keywords": [
-      "테크 랠리",
-      "주가지수 선물",
-      "S&P 500"
-    ],
-    "reason": "최근 4거래일 연속 상승에 따른 피로감과 테크 주도의 랠리 지속성에 대한 시장의 경계감이 혼조세를 유발하고 있음.",
-    "action_point": "단기 급등한 기술주 섹터의 추가 매수를 보류하고 포트폴리오 리밸런싱 타이밍을 저울질하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "title_ko": "트럼프, 상원 국방예산안 표결 후 민주당이 이란에게 '희망 증서'를 주었다고 비난",
-    "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-    "published": "Tue, 22 Dec 2026 04:04:18 GMT",
-    "fetched_at": "2026-12-22 17:12:59",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학 리스크"
-    ],
-    "keywords": [
-      "트럼프",
-      "이란",
-      "미국 상원",
-      "국방예산안",
-      "지정학적 리스크"
-    ],
-    "reason": "미 의회의 행정부 견제로 중동 지역의 군사적 불확실성이 지속되며 에너지 가격 변동성과 방산 섹터의 심리에 영향을 미칠 수 있음.",
-    "action_point": "방산주 비중 유지 및 유가 변동성 모니터링"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "코리아넷뉴스 - 정부, 2027년 경제정책방향 발표...3대 민생 분야에 50조원 투입 - 문화체육관광부 한국문화원",
-    "title_ko": "정부, 2027년 경제정책방향 발표...3대 민생 분야에 50조원 투입",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZkw3Qm0waloyVTZtUVZEX3VKYXVKMHdzMkNkUGxzSzBTVUltRDVsWVFiVExnQlQxN19HTVowejNhRzhteFk4WDRHaEozTFJtQkhDZHlFbGV5dzRWU3pWUDdUMkhkWWNER2s0ejZ1UV9yWnRhREdNX1pKUmloN1pKRVduQ09OTVhjcGY4Vjdlb3pmaHpUVXlFek9KWXhVblZoTmJuM2ZtcjRxV0NCdW16UVZjcUJudTE2cEdTZkJtQm5oaGFhaEN3Ri1LbTJWVjNiV1FkMmNJSGs3bnJPVHQ5OEtfU0UxUG85dENZOW5EN0U0VGtzTFE?oc=5",
-    "published": "Tue, 22 Dec 2026 06:17:42 GMT",
-    "fetched_at": "2026-12-22 17:13:47",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "건설",
-      "유통",
-      "내수소비"
-    ],
-    "keywords": [
-      "경제정책방향",
-      "민생",
-      "재정정책"
-    ],
-    "reason": "정부의 대규모 재정 투입은 내수 경기 진작과 특정 민생 관련 섹터에 단기적인 수혜로 작용할 가능성이 높습니다.",
-    "action_point": "정책 수혜가 예상되는 내수 및 민생 관련 섹터의 정책 모멘텀을 주시하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "일본 경제계 ‘정경분리’ 호소에…중국 부총리 “경제·정치는 무관하지 않다” - 한겨레",
-    "title_ko": "일본 경제계 ‘정경분리’ 호소에…중국 부총리 “경제·정치는 무관하지 않다”",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yS2gtMVowR3VxQVhMTVJLNUpvWFVySkJ3N2JXT3BCOGtVNi1yWFlOZWZQMmlvV3hiTURHc0o5clZTRVZmN011OHAwV3lMejJxQmlKRmN2a0ZaRmFQOU1HdHFRbTZKdGl5NWd6aQ?oc=5",
-    "published": "Tue, 22 Dec 2026 07:47:00 GMT",
-    "fetched_at": "2026-12-22 17:13:51",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "한중일 무역",
-      "글로벌 공급망",
-      "중국 관련주"
-    ],
-    "keywords": [
-      "정경분리",
-      "중국 부총리",
-      "일본 경제계",
-      "지정학 리스크"
-    ],
-    "reason": "중국 정부가 경제와 정치를 분리할 수 없다는 입장을 재확인하면서, 동북아시아 내 지정학적 긴장과 공급망 불확실성이 확대될 우려가 있습니다.",
-    "action_point": "중국 관련 매출 비중이 높은 대중국 수출 기업의 리스크 관리 강화"
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "title_ko": "위험의 가격: 허리케인, 전쟁, 엘니뇨 속 보험사의 2027년 전망",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "published": "Tue, 22 Dec 2026 05:53:00 GMT",
-    "fetched_at": "2026-12-22 17:12:42",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "보험",
-      "재보험"
-    ],
-    "keywords": [
-      "상업용 보험",
-      "지정학적 리스크",
-      "자연재해",
-      "아시아 보험료"
-    ],
-    "reason": "지정학적 위기와 재해 위험에도 불구하고 아시아 지역의 상업용 보험료는 하방 압력을 받을 것으로 예상되어 관련 섹터의 수익성에 제한적인 영향을 미칠 것입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-    "title_ko": "엔비디아 젠슨 황 CEO, '신뢰 회복 위해 지치지 않고 일하겠다' 임직원 대상 홀리데이 서한 발송",
-    "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-    "published": "Mon, 21 Dec 2026 20:09:14 GMT",
-    "fetched_at": "2026-12-22 17:12:46",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "반도체",
-      "기술"
-    ],
-    "keywords": [
-      "엔비디아",
-      "젠슨 황",
-      "임직원 서한",
-      "신뢰 회복"
-    ],
-    "reason": "기업 내부 이슈 및 CEO의 리더십 발언으로, 광범위한 매크로 경제나 글로벌 금융시장 전반에 미치는 영향은 제한적이다.",
     "action_point": "해당 없음"
   }
 ]
