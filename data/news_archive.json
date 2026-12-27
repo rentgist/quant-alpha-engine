@@ -2,6 +2,145 @@
   {
     "source": "GoogleNews_Korea",
     "market": "KR",
+    "title": "[2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’ - 스트레이트뉴스",
+    "title_ko": "[2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnQW11bnhvRk9HUEhZRGltTXBIUGpsc19NTTVkUUp4Nzg1WDZCZDBnUm5PZ1hGaHE3czhpSWZ1am5VY3F1bzlqVlg0Ml84Q2xVbWxvemNENlhXYlV5cnl5SWpMN1czTmZYN011dXJJOHdRcjDSAXdBVV95cUxQYXFleUl0OC1oWGczNk1XcW9zSl82QUJyYkVNZ0c5SlZNYTgyN0lFT0NSZFlGcEdBLU9oQUlIbkNYYTVmdmpxSHhEeEozYUdzNXFFOEZ0TVFWaXpnLVU0eGxwZWJpbng4LWpxcWhtVDhraUFBYVJVcw?oc=5",
+    "published": "Sun, 27 Dec 2026 01:49:48 GMT",
+    "fetched_at": "2026-12-27 12:28:37",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "금융",
+      "부동산"
+    ],
+    "keywords": [
+      "경제전망",
+      "반도체",
+      "고금리",
+      "고용"
+    ],
+    "reason": "반도체 수출이 성장을 견인하겠으나 장기화된 고금리와 고용 둔화가 내수 회복을 제약하며 섹터별 차별화가 심화될 것임.",
+    "action_point": "내수 민감주 비중을 줄이고 수출 주도형 반도체 대형주 중심의 포트폴리오 재편을 검토하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 - KBC광주방송",
+    "title_ko": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdEdha0dWb1Z1YlhtUm4tTVBGa0Fzb3hqWnJlZUJxbTlZNDFjM3VPaU9weE94QXdoYXFwS0RidlI5S1hOaWdobkRleDcxd2ZvYTRTcjRzblY0NjRJSmRUOA?oc=5",
+    "published": "Sat, 26 Dec 2026 23:27:01 GMT",
+    "fetched_at": "2026-12-27 12:28:39",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "거시경제"
+    ],
+    "keywords": [
+      "한국 경제",
+      "성장률",
+      "반도체 호황"
+    ],
+    "reason": "반도체 호황에도 불구하고 민간 연구기관의 내년 경제성장률 전망치가 정부 공식 전망을 하회하여 내수 및 전반적 경기 회복 속도에 대한 신중론이 제기됨.",
+    "action_point": "내수 경기 민감주 비중을 축소하고 수출 주도형 대형주 중심의 포트폴리오를 유지하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다 - 연합인포맥스",
+    "title_ko": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZkN0R2tvZURzanJkcVNhYWN3WVZtZ0NKUm9ROGVaWVo2NnpHb19VUTZIUnNhLXR3QTJjVGJYWW1ST1A3WUJMcXc0Qk5IQzVVOFFvVXE0aW9HNWJ6REh2Z1F6RmRqbnVJdGtGekNJWU0?oc=5",
+    "published": "Sun, 27 Dec 2026 03:00:28 GMT",
+    "fetched_at": "2026-12-27 12:28:42",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "거시경제"
+    ],
+    "keywords": [
+      "한국은행",
+      "경제전망",
+      "통화정책"
+    ],
+    "reason": "한국은행의 경제전망 발표 일정 조정은 단순한 스케줄 변경으로 거시경제에 미치는 직접적인 실질적 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "하얗게 비명 지르는 바다… 엘니뇨와 기후위기에 무너지는 산호초 [기후 신호등] - 기후에너지데이터뱅크",
+    "title_ko": "하얗게 비명 지르는 바다… 엘니뇨와 기후위기에 무너지는 산호초 [기후 신호등]",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FdHQ2aU80cnZzbVNhWUIzajFfQVhZV05kRUJkYl9jMm9mS2h0eUZ6Y2I0SFNrcXVUdnNtNkhPOGJ2UXdHY213U3d5MUE0T1NoWU9TbjJHU0ZPTHlyNGc?oc=5",
+    "published": "Sun, 27 Dec 2026 01:10:02 GMT",
+    "fetched_at": "2026-12-27 12:28:45",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "농업",
+      "수산물",
+      "보험"
+    ],
+    "keywords": [
+      "엘니뇨",
+      "기후위기",
+      "산호초",
+      "해수온난화"
+    ],
+    "reason": "엘니뇨와 해수온난화 심화는 글로벌 해양 생태계 파괴뿐만 아니라 수산업 타격 및 기상 이변을 통한 농산물 공급망 불안을 야기할 수 있습니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“원전·AI 데이터센터 설계 특화…글로벌 엔지니어링 기업 도전”",
+    "title_ko": "원전·AI 데이터센터 설계 특화…글로벌 엔지니어링 기업 도전",
+    "link": "https://www.mk.co.kr/news/business/12243486",
+    "published": "Sun, 27 Dec 2026 12:00:00 +09:00",
+    "fetched_at": "2026-12-27 12:28:49",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "원자력",
+      "IT/소프트웨어",
+      "건설/엔지니어링"
+    ],
+    "keywords": [
+      "원전",
+      "AI데이터센터",
+      "엔지니어링",
+      "인프라"
+    ],
+    "reason": "원전 및 AI 데이터센터 등 첨단 인프라 수요 증가에 따른 관련 엔지니어링 섹터의 성장 기대감을 시사함.",
+    "action_point": "원전 및 AI 데이터센터 인프라 관련 중소형 엔지니어링주 수혜 여부 주시"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "밥도 김치도 ‘한 끼만큼’…소용량 즉석밥 비중 4년 새 16%대로",
+    "title_ko": "밥도 김치도 '한 끼만큼'…소용량 즉석밥 비중 4년 새 16%대로",
+    "link": "https://www.mk.co.kr/news/business/12243502",
+    "published": "Sun, 27 Dec 2026 11:43:19 +09:00",
+    "fetched_at": "2026-12-27 12:28:52",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "음식료",
+      "유통"
+    ],
+    "keywords": [
+      "1인가구",
+      "소용량",
+      "즉석밥",
+      "식품업체"
+    ],
+    "reason": "1인 가구 증가에 따른 소비 트렌드 변화로 식품업계의 소용량 제품 포트폴리오 확대가 가속화되고 있으나, 거시경제적 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
     "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스",
     "title_ko": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5",
@@ -2690,145 +2829,5 @@
     ],
     "reason": "주요 공공기관 및 금융기관의 지방 이전은 국가 균형발전 정책의 일환이나, 거시경제 및 금융시장 전반에 미치는 실질적인 영향은 제한적입니다.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 정부, 공공기관 지방이전 계획 발표…농협중앙회 전북행 - 농민신문",
-    "title_ko": "[속보] 정부, 공공기관 지방이전 계획 발표…농협중앙회 전북행",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMlR2bEVuNTdRelZTQ2pESV90c01EWUNOOU0xUEU3aXZUU3cxYk5JaFhhbHYtZnRjTkFxejZxNmQxRXV3UGU0NWk2NXo3bHcxcGtldGowaGx2UQ?oc=5",
-    "published": "Wed, 23 Dec 2026 01:05:00 GMT",
-    "fetched_at": "2026-12-23 10:53:01",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "지방자치"
-    ],
-    "keywords": [
-      "공공기관 지방이전",
-      "농협중앙회",
-      "전북"
-    ],
-    "reason": "농협중앙회의 전북 이전은 해당 지역의 부동산 시장과 지역 경제에는 국지적 호재이나, 전체 거시경제나 금융시장 전반에 미치는 실질적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "[속보] 정부 “한은, 작년 전수조사시 의견제출…‘인지 못해’ 사실 아냐”",
-    "title_ko": "[속보] 정부 “한은, 작년 전수조사시 의견제출…‘인지 못해’ 사실 아냐”",
-    "link": "https://www.mk.co.kr/news/politics/12241056",
-    "published": "Wed, 23 Dec 2026 10:40:31 +09:00",
-    "fetched_at": "2026-12-23 10:53:11",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "정책/환율"
-    ],
-    "keywords": [
-      "한국은행",
-      "정부",
-      "전수조사"
-    ],
-    "reason": "정부와 한국은행 간의 소통 및 정책 공조 관련 마찰음은 단기적으로 금융 정책 신뢰도에 미미한 노이즈로 작용할 수 있으나 실질적인 거시경제 지표나 자산 가격 변동을 유발할 만한 메크로 쇼크는 아님.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-    "title_ko": "미 상원 민주당 의원, 이란 전쟁 관련 헤그세스 국방장관의 의회 증언 요구",
-    "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-    "published": "Tue, 22 Dec 2026 18:44:50 GMT",
-    "fetched_at": "2026-12-23 06:44:54",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "피트 헤그세스",
-      "상원 군사위원회",
-      "이란 전쟁",
-      "지정학적 리스크"
-    ],
-    "reason": "미국의 대외 군사 개입 및 중동 지정학적 긴장감이 고조되면서 방산주 변동성 확대 및 유가 불안정성이 높아질 수 있음.",
-    "action_point": "중동 지정학적 리스크에 대비해 원유 및 방산 관련 자산의 변동성을 주시하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-    "title_ko": "스페이스X, 테스트 비행에서 스타십 부스터와 우주선 회수 최초 성공",
-    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-    "published": "Tue, 22 Dec 2026 21:20:44 GMT",
-    "fetched_at": "2026-12-23 06:44:48",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "우주항공",
-      "방산",
-      "테크"
-    ],
-    "keywords": [
-      "스페이스X",
-      "스타십",
-      "우주항공",
-      "재사용 로켓"
-    ],
-    "reason": "스페이스X의 스타십 완전 재사용 기술 진전은 우주 산업 전반의 비용 절감 가속화 및 민간 우주 경제 확대를 견인할 강력한 촉매제임.",
-    "action_point": "글로벌 우주항공 및 방산 밸류체인 관련주에 대한 장기 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-    "title_ko": "오픈AI와 앤스로픽, 연말 쏟아지는 모델 출시로 2027년의 혼란스러운 국면 예고",
-    "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-    "published": "Tue, 22 Dec 2026 12:54:40 GMT",
-    "fetched_at": "2026-12-23 06:44:52",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "인공지능",
-      "반도체",
-      "소프트웨어"
-    ],
-    "keywords": [
-      "OpenAI",
-      "Anthropic",
-      "AI 모델",
-      "기술 경쟁"
-    ],
-    "reason": "AI 선도 기업들의 가속화된 모델 출시 경쟁은 관련 기술주의 변동성을 확대하고 전력 및 반도체 인프라 수요를 지속적으로 자극할 것입니다.",
-    "action_point": "AI 밸류체인 내 실적 가시성이 높은 상위 기업 중심으로 포트폴리오를 압축하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다 - KBS 뉴스",
-    "title_ko": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRnl5cmVzYXpfT3pCbXp4VERncVhTSWVkeVlJdkRVd1R2LVBIb1NQdW53cHhMc2I5ZTJXRnkwRkJfSF9NbmZRUUN1LVR0WUFFb3JHbXVzVUwzdnc?oc=5",
-    "published": "Tue, 22 Dec 2026 12:36:00 GMT",
-    "fetched_at": "2026-12-23 06:45:06",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "증권",
-      "부동산"
-    ],
-    "keywords": [
-      "경제부총리",
-      "내년 경제전망",
-      "부동산",
-      "증시"
-    ],
-    "reason": "정부의 내년 거시경제 정책 방향과 반도체, 부동산 시장에 대한 정책적 가이던스를 확인할 수 있는 이벤트이나 구체적 수치가 아직 확정되지 않아 영향력은 중립적입니다.",
-    "action_point": "경제부총리 발언 중 내년 부동산 규제 기조와 반도체 지원 정책 내용을 확인하고 대응하라."
   }
 ]
