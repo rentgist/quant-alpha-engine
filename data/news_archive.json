@@ -1,5 +1,290 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Israeli military kills Hezbollah commander, group says",
+    "title_ko": "이스라엘군의 공습으로 헤즈볼라 지휘관 사망",
+    "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "published": "Sun, 27 Dec 2026 07:53:10 GMT",
+    "fetched_at": "2026-12-27 19:50:08",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "항공"
+    ],
+    "keywords": [
+      "이스라엘",
+      "헤즈볼라",
+      "중동 리스크",
+      "지정학적 위기"
+    ],
+    "reason": "중동 지역의 지정학적 긴장이 고조되면서 국제 유가 변동성 확대 및 안전자산 선호 심리가 강화될 수 있습니다.",
+    "action_point": "방산주 비중 유지 및 원유 선물 가격 변동성 모니터링"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[포럼] 트럼프 전쟁과 우리의 대비 - 파이낸셜뉴스",
+    "title_ko": "[포럼] 트럼프 전쟁과 우리의 대비",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zcWRyMHdQTzJqV0xUNmFMY252Y2hHaTZDWTN6RUVlSllCdV85aHJUMGhTR01rdDZuSWoyOXVhX0tmVnAwTjlyV1hZdUxJSWxua0t1WFBUbHhXQQ?oc=5",
+    "published": "Sun, 27 Dec 2026 09:54:07 GMT",
+    "fetched_at": "2026-12-27 19:50:12",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "무역",
+      "환율",
+      "반도체"
+    ],
+    "keywords": [
+      "트럼프",
+      "무역전쟁",
+      "지정학 리스크",
+      "수출"
+    ],
+    "reason": "트럼프 행정부의 보호무역주의와 지정학적 리스크 심화는 대외 의존도가 높은 한국 경제와 수출 중심 기업들의 변동성을 확대시킵니다.",
+    "action_point": "미국 관세 정책에 민감한 수출 주도형 주식 비중을 축소하고 방어주 및 달러 자산 비중을 확대하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "푸틴 만난 러시아 기업인들 \"우크라 전쟁 2년 더\" - 조선일보",
+    "title_ko": "푸틴 만난 러시아 기업인들 \"우크라 전쟁 2년 더\"",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWZOaWNuTDZzU3dQOVViY0JKSi1VUEc1MmVNd2VZZUZBMWZHb2s0b3J6RWI2NFMzN3dfZjcxSWNXYVN3WU8tYzA4dE85MWpyTHY4MzdJLUI5LUt1SVJOSTd5ODRrYm15RHJiOXRoZ29ZQ2pOTFVURFRvRlNWLWN6N1VwY2lzUVlCRFhuZk9NMEdiSFJNZGs1UjNCMng4dw?oc=5",
+    "published": "Sun, 27 Dec 2026 05:43:47 GMT",
+    "fetched_at": "2026-12-27 19:50:16",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "원자재"
+    ],
+    "keywords": [
+      "푸틴",
+      "우크라이나 전쟁",
+      "지정학적 리스크",
+      "에너지 가격"
+    ],
+    "reason": "우크라이나 전쟁의 장기화 가능성이 시사됨에 따라 글로벌 공급망 불안 및 에너지·원자재 가격의 고물가 압력이 지속될 리스크가 확대됨.",
+    "action_point": "방산 및 원자재 관련 자산 비중을 유지하고 지정학적 리스크에 대비한 포트폴리오 헤지를 점검할 것."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[AI 인프라 전쟁] 'AI 은행' 엔비디아, 올해 93조원 투자 - 넘버스",
+    "title_ko": "[AI 인프라 전쟁] 'AI 은행' 엔비디아, 올해 93조원 투자",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTlpqLVBmS201emp3OE5CV0tXU29vazVxNE9FdDVUQjdJWDlaUmZLT1NjY0puV0NHZHNiUFlfUk9McFVjdmZVemFIR0RYWlFMVGs1OUplS202Q2FGMzVUNVBHNGdsU25CaVQw?oc=5",
+    "published": "Sun, 27 Dec 2026 07:21:41 GMT",
+    "fetched_at": "2026-12-27 19:50:19",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "AI 인프라",
+      "데이터센터"
+    ],
+    "keywords": [
+      "엔비디아",
+      "AI 투자",
+      "반도체 밸류체인"
+    ],
+    "reason": "엔비디아의 대규모 설비 투자는 글로벌 AI 인프라 수요가 여전히 견고함을 증명하며, 국내 반도체 및 장비 밸류체인에 실적 호재로 작용합니다.",
+    "action_point": "국내 AI 반도체 및 고대역폭메모리(HBM) 관련 핵심 공급망 기업의 비중을 유지하거나 확대하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "李대통령 “집값 실질가치 이하까지 정부 개입 안 해…망국적 부동산투기 반드시 청산”",
+    "title_ko": "이재명 대통령 “집값 실질가치 이하까지 정부 개입 안 해…망국적 부동산투기 반드시 청산”",
+    "link": "https://www.mk.co.kr/news/realestate/12243770",
+    "published": "Sun, 27 Dec 2026 18:16:21 +09:00",
+    "fetched_at": "2026-12-27 19:50:38",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "건설",
+      "부동산",
+      "은행"
+    ],
+    "keywords": [
+      "부동산",
+      "가격 하락",
+      "시장 개입",
+      "투기 청산"
+    ],
+    "reason": "정부의 인위적 부양책 기대감이 소멸되면서 부동산 하방 압력이 커지고, 이는 관련 건설사 및 PF 대출을 보유한 금융권의 리스크로 전이될 수 있음.",
+    "action_point": "국내 부동산 관련 건설주 및 고위험 PF 노출 금융사의 비중을 축소하고 현금 비중을 확대하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "title_ko": "중국의 유사 자동차 공세로 서구 완성차 업체들이 양면전에 직면하다",
+    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+    "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+    "fetched_at": "2026-12-27 19:50:03",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "자동차",
+      "완성차",
+      "2차전지"
+    ],
+    "keywords": [
+      "중국산 자동차",
+      "BYD",
+      "체리자동차",
+      "지식재산권",
+      "유럽 자동차 시장"
+    ],
+    "reason": "중국 전기차 및 완성차 업체의 공격적인 디자인 유사 차량 출시와 가격 경쟁력이 서구 전통 완성차 업체의 유럽 시장 점유율을 위협하고 있습니다.",
+    "action_point": "유럽 전통 완성차 기업의 비중을 축소하고 글로벌 경쟁력을 갖춘 중국 전기차 공급망 관련주를 주시하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "총궐기 후 탄핵규탄 확산 … 학생총회 소집 100건 넘어",
+    "title_ko": "총궐기 후 탄핵규탄 확산… 학생총회 소집 100건 넘어",
+    "link": "https://www.mk.co.kr/news/society/12243789",
+    "published": "Sun, 27 Dec 2026 19:01:57 +09:00",
+    "fetched_at": "2026-12-27 19:50:27",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "국내 정치",
+      "증권시장"
+    ],
+    "keywords": [
+      "탄핵소추",
+      "대학가",
+      "정치적 불확실성"
+    ],
+    "reason": "정치적 갈등과 사회적 혼란이 심화됨에 따라 국내 금융시장의 투자 심리가 위축되고 원화 자산의 변동성이 확대될 수 있습니다.",
+    "action_point": "국내 정치적 리스크 확대에 따른 원화 자산 변동성 주시"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "고금리·中 부동산 침체에 세계 실질 집값 4년째 하락",
+    "title_ko": "고금리·中 부동산 침체에 세계 실질 집값 4년째 하락",
+    "link": "https://www.mk.co.kr/news/world/12243783",
+    "published": "Sun, 27 Dec 2026 18:47:33 +09:00",
+    "fetched_at": "2026-12-27 19:50:32",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "부동산",
+      "건설",
+      "금융/은행"
+    ],
+    "keywords": [
+      "고금리",
+      "부동산 침체",
+      "실질 집값",
+      "국제결제은행"
+    ],
+    "reason": "글로벌 고금리와 중국의 부동산 침체가 맞물려 실질 주택가격이 4년 연속 하락하며 글로벌 경기 둔화 우려를 심화시키고 있습니다.",
+    "action_point": "글로벌 부동산 및 국내 건설·부동산 PF 관련 자산 비중을 축소하고 리스크 관리를 강화하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "1월 2일 신년 첫주말 직장상사와 만찬…소집한 사람 이름듣자 ‘납득’",
+    "title_ko": "이재용 삼성전자 회장, 1월 2일 주말 사장단 만찬 소집…새해 경영 전략 논의",
+    "link": "https://www.mk.co.kr/news/business/12243776",
+    "published": "Sun, 27 Dec 2026 18:26:16 +09:00",
+    "fetched_at": "2026-12-27 19:50:35",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "IT",
+      "대기업집단"
+    ],
+    "keywords": [
+      "이재용",
+      "삼성전자",
+      "사장단회의",
+      "현장경영"
+    ],
+    "reason": "삼성그룹이 주말까지 반납하며 사장단 회의를 소집한 것은 엄중한 글로벌 경제 상황 속에서 신사업 발굴 및 반도체 초격차 회복을 위한 강력한 비상 경영 의지를 시사합니다.",
+    "action_point": "삼성전자 및 관련 반도체 소부장 밸류체인 기업의 연초 경영 전략 발표 주목"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+    "title_ko": "네타냐후 찬성 시위대, 이스라엘 경찰과 충돌 및 방화 발생",
+    "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+    "published": "Sun, 27 Dec 2026 07:11:01 GMT",
+    "fetched_at": "2026-12-27 19:50:05",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "에너지"
+    ],
+    "keywords": [
+      "이스라엘",
+      "네타냐후",
+      "지정학적 리스크"
+    ],
+    "reason": "이스라엘 내부 정치적 불안과 시위 격화는 중동 지역 지정학적 긴장을 높이나, 글로벌 금융시장 전반에 미치는 직접적인 파급력은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[단독] 투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
+    "title_ko": "[단독] 투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
+    "link": "https://www.mk.co.kr/news/business/12243792",
+    "published": "Sun, 27 Dec 2026 19:29:30 +09:00",
+    "fetched_at": "2026-12-27 19:50:24",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "IT서비스",
+      "보안"
+    ],
+    "keywords": [
+      "개인정보유출",
+      "LG CNS",
+      "투썸플레이스",
+      "사이버보안"
+    ],
+    "reason": "대형 IT 위탁사의 보안 사고로 인해 관련 기업의 신뢰도 하락 및 보안 규제 강화 가능성이 대두됨.",
+    "action_point": "LG CNS 관련 보안 리스크 점검 및 관련 IT 서비스 섹터 변동성 주시"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "대동 인수전에···인도 타페·美 플래티넘 참여 저울질",
+    "title_ko": "대동 인수전에 인도 타페·미국 플래티넘 참여 저울질",
+    "link": "https://www.mk.co.kr/news/business/12243787",
+    "published": "Sun, 27 Dec 2026 18:56:27 +09:00",
+    "fetched_at": "2026-12-27 19:50:30",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "기계",
+      "농기계",
+      "방산/기타"
+    ],
+    "keywords": [
+      "대동",
+      "인수전",
+      "타페",
+      "플래티넘",
+      "경영권"
+    ],
+    "reason": "국내 최대 농기계 업체 대동의 경영권 인수전에 글로벌 SI와 FI가 참여를 저울질하면서 기업 가치 상승 및 주가 변동성 확대 요인으로 작용할 전망입니다.",
+    "action_point": "대동 보유 주주의 단기 주가 변동성 활용 차익 실현 검토 및 M&A 진행 상황 주시"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "[2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’ - 스트레이트뉴스",
@@ -2548,286 +2833,6 @@
       "선거제도 개편"
     ],
     "reason": "일본 정치권의 구조조정 및 행정 효율화 신호이나, 글로벌 자산 시장이나 거시경제 지표에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
-    "title_ko": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
-    "link": "https://www.mk.co.kr/news/economy/12241757",
-    "published": "Wed, 23 Dec 2026 22:28:35 +09:00",
-    "fetched_at": "2026-12-24 01:08:25",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "정부/정책"
-    ],
-    "keywords": [
-      "한국은행",
-      "세종 이전",
-      "중앙은행 독립",
-      "한은 노조"
-    ],
-    "reason": "한국은행의 물리적 이전 및 독립성 논란은 행정적 효율성과 정책 신뢰도에 영향을 줄 수 있으나, 통화정책의 본질적 방향성에 미치는 거시경제적 파급효과는 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump says 'no immediate plan' for new military action against Iran",
-    "title_ko": "트럼프, 이란에 대한 새로운 군사 행동은 '즉각적인 계획 없다'고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-    "published": "Wed, 23 Dec 2026 03:11:07 GMT",
-    "fetched_at": "2026-12-23 17:01:57",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "국제유가"
-    ],
-    "keywords": [
-      "트럼프",
-      "이스라엘",
-      "이란",
-      "지정학적 리스크"
-    ],
-    "reason": "이스라엘 총리의 이란 타격 촉구에도 불구하고 트럼프가 즉각적인 군사 행동에 선을 그으면서 중동 지역의 확전 우려가 완화되고 유가 급등 압력이 둔화됨.",
-    "action_point": "에너지 섹터 단기 변동성에 유의하며 원유 및 방산 관련 자산 비중 조절 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-    "title_ko": "2027년 선거 슈퍼사이클에서 미국의 대외 관계와 글로벌 질서가 시험대에 오를 것",
-    "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-    "published": "Wed, 23 Dec 2026 07:17:30 GMT",
-    "fetched_at": "2026-12-23 17:02:00",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "글로벌 매크로",
-      "국채"
-    ],
-    "keywords": [
-      "선거 슈퍼사이클",
-      "글로벌 질서",
-      "지정학적 리스크"
-    ],
-    "reason": "전 세계적인 대규모 선거 일정은 글로벌 정책 불확실성을 높이고 안전자산 선호 심리와 지정학적 변동성을 확대하는 요인입니다.",
-    "action_point": "지정학적 리스크 헤지를 위해 포트폴리오 내 안전자산 비중을 점검하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Japan’s megabanks are betting billions on India’s credit boom",
-    "title_ko": "일본의 대형 은행들, 인도의 신용 붐에 수십억 달러 베팅",
-    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    "published": "Wed, 23 Dec 2026 05:07:39 GMT",
-    "fetched_at": "2026-12-23 17:02:08",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "금융",
-      "은행"
-    ],
-    "keywords": [
-      "일본",
-      "인도",
-      "신용붐",
-      "해외투자"
-    ],
-    "reason": "일본 대형 은행들의 인도 시장 대규모 투자는 인도 금융 섹터의 성장성을 시사하며, 아시아 신흥국 시장으로의 글로벌 유동성 흐름에 긍정적 영향을 미칩니다.",
-    "action_point": "인도 금융 및 내수 관련 성장주에 대한 비중 확대 가능성 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-    "title_ko": "오픈AI의 '웨딩' 보고서, AI 의인화의 위험성 보여준다고 전문가들 경고",
-    "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-    "published": "Wed, 23 Dec 2026 04:45:19 GMT",
-    "fetched_at": "2026-12-23 17:02:16",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "소프트웨어 및 AI",
-      "빅테크"
-    ],
-    "keywords": [
-      "오픈AI",
-      "AI 의인화",
-      "인공지능 규제",
-      "AI 윤리"
-    ],
-    "reason": "AI 기술의 의인화가 사용자 신뢰 왜곡과 책임 소재 불분명 문제를 야기할 수 있어 향후 규제 강화로 이어질 수 있으나 단기적인 매크로 충격은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 헌재, 첫 재판소원서 대법원 판결 취소‥\"재판받을 권리 침해\" - MBC 뉴스",
-    "title_ko": "[속보] 헌재, 첫 재판소원서 대법원 판결 취소‥\"재판받을 권리 침해\"",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDbGZwUEZGbVQ4a1g4TzBuR0ZmLUlGRm0tcXpHQm9oN1ZCTFhtdldtZ0dLRmhBVjhpbkJPd01IRER4dkR1Q2F5b3ZUSWd6X255VW90RmZoQW1XeERrcFZaRVdWLUdUWFlaUmhfdjlCV194RVJBV0docNIBeEFVX3lxTFBYWGVGSV9mbFJ0SXhVd0hrR3pGcDRuNXVjeHY4c0dWUFdDUkJlNVplaUZxYkJkYVdDRGc4blNDcTEyaWFZM2NJS3Z3YnQyUFV6QnZnMVJLZGJZZFR4MHNvSmhoYTBXckR0X0Y1V2hTdHF6S0pseWp2Rw?oc=5",
-    "published": "Wed, 23 Dec 2026 06:34:36 GMT",
-    "fetched_at": "2026-12-23 17:02:28",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "법률 서비스",
-      "금융"
-    ],
-    "keywords": [
-      "헌법재판소",
-      "대법원",
-      "재판소원",
-      "위헌"
-    ],
-    "reason": "사법부 내 권한 다툼 및 법적 안정성 변화와 관련된 이슈이나, 거시경제나 특정 투자 자산의 가격 변동에 직접적인 영향을 미치지 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "title_ko": "트럼프, AI 반도체 대중국 수출 통제 법안 서명 여부에 유보적 입장 표명",
-    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "published": "Tue, 22 Dec 2026 22:38:03 GMT",
-    "fetched_at": "2026-12-23 10:52:40",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "트럼프",
-      "AI 반도체",
-      "수출 통제",
-      "중국"
-    ],
-    "reason": "대중국 반도체 수출 통제 강화 법안에 대한 불확실성이 지속되며 관련 기술주의 변동성이 확대될 수 있습니다.",
-    "action_point": "AI 반도체 및 관련 공급망 기업의 지정학적 리스크 모니터링 및 변동성 대비."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
-    "title_ko": "연준 선호 물가 지표 발표 앞두고 기술주 매도세 속 주가지수 선물 소폭 상승",
-    "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-    "published": "Wed, 23 Dec 2026 00:44:50 GMT",
-    "fetched_at": "2026-12-23 10:52:43",
-    "sentiment": "중립",
-    "importance": 4,
-    "sectors": [
-      "기술주",
-      "금융",
-      "채권"
-    ],
-    "keywords": [
-      "연준",
-      "인플레이션",
-      "PCE",
-      "금리",
-      "기술주"
-    ],
-    "reason": "연준의 금리 경로를 결정할 핵심 인플레이션 지표 발표를 앞두고 관망세가 짙어지며 기술주 변동성이 확대되고 있습니다.",
-    "action_point": "물가 지표 발표 전까지 기술주 신규 매수를 보류하고 변동성에 대비하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-    "title_ko": "수요일 주요 주식 뉴스: 다음 거래일 시장을 움직일 요인들",
-    "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-    "published": "Wed, 23 Dec 2026 00:08:45 GMT",
-    "fetched_at": "2026-12-23 10:52:50",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "S&P 500",
-      "AI 칩 수출 통제",
-      "반도체 매도세"
-    ],
-    "reason": "미 의회의 AI 칩 수출 통제 법안 통과로 반도체 주식들이 매도세를 보이며 S&P 500의 4일 연속 랠리가 중단되었습니다.",
-    "action_point": "반도체 섹터 비중 축소 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "title_ko": "앤트로픽의 양자 컴퓨터 관련 연구 발표 이후 비트코인 상승세",
-    "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    "published": "Wed, 23 Dec 2026 00:08:53 GMT",
-    "fetched_at": "2026-12-23 10:52:48",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "가상자산",
-      "테크",
-      "AI"
-    ],
-    "keywords": [
-      "비트코인",
-      "앤트로픽",
-      "양자컴퓨팅",
-      "보안"
-    ],
-    "reason": "AI 발전이 비트코인 네트워크 보안을 위협할 것이라는 시장의 우려가 앤트로픽의 연구 결과로 완화되면서 투자 심리가 개선됨.",
-    "action_point": "가상자산 포트폴리오 내 비트코인 보유 비중 유지."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "경제계 “내년 경제정책방향 환영”…규제·노동·사업재편 후속책 주문 - 기후에너지데이터뱅크",
-    "title_ko": "경제계 “내년 경제정책방향 환영”…규제·노동·사업재편 후속책 주문",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xcU1kZHlSRU5GZUVPN2xCdHI2TjZQbDh3M0JvX282TDVoa1QwY3FILXJvbU02RUpVVHg5SEFiQXJJUXhLcUoxd1ktdU1GYTdsREo2MlVSU2VicDNBekE?oc=5",
-    "published": "Wed, 23 Dec 2026 00:48:22 GMT",
-    "fetched_at": "2026-12-23 10:52:53",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "경제정책",
-      "지주사",
-      "대기업"
-    ],
-    "keywords": [
-      "경제정책방향",
-      "규제완화",
-      "노동개혁",
-      "사업재편"
-    ],
-    "reason": "정부의 친기업적 경제정책 방향에 대해 경제계가 환영 의사를 밝히며 규제 혁파와 노동 개혁 등의 후속 조치를 요구하여 향후 국내 기업 투자 심리에 우호적 영향을 미칠 것으로 예상됨.",
-    "action_point": "규제 완화 및 노동 개혁 수혜가 기대되는 국내 대기업 및 지주사 중심의 정책 수혜주를 선별하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 새마을금고는 대구로…마사회는 경북, 공항공사 충북 이전 - 연합뉴스TV",
-    "title_ko": "[속보] 새마을금고는 대구로…마사회는 경북, 공항공사 충북 이전",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdWRDZi14M0E2aXp4SkZuQ2NoUXFUSC0yYjVrM2tJM1RGa1IxeFJZUE9OdnJZR3lkMXJHM28tdER2RXgzRnN0U2pDTzJ1TGJRbUJGbHhpNlR6a1UxRDU2ZDkybHN2S0U?oc=5",
-    "published": "Wed, 23 Dec 2026 01:06:00 GMT",
-    "fetched_at": "2026-12-23 10:52:57",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "부동산",
-      "지방 이전 공공기관"
-    ],
-    "keywords": [
-      "새마을금고",
-      "한국마사회",
-      "한국공항공사",
-      "지방 이전"
-    ],
-    "reason": "주요 공공기관 및 금융기관의 지방 이전은 국가 균형발전 정책의 일환이나, 거시경제 및 금융시장 전반에 미치는 실질적인 영향은 제한적입니다.",
     "action_point": "해당 없음"
   }
 ]
