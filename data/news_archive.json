@@ -2,6 +2,172 @@
   {
     "source": "GoogleNews_Korea",
     "market": "KR",
+    "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범 - KB Think",
+    "title_ko": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYkNIWHdIQXVqZ3ZkbDI1NUQxeUVVSWZ0Ulh2cEhoUjZzbmpnc2J2dUJ5YkdYVUl3Y1FxRThQTUFfYmJvSXVNSENTQ0txUGR0RDRHWlB1VklXeV9Fa3dHNE4xZ0QySjhGLUJIWVV4V1NBdw?oc=5",
+    "published": "Mon, 28 Dec 2026 00:00:01 GMT",
+    "fetched_at": "2026-12-28 10:50:32",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "금융",
+      "환율"
+    ],
+    "keywords": [
+      "미이란전쟁",
+      "워시호",
+      "지정학적 리스크",
+      "국제유가",
+      "통화정책"
+    ],
+    "reason": "중동 지정학적 리스크 고조는 에너지 가격 급등과 공급망 교란을 유발하며, 글로벌 인플레이션 압박을 재차 높여 위험자산 회피 심리를 자극합니다.",
+    "action_point": "에너지 및 방산 섹터 비중을 유지하고 원유 수급 불안에 따른 포트폴리오 헷지(Hedge) 전략을 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[단독]美국채 줄이고 금 쌓는 중국…대만해협 위기 대비 ‘경제 요새’ 구축 - 문화일보",
+    "title_ko": "[단독] 美국채 줄이고 금 쌓는 중국…대만해협 위기 대비 ‘경제 요새’ 구축",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KdDNDRXkwMXM3cDZ3eFN4UU9PZDNvUVpSTzVMUFpmV0FqNmlUSzdkajJfV2NyNDlNdGEwR2VydHd5US1Mbzk1N19DNGtrRWRu?oc=5",
+    "published": "Mon, 28 Dec 2026 00:26:53 GMT",
+    "fetched_at": "2026-12-28 10:50:41",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "귀금속",
+      "채권",
+      "방위산업"
+    ],
+    "keywords": [
+      "미국채",
+      "금",
+      "중국",
+      "대만해협",
+      "지정학적 리스크"
+    ],
+    "reason": "중국의 미국 국채 매각과 대규모 금 매입은 달러 패권 약화 우려를 심화시키고 안전자산(금) 가격의 구조적 상승 압력을 가중시키며, 대만해협 지정학적 긴장을 고조시킵니다.",
+    "action_point": "포트폴리오 내 금 등 안전자산 비중을 확대하고 미국 국채 및 달러화 익스포저를 점진적으로 축소하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump says he will let export-control bill become law without his signature",
+    "title_ko": "트럼프, 서명 없이 반도체 수출 통제 법안 발효 허용 방침",
+    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "published": "Sun, 27 Dec 2026 22:58:31 GMT",
+    "fetched_at": "2026-12-28 10:50:15",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "기술주"
+    ],
+    "keywords": [
+      "트럼프",
+      "반도체 수출 통제",
+      "법안 자동 발효"
+    ],
+    "reason": "미국의 대중국 반도체 수출 통제가 법제화되면서 글로벌 반도체 공급망의 불확실성이 커지고 국내 반도체 관련 기업들의 대중국 수출 타격이 가시화됨.",
+    "action_point": "중국 매출 비중이 높은 반도체 장비 및 칩 제조사 비중 축소 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+    "title_ko": "2026년 마지막 거래주 앞두고 주가지수 선물 하락세",
+    "link": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+    "published": "Mon, 28 Dec 2026 01:00:19 GMT",
+    "fetched_at": "2026-12-28 10:50:21",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "기술주",
+      "반도체"
+    ],
+    "keywords": [
+      "인플레이션",
+      "대중국 규제",
+      "미중 갈등",
+      "주가지수 선물"
+    ],
+    "reason": "인플레이션 우려가 지속되는 가운데 미국이 대중국 기술 규제를 강화하면서 미중 지정학적 긴장이 고조되어 증시 하방 압력으로 작용하고 있습니다.",
+    "action_point": "미중 갈등 수혜가 예상되는 방어주 중심으로 포트폴리오를 재편하고 대중국 노출도가 높은 기술주 비중을 축소하십시오."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[아시아경제-리얼미터 12월 4주 차 정기조사 주간 동향] 李 대통령 국정수행 긍정 평가 31.6%(2.3%P↑) 국힘 45.7%(1.0%P↑), 민주 31.7%(0.4%P↑) - 리얼미터",
+    "title_ko": "[아시아경제-리얼미터 12월 4주 차 정기조사] 대통령 국정수행 긍정 평가 31.6%·국민의힘 45.7%·더불어민주당 31.7%",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOcnFDNk9lWVNHTzB6d05fZkpyeWk1QVc2QVp0MnJaN0lVNWVWUlFEVEY0WGpFOEhlV1MtWnZOZWE0X1V0dE9DSzFBaVhnS1JVWGQ0RUNtOXY4c0NOVnlMOE1EeUxscnVxcVhQRDNhX3A3d2pGNTRPVmd5eFZFRU54MXhVNDlvR3ZJX3RwZC1mU3RvcEFBaFVNaUpKWDRJUE5mMVZtajFPRXJCWWJ3cVdsbnNDVjNMdXcyNXNLMzZ5U3BqRUdCWjNwRUVPaWR1SHVRMUcxNUE3SnlBVlpSd29LZGVrUUF3WWNhcm5pREQtT2dlY1VGVjRkcFZCZEpyWVBzd0NWX3VxLXR6SE5zY1dKU3ZKVFYwSHMxUUlqZGM1NE9qSXktWVhOMk9HYzljLVM2WFNWdVRtNGdfVmE4?oc=5",
+    "published": "Mon, 28 Dec 2026 00:41:55 GMT",
+    "fetched_at": "2026-12-28 10:50:29",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치",
+      "국내증시"
+    ],
+    "keywords": [
+      "리얼미터",
+      "국정수행",
+      "정당지지도",
+      "대통령"
+    ],
+    "reason": "국내 정치 지지도 변동은 단기적인 국내 정책 기대감이나 정치 테마주에 미미한 영향을 줄 수 있으나, 거시경제나 자산시장 전반에 미치는 실질적 파급력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "\"이미 전쟁은 충분\"…트럼프 쿠바 공격설에 마가도 반기 - 전남일보|진일보",
+    "title_ko": "\"이미 전쟁은 충분\"…트럼프 쿠바 공격설에 마가도 반기",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nbG8yRlFoWk4tUXpjYjZsNnR3ekZnTl84NUVVSjE1bTFrNVR4NVpiUl92YmJoSzZXNVlRcy1wUXJfcFRJbDFpOWhlZ0VMVXY3SlBialBfUTZHZzhEbVBFMVI5T2hzT25LTUU3VXplSQ?oc=5",
+    "published": "Sun, 27 Dec 2026 22:42:34 GMT",
+    "fetched_at": "2026-12-28 10:50:37",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "에너지"
+    ],
+    "keywords": [
+      "트럼프",
+      "쿠바",
+      "MAGA",
+      "지정학적 리스크"
+    ],
+    "reason": "트럼프 진영 내부의 쿠바 관련 개입설에 대해 지지층(MAGA) 일부가 반대 의사를 표명했으나, 구체적인 정책 집행 리스크로 이어지기엔 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "문체부, 내년 7대 사회문화 트렌드 발표…AI·가족·경제생활 등 - KBS 뉴스",
+    "title_ko": "문체부, 내년 7대 사회문화 트렌드 발표…AI·가족·경제생활 등",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rRDdKZ0NlaC1mTTd3b3JkdlVLWU04ZTZnUWhTVzdjcVg4andDN0dPeGNzUGxxbU1hMmVCWVdRZ0h2VDRqTDNUX3RTbnRYRl91VzFSZVBZNXZSUnM?oc=5",
+    "published": "Mon, 28 Dec 2026 01:32:00 GMT",
+    "fetched_at": "2026-12-28 10:50:39",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "인공지능",
+      "미디어",
+      "소비재"
+    ],
+    "keywords": [
+      "사회문화 트렌드",
+      "AI",
+      "경제생활",
+      "문체부"
+    ],
+    "reason": "정부의 내년 사회문화 트렌드 발표는 장기적인 산업 방향성을 제시하나, 단기 자산 시장에 미치는 직접적인 매크로 충격은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
     "title": "[P.O.W.E.R 리포트] ③ W - 이익 갉아먹은 전쟁(War) - 대한경제",
     "title_ko": "[P.O.W.E.R 리포트] ③ W - 이익 갉아먹은 전쟁(War)",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1UWJyOE5mMEg1ODg2U2NJTmoxVU9CVkh4NmsybkJMdUM4emhIVkpHb2xSOXJiaDZaN1BHMUUxU0JQcExpc2Z5dG5lT19qYmFWd3FIZ2NwQ3pOelc2NFJobzRDbnY0UW5SZ3JBWExKTUg3T2s?oc=5",
@@ -2655,169 +2821,5 @@
     ],
     "reason": "미중 간 관세 휴전 연장으로 글로벌 교역 불확실성이 완화되어 위험자산 선호 심리가 회복되고 수출 중심 국가에 긍정적으로 작용합니다.",
     "action_point": "수출 및 글로벌 공급망 관련 대형주 비중을 유지하고 반도체 및 자동차 섹터 반등세를 활용하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-    "title_ko": "미·중 반도체 휴전 연장 및 관련주 강세에 힘입어 주가 선물 상승: 연말 랠리 견인",
-    "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-    "published": "Thu, 24 Dec 2026 00:23:53 GMT",
-    "fetched_at": "2026-12-24 11:03:44",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "기술주"
-    ],
-    "keywords": [
-      "미중 무역협상",
-      "반도체",
-      "연말 랠리",
-      "주가 선물"
-    ],
-    "reason": "미·중 간 반도체 무역 갈등의 일시적 유예(휴전 연장)가 투자 심리를 개선하여 연말 증시 상승 랠리에 우호적인 환경을 제공하고 있습니다.",
-    "action_point": "반도체 및 대형 기술주 중심의 비중 유지 또는 추가 상승 모멘텀 활용."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-    "title_ko": "SK하이닉스, AI 및 반도체 분야에 100억 달러 투자 계획 발표",
-    "link": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
-    "published": "Thu, 24 Dec 2026 01:32:32 GMT",
-    "fetched_at": "2026-12-24 11:03:49",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "인공지능"
-    ],
-    "keywords": [
-      "SK하이닉스",
-      "AI",
-      "반도체",
-      "투자",
-      "펀드"
-    ],
-    "reason": "SK하이닉스의 대규모 신사업 투자는 장기적으로 글로벌 AI 및 반도체 공급망에 긍정적 영향을 미치나, 단기적으로는 자본 지출 증가에 따른 재무 부담을 모니터링할 필요가 있음.",
-    "action_point": "SK하이닉스 및 관련 반도체 소부장 밸류체인 기업의 수혜 여부 점검."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "title_ko": "인도 뉴스레터: 세계 최대 디지털 시장 중 하나, 어린이의 소셜미디어 및 AI 사용 제한 추진",
-    "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-    "published": "Wed, 23 Dec 2026 23:58:09 GMT",
-    "fetched_at": "2026-12-24 11:03:42",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "빅테크",
-      "인터넷/미디어",
-      "인공지능"
-    ],
-    "keywords": [
-      "인도",
-      "소셜미디어",
-      "AI 규제",
-      "아동 보호"
-    ],
-    "reason": "인도의 아동 대상 디지털 및 AI 규제 강화는 글로벌 빅테크 기업들의 인도 시장 내 성장성 및 수익성에 단기적 부담으로 작용할 수 있습니다.",
-    "action_point": "인도 시장 매출 비중이 높은 글로벌 빅테크 기업들의 규제 리스크를 모니터링 하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "title_ko": "톰 리, 주가와 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보수 패키지 옹호",
-    "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-    "published": "Thu, 24 Dec 2026 00:40:47 GMT",
-    "fetched_at": "2026-12-24 11:03:54",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "암호화폐",
-      "테크"
-    ],
-    "keywords": [
-      "톰 리",
-      "비트마인",
-      "이더리움",
-      "경영자 보수"
-    ],
-    "reason": "주요 크립토 관련 자산의 부진 속에서 과도한 경영진 보수 논란이 발생하며 가상자산 투자 심리에 부정적 영향을 미침.",
-    "action_point": "크립토 관련주 및 연계 자산의 변동성 확대에 주의하고 리스크 관리 강화."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 대법 \"최태원, 노소영에 재산분할 9440억 원 지급\" 확정 - JTBC",
-    "title_ko": "[속보] 대법 '최태원, 노소영에 재산분할 9440억 원 지급' 확정",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82d25CMDViT0x3ekEyS0x3bk15Mk5wZy1kOFpKcXdnUDJ0dHBGRXZnRlZlS29LMzhSNVdoUGxwUUlmdjdMdUpteVFMTVp4UzZVbjBZRQ?oc=5",
-    "published": "Thu, 24 Dec 2026 01:27:00 GMT",
-    "fetched_at": "2026-12-24 11:04:01",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "지주사",
-      "IT/통신"
-    ],
-    "keywords": [
-      "최태원",
-      "노소영",
-      "재산분할",
-      "SK"
-    ],
-    "reason": "최태원 SK그룹 회장의 대규모 재산분할 확정은 개인 및 오너 일가의 자산 재편 이슈이나, 이미 시장에 장기간 반영되어 SK그룹 지배구조나 주가에 미치는 매크로적 충격은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 코스피, 1.34% 오른 5,293.32 개장 - 연합뉴스TV",
-    "title_ko": "[속보] 코스피, 1.34% 오른 5,293.32 개장",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6QlJ3LTRXdm42V3ZkUTJtNHZ5RVhib1Q2a3NldW1STUNSQ0VrdTlkZHhfajA2eFNqQUFLSFYyT0QzUmFXTGNJa1dwMnZIZ0NNR202aG4waDVILUFBVjBwVnlUb0ZxajQ?oc=5",
-    "published": "Thu, 24 Dec 2026 00:13:00 GMT",
-    "fetched_at": "2026-12-24 11:04:11",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "국내 주식",
-      "코스피"
-    ],
-    "keywords": [
-      "코스피",
-      "개장",
-      "상승세"
-    ],
-    "reason": "국내 증시가 강세로 출발하며 투자 심리가 개선되고 있으나, 단순 지수 상승으로 거시경제 전반에 미치는 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\" - MBC 뉴스",
-    "title_ko": "[속보] 미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWGNWaU5ObGNld0FFQjlaNXNiRDJyQ2xUMzZXOE5JLTBzRXZxUmRxVk5CcXFSZ004UVlvbUVWZVItVmZUNmxQR2l1VWZKSUxybVRGc2hORURtSkdfSGxCVngwZFJydElFODBYazdkcnpmNEZoN1HSAXZBVV95cUxPSHpsaVhoZXd6cTJoeDJiTW9MTVhERm16dWstTFNGNzFDREFucG1pRXE1Q29NZmNBVnVSQUtqYU5sdXRtM2hGSUNja0ZVaVhPdHZHQTR5d0JPZmtoRTRwamJtNEk4bDZReVJweENZT28yLS1nYXl3?oc=5",
-    "published": "Wed, 23 Dec 2026 21:01:52 GMT",
-    "fetched_at": "2026-12-24 06:43:21",
-    "sentiment": "호재",
-    "importance": 5,
-    "sectors": [
-      "무역",
-      "글로벌 증시",
-      "반도체",
-      "수출입"
-    ],
-    "keywords": [
-      "미중 무역협상",
-      "무역휴전",
-      "미 재무부",
-      "관세 연장"
-    ],
-    "reason": "미·중 간 무역 갈등이 일시적으로 유예되면서 글로벌 공급망 불확실성이 완화되고 위험자산 투자 심리에 긍정적으로 작용함.",
-    "action_point": "글로벌 수출주 및 중국 관련 민감 섹터의 단기 반등을 활용해 포트폴리오 리스크를 점검하라."
   }
 ]
