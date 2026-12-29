@@ -2,6 +2,277 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
+    "title_ko": "연준 의사록 공개 앞두고 10년물 미 국채 금리 5.06% 상회",
+    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "published": "Tue, 29 Dec 2026 19:12:58 GMT",
+    "fetched_at": "2026-12-30 04:24:38",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "채권",
+      "주식",
+      "부동산",
+      "금융"
+    ],
+    "keywords": [
+      "국채금리",
+      "연방준비제도",
+      "통화정책",
+      "금리인상"
+    ],
+    "reason": "국채 금리 급등은 자본조달 비용을 증가시켜 주식 및 부동산 등 위험자산 전반에 밸류에이션 압박을 가하고 시장 변동성을 확대합니다.",
+    "action_point": "고금리 장기화에 대비해 주식 포트폴리오 내 듀레이션이 긴 성장주 비중을 축소하고 현금성 자산 비중을 확대하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+    "title_ko": "미국의 강화된 반도체 규제로 워싱턴과 베이징의 무역 휴전이 시험대에 오르다",
+    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+    "published": "Tue, 29 Dec 2026 04:42:42 GMT",
+    "fetched_at": "2026-12-30 04:24:41",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "반도체",
+      "기술",
+      "방위산업"
+    ],
+    "keywords": [
+      "반도체 규제",
+      "미중 무역분쟁",
+      "수출 통제"
+    ],
+    "reason": "미국의 대중국 반도체 수출 통제 강화는 양국 간 무역 긴장을 재고조시켜 글로벌 공급망 불안 및 기술주 전반의 변동성을 확대할 것입니다.",
+    "action_point": "미중 무역 갈등 심화에 대비해 중국 매출 비중이 높은 반도체 및 테크 관련주의 리스크 관리를 수행하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+    "title_ko": "항공유 부족부터 AI 광풍까지: 2026년 글로벌 시장을 정의한 8개의 차트",
+    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+    "published": "Tue, 29 Dec 2026 12:03:33 GMT",
+    "fetched_at": "2026-12-30 04:24:29",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "인공지능",
+      "에너지",
+      "귀금속",
+      "채권"
+    ],
+    "keywords": [
+      "AI 붐",
+      "이란 전쟁",
+      "글로벌 시장",
+      "원유",
+      "금"
+    ],
+    "reason": "이란 전쟁과 AI 열풍이 2026년 원유, 금, 정부 채권, 엔비디아 등 주요 자산 가격 형성에 미친 거시적 영향을 회고하는 결산성 기사입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+    "title_ko": "중국, 미국산 대두 대거 매입… 연간 2,500만 톤 구매 목표 임박",
+    "link": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+    "published": "Tue, 29 Dec 2026 12:53:48 GMT",
+    "fetched_at": "2026-12-30 04:24:32",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "농산물",
+      "곡물",
+      "무역"
+    ],
+    "keywords": [
+      "대두",
+      "중국",
+      "미중 무역",
+      "농산물"
+    ],
+    "reason": "중국의 미국산 대두 수입 확대는 양국 간 무역 긴장 완화 시그널로 작용하며 관련 농산물 시장과 수출 기업에 긍정적입니다.",
+    "action_point": "곡물 및 농산물 관련 원자재 ETF 및 관련주 동향 주시"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "민주당 “트럼프의 불법 전쟁”…예산·감독권으로 군사작전 제동 예고 - 경향신문",
+    "title_ko": "민주당 “트럼프의 불법 전쟁”…예산·감독권으로 군사작전 제동 예고",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uZmR1NHNld3hmUEhPUmZSSnpXaUwyUU11cXkyS1REQXROcG8zNkRabTFuNXIyUnlRVTVBVUN0NThndHFWNWUwcnYyZnJvYWlvengyQ0psLUJRZ9IBX0FVX3lxTE9pck5KbGZPSVZsRE15aWZfVENBanJsZFlFQWpnTnNQUFJZeXFQbmlwWnpLWENabkQ4cmtUWXRZT3o0VFdBR1E4VHBQbG0wY0V4V3RWcl92ZG5ldS1vOVdj?oc=5",
+    "published": "Tue, 29 Dec 2026 08:45:00 GMT",
+    "fetched_at": "2026-12-30 04:25:05",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "정치/정책"
+    ],
+    "keywords": [
+      "미국 민주당",
+      "트럼프",
+      "군사작전",
+      "예산",
+      "지정학적 리스크"
+    ],
+    "reason": "미국 민주당이 트럼프 행정부의 군사작전에 대해 예산과 감독권으로 제동을 걸겠다고 예고하면서 정치적 불확실성이 높아지고 있으나, 단기적으로 글로벌 실물 경제나 자산 시장에 미치는 직접적 충격은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
+    "title_ko": "경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
+    "link": "https://www.mk.co.kr/news/stock/12245604",
+    "published": "Wed, 30 Dec 2026 00:24:27 +09:00",
+    "fetched_at": "2026-12-30 04:25:16",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "증권",
+      "금융"
+    ],
+    "keywords": [
+      "대만 증시",
+      "시가총액",
+      "AI",
+      "배당",
+      "기업 밸류업"
+    ],
+    "reason": "대만 증시가 AI 수혜와 주주환원을 바탕으로 한국 증시 대비 높은 밸류에이션을 받는 구조적 차이를 시사하며, 국내 자본시장 개혁 및 밸류업 프로그램의 필요성을 강조함.",
+    "action_point": "고배당 및 AI 밸류체인 중심의 국내 우량주 선별 투자 강화"
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "title_ko": "2026년은 예측 시장의 분수령이었다. 2027년에는 무엇이 기다리고 있는가",
+    "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+    "published": "Tue, 29 Dec 2026 14:51:07 GMT",
+    "fetched_at": "2026-12-30 04:24:21",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "핀테크",
+      "미디어/엔터테인먼트"
+    ],
+    "keywords": [
+      "예측시장",
+      "스포츠베팅",
+      "규제",
+      "미국 의회"
+    ],
+    "reason": "스포츠 기반의 예측 시장 성장이 규제 당국과 의회의 법적 판단에 따라 새로운 국면을 맞이할 수 있으나, 거시경제 전반에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보",
+    "title_ko": "2026 전남광주 경제 10대 뉴스: 반도체·해상풍력 부상, 주택·석유화학·유통 부진",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USFZNYjAwMS1OQW1faGlVeTY4anQwUHdzVnlPVjFGdmxCSExweGpoRTZVUzdtRmp4bDMtbHlGTDRBbUcyd3pibEcwU0xGR3dRMWVuRzZBQUhpc3JmY3BlcnR4bDg4eGV6UmV4TTZHVQ?oc=5",
+    "published": "Tue, 29 Dec 2026 16:00:00 GMT",
+    "fetched_at": "2026-12-30 04:24:53",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "신재생에너지",
+      "건설/부동산",
+      "석유화학",
+      "유통"
+    ],
+    "keywords": [
+      "전남광주 경제",
+      "반도체",
+      "해상풍력",
+      "석유화학",
+      "부동산"
+    ],
+    "reason": "지역 경제의 구조적 변화를 보여주는 뉴스로, 특정 산업의 희비가 엇갈리나 거시경제 전반에 미치는 파급력은 국지적임.",
+    "action_point": "석유화학 및 지방 주택 관련 자산 비중을 축소하고 반도체 및 신재생에너지 섹터 선별 접근."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 - 로봇신문",
+    "title_ko": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51YXFPbDVWbFpFeHJTVlA2MjlHSy01TjBCZ1FmLXBJUDFPaF8ySy1TTDNUZzVISlRnVFpnTXpUUWN5QXdZczI5WHJJZDlkNjBzT0xnUHZFX0NpODRyMkNWbFBZbmozQVNmbkhuSg?oc=5",
+    "published": "Tue, 29 Dec 2026 17:48:38 GMT",
+    "fetched_at": "2026-12-30 04:25:01",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "로봇",
+      "드론",
+      "AI"
+    ],
+    "keywords": [
+      "이카리스크 랩스",
+      "피지컬 AI",
+      "저전력 반도체",
+      "로봇용 반도체"
+    ],
+    "reason": "엣지 AI 및 로봇·드론 산업의 핵심 부품인 저전력 반도체 기술 발전은 관련 하드웨어 섹터의 성장 모멘텀을 강화합니다.",
+    "action_point": "로봇 및 온디바이스 AI 관련 반도체 소부장 기업 선별적 수혜 모니터링"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "국내 4경제단체장 신년사 “AI 혁신·투자 확대로 성장 온기 나누자” - 재외동포신문",
+    "title_ko": "국내 4경제단체장 신년사 \"AI 혁신·투자 확대로 성장 온기 나누자\"",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUGtxaTJaVU9aUmhpMGNpV1ZMaF9rTkNiV2xvSHc0M0pmMkhBNndBeXF5VmdLbTZwaHVENWF6WUtIamt5UmpJU2w0YUF3N0xIbmNkcHltaUNNbHNFRE41MWxzbmQxN1lsWWtKTg?oc=5",
+    "published": "Tue, 29 Dec 2026 12:13:06 GMT",
+    "fetched_at": "2026-12-30 04:25:08",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "인공지능",
+      "IT",
+      "반도체"
+    ],
+    "keywords": [
+      "경제단체장",
+      "신년사",
+      "AI혁신",
+      "설비투자"
+    ],
+    "reason": "정부와 경제단체의 AI 및 설비투자 확대 의지 표명은 관련 섹터의 중장기 모멘텀에는 우호적이나, 단순 신년사로 단기적인 실질 자산가격 변동에 미치는 영향은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가 하락장 방어",
+    "title_ko": "[2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가 하락장 방어",
+    "link": "https://www.mk.co.kr/news/stock/12245594",
+    "published": "Wed, 30 Dec 2026 00:02:13 +09:00",
+    "fetched_at": "2026-12-30 04:25:20",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "금융",
+      "자산운용"
+    ],
+    "keywords": [
+      "대만증시",
+      "AI생태계",
+      "ROE",
+      "개인투자자",
+      "ETF"
+    ],
+    "reason": "대만 증시는 TSMC 외에도 탄탄한 AI 밸류체인과 높은 ROE를 바탕으로 하락장 방어력을 입증하며 글로벌 자금 유입의 모범 사례를 보여주고 있습니다.",
+    "action_point": "국내 증시 내 고ROE 및 밸류체인 우수 종목 중심의 포트폴리오 재편 검토"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "title_ko": "트럼프, 이란의 대화 의지 의문 제기에 미국이 호르무즈 해협을 '완벽히 통제'하고 있다고 발언",
     "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
@@ -2576,264 +2847,5 @@
     ],
     "reason": "대출 규제 및 금리 고등화 여파로 서울 핵심지 고가 아파트 중심의 가격 하락세가 뚜렷해지며 주택 시장 전반의 투자 심리가 위축되고 있음.",
     "action_point": "서울 수도권 주택 매수 타이밍을 내년 이후로 늦추고 유동성 자산 비중 유지"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
-    "title_ko": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZTdUcll4elRpZ2JvTFVTbURubjlTZklwZDNaT0ZmU3hSdUtRa3FBdFpzeFhoZThxS19uWHpZVTZCTWRxYUk3ZWJjcWh6NWd6dHBZeVY1aVRrZEhnOWxtNDBIZ2lsZw?oc=5",
-    "published": "Sat, 26 Dec 2026 00:00:00 GMT",
-    "fetched_at": "2026-12-26 10:55:35",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "부동산"
-    ],
-    "keywords": [
-      "똘똘한한채",
-      "부동산정책",
-      "주택시장"
-    ],
-    "reason": "부동산 시장의 양극화 현상과 언론 보도 이면의 착시 효과를 다룬 분석 기사로, 거시경제나 금융시장에 직접적인 충격을 주지는 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-    "title_ko": "핀란드, 이번 주 초 격추한 비행물체는 러시아 순항미사일일 가능성이 높다고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-    "published": "Fri, 25 Dec 2026 16:38:12 GMT",
-    "fetched_at": "2026-12-26 06:45:38",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학적 리스크 관련 자산"
-    ],
-    "keywords": [
-      "핀란드",
-      "러시아",
-      "순항미사일",
-      "지정학적 리스크"
-    ],
-    "reason": "나토(NATO) 회원국 영공 내로 러시아 미사일이 진입해 격추된 사건으로, 유럽 내 지정학적 긴장감이 고조되며 안전자산 선호 심리가 강화될 것입니다.",
-    "action_point": "유럽 지정학적 리스크 확대에 대비해 방산주 비중을 점검하고 안전자산 비중을 확대하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 - Chosunbiz",
-    "title_ko": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
-    "published": "Fri, 25 Dec 2026 21:00:00 GMT",
-    "fetched_at": "2026-12-26 06:45:50",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "채권",
-      "금융"
-    ],
-    "keywords": [
-      "반도체",
-      "물가",
-      "금리",
-      "글로벌 경제"
-    ],
-    "reason": "반도체 가격 상승 및 수요 확대로 인해 전반적인 물가 압력이 가중되면서, 주요국 중앙은행의 금리 인하 기대감이 약화되고 글로벌 금리 변동성이 확대될 수 있음.",
-    "action_point": "고금리 장기화 가능성에 대비해 채권 듀레이션을 축소하고 성장주 비중을 점검하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
-    "title_ko": "어디서 코스닥 투자했다 말도 못해… 올해 코스피 24%, 코스닥 -20%",
-    "link": "https://www.mk.co.kr/news/stock/12243088",
-    "published": "Sat, 26 Dec 2026 06:35:09 +09:00",
-    "fetched_at": "2026-12-26 06:46:04",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "코스닥",
-      "중소형주",
-      "벤처캐피탈"
-    ],
-    "keywords": [
-      "코스닥 부진",
-      "자금조달 위축",
-      "연기금 순매수 감소",
-      "부실기업 퇴출 지연"
-    ],
-    "reason": "코스닥 시장의 구조적 침체와 자금 조달 기능 저하로 인해 중소형 성장주의 투자 매력이 급감하고 시장 양극화가 심화되고 있습니다.",
-    "action_point": "코스닥 중소형주 비중을 축소하고 실적이 검증된 코스피 우량주 위주로 포트폴리오를 재편하십시오."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
-    "title_ko": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
-    "link": "https://www.mk.co.kr/news/economy/12243086",
-    "published": "Sat, 26 Dec 2026 06:23:47 +09:00",
-    "fetched_at": "2026-12-26 06:46:11",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "미국 빅테크",
-      "가상자산",
-      "중국 관련주"
-    ],
-    "keywords": [
-      "누리엘 루비니",
-      "빅테크",
-      "기준금리",
-      "중국 경제",
-      "비트코인"
-    ],
-    "reason": "미국 빅테크의 이익 창출력과 연준의 고금리 장기화 가능성이 미국 자산으로의 쏠림 현상을 심화시키는 반면, 중국 경제는 과잉 생산과 잠재성장률 하락 압력에 직면함.",
-    "action_point": "미국 빅테크 중심의 포트폴리오 유지를 검토하고 중국 관련 자산 비중은 보수적으로 접근하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요 - 경향신문",
-    "title_ko": "[경제뭔데] 산타는 코스닥 시장에 선물을 두고 갔을까요",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE3WVpsT1BOOW1GR3k0eXJOR0RER1NEQWdtUnNTMVVHOTk2dVB2OWtzTXVxdFFmc3J3cXZ0UE1nUmt1bUFXUkV4eUI1WG9ZUWhwZmEwanBJ?oc=5",
-    "published": "Fri, 25 Dec 2026 21:00:00 GMT",
-    "fetched_at": "2026-12-26 06:45:55",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "국내증시",
-      "코스닥"
-    ],
-    "keywords": [
-      "산타랠리",
-      "코스닥",
-      "연말증시"
-    ],
-    "reason": "연말 코스닥 시장의 계절성 효과(산타랠리) 여부를 점검하는 내용으로, 실질적인 매크로 충격보다는 심리적 요인에 국한된 가십성 기사임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "운전석 돌리면 거실, 온돌까지 깔았다…2억4000만원 국산차의 승부수",
-    "title_ko": "운전석 돌리면 거실, 온돌까지 깔았다…2억4000만원 국산차의 승부수",
-    "link": "https://www.mk.co.kr/news/business/12243087",
-    "published": "Sat, 26 Dec 2026 06:34:17 +09:00",
-    "fetched_at": "2026-12-26 06:46:08",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "자동차",
-      "전기차",
-      "이차전지"
-    ],
-    "keywords": [
-      "제네시스",
-      "GV90",
-      "네오룬",
-      "전기차 실내공간",
-      "프리미엄 차량"
-    ],
-    "reason": "전기차 플랫폼 특성을 활용한 프리미엄 실내 공간 혁신은 고부가가치 차량의 마진 개선 및 브랜드 프리미엄 강화를 견인합니다.",
-    "action_point": "프리미엄 전장 부품 및 자율주행·실내 인테리어 관련 수혜주 선별 매수"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
-    "title_ko": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
-    "published": "Fri, 25 Dec 2026 11:20:00 GMT",
-    "fetched_at": "2026-12-26 01:06:42",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "중국 관련주",
-      "경기민감주",
-      "원자재"
-    ],
-    "keywords": [
-      "인민일보",
-      "중국 경제",
-      "성장세",
-      "경제 비관론"
-    ],
-    "reason": "중국 당국이 경기 침체 우려를 공식 반박하며 시장 심리 방어에 나섰으나, 실질적인 경기 부양책이나 펀더멘털 개선 증거가 부족해 제한적 영향에 그칠 것임.",
-    "action_point": "중국 경기 민감주 및 관련 펀드 추가 매수 자제 및 관망 유지"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다 - 전자신문",
-    "title_ko": "미 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mSWZGeUNfekNXNkg1RUVfdGc3dzVVN0s4OGttbC10MXR4Tm5HYzctbXpPTGlEY1ViQV9mZUNVS2dtSW5GTHlwZ2twTmFxUQ?oc=5",
-    "published": "Fri, 25 Dec 2026 04:40:51 GMT",
-    "fetched_at": "2026-12-26 01:07:01",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "사이버보안",
-      "방위산업"
-    ],
-    "keywords": [
-      "사이버작전",
-      "민간협력",
-      "미국방부"
-    ],
-    "reason": "미국의 공세적 사이버 작전 확대와 민간 참여 증가는 관련 보안 및 방산 기업의 수주 증가와 실적 개선으로 이어질 가능성이 높습니다.",
-    "action_point": "국내외 사이버보안 및 방산 관련주 수혜 여부 점검 및 비중 확대 검토"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
-    "title_ko": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
-    "link": "https://www.mk.co.kr/news/economy/12243070",
-    "published": "Fri, 25 Dec 2026 21:14:16 +09:00",
-    "fetched_at": "2026-12-26 01:07:25",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "고용",
-      "내수",
-      "정부정책"
-    ],
-    "keywords": [
-      "청년실업",
-      "일자리 감소",
-      "내수 침착",
-      "정규직"
-    ],
-    "reason": "청년층 중심의 양질의 민간 일자리 급감과 고용시장 경색은 가계소득 위축으로 이어져 내수 경기 회복을 둔화시키는 요인으로 작용합니다.",
-    "action_point": "내수 소비재 및 경기 민감 섹터의 비중을 축소하고 방어주 위주로 포트폴리오를 재편하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
-    "title_ko": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
-    "link": "https://www.mk.co.kr/news/it/12243067",
-    "published": "Fri, 25 Dec 2026 20:32:06 +09:00",
-    "fetched_at": "2026-12-26 01:07:38",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "클라우드",
-      "IT보안",
-      "소프트웨어"
-    ],
-    "keywords": [
-      "네이버클라우드",
-      "해킹",
-      "개인정보유출",
-      "공공클라우드"
-    ],
-    "reason": "클라우드 서비스 보안 취약점 노출로 인해 관련 IT 기업들의 신뢰도 하락 및 보안 규제 강화가 예상됨.",
-    "action_point": "클라우드 및 보안 관련주 리스크 관리 및 보안 솔루션 기업 수혜 여부 모니터링"
   }
 ]
