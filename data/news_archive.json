@@ -1,5 +1,170 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "title_ko": "트럼프, 이란의 대화 의지 의문 제기에 미국이 호르무즈 해협을 '완벽히 통제'하고 있다고 발언",
+    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "published": "Tue, 29 Dec 2026 05:17:31 GMT",
+    "fetched_at": "2026-12-29 20:51:10",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "해운/물류"
+    ],
+    "keywords": [
+      "호르무즈 해협",
+      "지정학적 리스크",
+      "원유 공급",
+      "트럼프"
+    ],
+    "reason": "호르무즈 해협의 지정학적 긴장 고조는 국제 유가 변동성을 확대하고 글로벌 공급망 불안을 자극하여 안전자산 선호 심리를 강화합니다.",
+    "action_point": "에너지 섹터 및 방산 관련주 비중을 점검하고 유가 변동성에 대비하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Markets shrug off U.S. strike on Cuba",
+    "title_ko": "시장, 미국의 쿠바 공습에 무반응으로 일관",
+    "link": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+    "published": "Tue, 29 Dec 2026 11:05:10 GMT",
+    "fetched_at": "2026-12-29 20:51:14",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학"
+    ],
+    "keywords": [
+      "미국",
+      "쿠바",
+      "지정학적 리스크",
+      "트럼프 행정부"
+    ],
+    "reason": "미국의 쿠바 공습으로 지정학적 긴장감이 고조되었으나, 트럼프 행정부의 향후 정책 불확실성에도 불구하고 글로벌 금융시장의 즉각적인 충격은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "2027 경제정책방향 - 넓어진 녹색 지원, 커진 통상 리스크 - 법률신문",
+    "title_ko": "2027 경제정책방향 - 넓어진 녹색 지원, 커진 통상 리스크",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sZ3RXYlBEektNQUlwb3dVMWJvMFc2VUR2ZG9fWjRBcUlPVlNMbXFJUnF6QWkyUVg3RlhGUnFBNnR0eEl4cjNLcWFzZEpsLXhRNWhLU0JzcnJxd0ZXRWxkcGxCa080d05HaXJubWdB0gFyQVVfeXFMT3k5OGQtT1NEd3p3bnl6OUlpdHNKUkRHTzk3V2dKRHEtOUhIVEN6dXRReGF0alVLTDNNSVV1RUZmbElIa1FwTkJxVVN2OS1ITGYxTFFYc0J6dXNCcEM0OVh1NTZodTBaZm9CbVYxRlhyeTFB?oc=5",
+    "published": "Tue, 29 Dec 2026 05:28:05 GMT",
+    "fetched_at": "2026-12-29 20:51:29",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "신재생에너지",
+      "무역/상사",
+      "대외경제"
+    ],
+    "keywords": [
+      "2027 경제정책방향",
+      "녹색 지원",
+      "통상 리스크"
+    ],
+    "reason": "정부의 녹색산업 지원 확대는 관련 섹터에 호재이나, 대외 통상 리스크 확대는 수출 중심의 국내 거시경제에 부담으로 작용함.",
+    "action_point": "친환경 정책 수혜주를 선별하고 수출 비중이 높은 대형주에 대한 통상 리스크 모니터링을 강화하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로 - KDI 경제교육정보센터",
+    "title_ko": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Nbm5reTluOTFvVGRKTVpQTXVQN1dWWDlWcVBNRzk1aE5QS2ZCWG95TWtpVzBVVmxZbDFUenBLY0FRN0xEMHViNGZSOHctZkFzeWRXazBFcHM3aWFoQW9jSDRsbk4wbTN2UVZr?oc=5",
+    "published": "Tue, 29 Dec 2026 11:02:42 GMT",
+    "fetched_at": "2026-12-29 20:51:19",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "정유",
+      "화학"
+    ],
+    "keywords": [
+      "석유수급",
+      "비축유",
+      "석유최고가격제",
+      "에너지위기"
+    ],
+    "reason": "향후 에너지 수급 위기 발생 시 정부의 가격 통제 및 비축유 방출 등 정책적 개입 가능성을 시사하는 연구 보고서로, 중장기 원유 시장 및 관련 섹터의 정책 리스크를 점검하게 함.",
+    "action_point": "에너지 및 정유 섹터 투자 시 정부 규제 정책 변화 모니터링 강화"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일 - KBS 뉴스",
+    "title_ko": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YR3hEVFVhTUg0d0tfQkVvcHRrT3lhSzFDVHJvN0ptZkhKRFVKWkRWdGpSWGRoNFNhRElKV3RXSGRBbUxlYm9HTVUtaXRSRlNYeWJRLWN0cFhsMEJUdHl6TWs5LVZZUQ?oc=5",
+    "published": "Tue, 29 Dec 2026 08:12:00 GMT",
+    "fetched_at": "2026-12-29 20:51:24",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치/정책",
+      "국내 금융시장"
+    ],
+    "keywords": [
+      "대법원장",
+      "탄핵심판",
+      "사법부"
+    ],
+    "reason": "사법부 수장의 탄핵 심판 진행은 정치적 불확실성을 높일 수 있으나, 거시경제 및 금융시장 자산 가격에 미치는 직접적인 실물 경제적 충격은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라” - 경향신문",
+    "title_ko": "[속보] 헌재, 조희대 측에 '이재명 사건 예외적 신속 기일지정 이유 밝혀달라' - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45OTBDVk5WaWhpc2E1c3lEQS05ZzhDZFRvZlhRazdteHJHWVVjR2NyUE5VanJhc1dLQXhGNGZqMXJERHU5blE4RGU4LWZJZGF6ckNzLXFvc2g3Z9IBX0FVX3lxTE9ENk5PU29HSkFDbzF3MGV3QUFva2YweWZZZE9BQnEyM1VWWnZnYWZoS2pueU9nSVVSd3NiRGRSdEVYUUF4cF9zcGxvc3duVWdFclQyYjF4TUI0MUowS0g4?oc=5",
+    "published": "Tue, 29 Dec 2026 07:36:00 GMT",
+    "fetched_at": "2026-12-29 20:51:27",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "정치",
+      "국내증시"
+    ],
+    "keywords": [
+      "헌재",
+      "조희대",
+      "이재명",
+      "사법 리스크"
+    ],
+    "reason": "국내 정치 및 사법 리스크와 관련된 뉴스로, 거시경제나 금융시장 전반에 미치는 직접적인 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+    "title_ko": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+    "link": "https://www.mk.co.kr/news/economy/12245420",
+    "published": "Tue, 29 Dec 2026 19:45:54 +09:00",
+    "fetched_at": "2026-12-29 20:51:38",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "소비재",
+      "유통",
+      "내수주"
+    ],
+    "keywords": [
+      "소득세",
+      "과세표준",
+      "스텔스 증세",
+      "실질소득",
+      "감세"
+    ],
+    "reason": "소득세 과세표준 상향 조정은 중하위 소득자의 세부담을 완화하여 가처분 소득을 소폭 증가시키나, 거시경제 및 금융시장에 미치는 영향은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "GoogleNews_Korea",
     "market": "KR",
     "title": "베네수엘라→이란→쿠바…궁지 몰린 트럼프 ‘전쟁 돌려막기’ - 중앙일보",
@@ -2670,168 +2835,5 @@
     ],
     "reason": "클라우드 서비스 보안 취약점 노출로 인해 관련 IT 기업들의 신뢰도 하락 및 보안 규제 강화가 예상됨.",
     "action_point": "클라우드 및 보안 관련주 리스크 관리 및 보안 솔루션 기업 수혜 여부 모니터링"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-    "title_ko": "AI가 사이버 공격을 가속화하고 있다. 익숙한 공격 수법들이 반복된다",
-    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-    "published": "Fri, 25 Dec 2026 12:00:01 GMT",
-    "fetched_at": "2026-12-26 01:06:33",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "사이버보안",
-      "소프트웨어",
-      "정보기술"
-    ],
-    "keywords": [
-      "인공지능",
-      "사이버보안",
-      "해킹",
-      "IT보안"
-    ],
-    "reason": "AI 기술의 발전이 사이버 공격을 고도화하고 있으나, 전통적인 침입 수법이 병행되어 관련 보안 솔루션 수요가 구조적으로 증가할 전망이다.",
-    "action_point": "사이버보안 및 엔터프라이즈 소프트웨어 섹터의 실적 수혜주 선별 매수 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "산타 온 가자 성당 옆에서 '쾅'‥\"마지막 전쟁 속 성탄이길\" - MBC 뉴스",
-    "title_ko": "산타 온 가자 성당 옆에서 '쾅'‥\"마지막 전쟁 속 성탄이길\"",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRTdfUW1FWnZaOHhRTWlycExlOHRtNll0S2Jxdi1UdGptNDV6SWxJMGdyU3Z4elRiWldCZUtvMV9hbC1aaV9xS2FQNEg0NXVYa29hZ2RDaDJubjJBVVlEQXFDRFNNQXdmQUhyVXdyb2Y1R1hKckF4NVlR0gF6QVVfeXFMTi1iYlBSQ0JkQkJMNktkTG1QS2FsS2paWUVwSU1kNUR6U2tjcVdZWHlNUXdfcC11V1d5OWc5ZzNoaW5VeGdzRGlJYUF3a1Mwc3RWM3FDeFNZZWY5Nl9DcUV2OHBkRUdBYk4zRk9NMFlCbVh6bFpRXzFnUUE?oc=5",
-    "published": "Fri, 25 Dec 2026 11:09:59 GMT",
-    "fetched_at": "2026-12-26 01:06:52",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방산",
-      "에너지"
-    ],
-    "keywords": [
-      "가자지구",
-      "중동전쟁",
-      "지정학적 리스크"
-    ],
-    "reason": "중동 지역의 지정학적 긴장이 지속되고 있으나, 글로벌 금융시장에 직접적인 추가 충격을 주기보다는 인도주의적 측면의 국지적 이슈로 작용하고 있음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”",
-    "title_ko": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”",
-    "link": "https://www.mk.co.kr/news/business/12243069",
-    "published": "Fri, 25 Dec 2026 21:12:27 +09:00",
-    "fetched_at": "2026-12-26 01:07:32",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "정유",
-      "에너지"
-    ],
-    "keywords": [
-      "석유최고가격제",
-      "정유업계",
-      "손실보전",
-      "배임논란"
-    ],
-    "reason": "정부가 석유 최고가격제에 따른 정유업계의 손실 보전액을 실제 손해액의 절반에도 못 미치는 수준으로 확정하면서, 정유사의 수익성 악화 및 정책 불확실성이 확대됨.",
-    "action_point": "정유 섹터 비중 축소 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-    "title_ko": "중국 증시, 미국의 강화된 반도체 규제 여파로 2개월래 최악의 주간 하락세 기록",
-    "link": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-    "published": "Fri, 25 Dec 2026 05:23:17 GMT",
-    "fetched_at": "2026-12-25 17:40:23",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "기술주",
-      "중국 증시"
-    ],
-    "keywords": [
-      "미중 갈등",
-      "반도체 규제",
-      "리스크 회피",
-      "중국 증시"
-    ],
-    "reason": "미국의 대중국 반도체 규제 강화 우려가 투자 심리를 위축시키며 중국 증시의 하방 압력을 높이고 글로벌 기술주 전반에 부정적 영향을 미치고 있습니다.",
-    "action_point": "중국 관련 기술주 및 반도체 섹터의 비중을 축소하고 리스크 관리를 강화하십시오."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-    "title_ko": "구리 가격 하락에도 2050년까지 3,320억 달러 규모의 광산 투자 부족 직면",
-    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-    "published": "Fri, 25 Dec 2026 02:26:05 GMT",
-    "fetched_at": "2026-12-25 17:40:25",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "원자재",
-      "광업",
-      "산업재"
-    ],
-    "keywords": [
-      "구리",
-      "공급 부족",
-      "원자재 투자",
-      "광산"
-    ],
-    "reason": "단기적인 가격 하락에도 불구하고 장기적인 구조적 공급 부족이 예상되어 향후 원자재 시장의 가격 상방 압력으로 작용할 것임.",
-    "action_point": "구리 및 원자재 관련 장기 인프라 펀드 분할 매수 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-    "title_ko": "이스라엘 총리 아이젠코트, 미 민주당 지도부 제프리스·슈머와 통화해 관계 재설정 도모",
-    "link": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-    "published": "Fri, 25 Dec 2026 05:49:54 GMT",
-    "fetched_at": "2026-12-25 17:40:29",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "지정학"
-    ],
-    "keywords": [
-      "이스라엘",
-      "미국 민주당",
-      "외교 관계"
-    ],
-    "reason": "이스라엘 새 총리와 미국 민주당 지도부 간의 관계 개선 시도는 중동 지정학적 불확실성을 완화할 수 있으나, 단기적으로 금융 시장에 미치는 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명? - 에너지경제신문",
-    "title_ko": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5",
-    "published": "Fri, 25 Dec 2026 00:47:03 GMT",
-    "fetched_at": "2026-12-25 10:59:30",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "반도체",
-      "IT/기술",
-      "외교/지정학"
-    ],
-    "keywords": [
-      "트럼프",
-      "반도체 수출금지",
-      "무역전쟁",
-      "미중 갈등"
-    ],
-    "reason": "미국의 대중국 반도체 수출 규제 강화 및 무역전쟁 우려는 글로벌 공급망을 타격하고 국내 반도체 수출 기업들의 실적 불확실성을 급격히 높임.",
-    "action_point": "반도체 섹터 비중 축소 검토"
   }
 ]
