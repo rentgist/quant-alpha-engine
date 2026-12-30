@@ -1,5 +1,247 @@
 [
   {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "title_ko": "연준 의사록, 추가 금리 인상 시사 및 일부 위원들의 빅스텝 가능성 열어둬",
+    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "published": "Wed, 30 Dec 2026 19:43:41 GMT",
+    "fetched_at": "2026-12-31 07:34:46",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "증권",
+      "은행",
+      "부동산",
+      "성장주"
+    ],
+    "keywords": [
+      "연준",
+      "기준금리",
+      "통화긴축",
+      "의사록"
+    ],
+    "reason": "연방공개시장위원회(FOMC) 의사록에서 인플레이션 억제를 위한 추가 금리 인상과 더 큰 폭의 인상 가능성이 제기되어 글로벌 유동성 축소 압력이 강화될 것임.",
+    "action_point": "주식 포트폴리오 내 고밸류에이션 성장주 비중을 축소하고 현금성 자산 비중을 확대하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“수일 내 대규모 군사작전 재개 검토”…트럼프, 이란 문제로 안보팀 소집",
+    "title_ko": "“수일 내 대규모 군사작전 재개 검토”…트럼프, 이란 문제로 안보팀 소집",
+    "link": "https://www.mk.co.kr/news/world/12246627",
+    "published": "Thu, 31 Dec 2026 07:10:22 +09:00",
+    "fetched_at": "2026-12-31 07:35:24",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공",
+      "해운"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "군사작전",
+      "지정학적 리스크",
+      "유가"
+    ],
+    "reason": "중동 지역 지정학적 긴장 고조는 국제유가 급등 및 공급망 차질을 유발하여 글로벌 인플레이션 압력을 높이고 위험자산 투자 심리를 위축시킵니다.",
+    "action_point": "방산 및 에너지 섹터 비중을 확대하고 변동성 확대에 대비해 포트폴리오 내 안전자산 비중을 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "쿠바 공습에 '전쟁권한' 공방…\"의회 승인\" vs \"대통령 권한\" - VOA 한국어 홈페이지",
+    "title_ko": "쿠바 공습에 '전쟁권한' 공방… 의회 승인 vs 대통령 권한",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4taHdrd3M1NmVoQ1NQTFJjMDFIS0VIdGdfU3duNFF6OXU5Z3E3QVJWRUNvci1DUUFjSkUxNVVvWGJJcU5XeWx0UW9WRTN3Wm9TcG5Mdm5lWEtRNzRfSnlVUkFDdjlFMkxjYnZ2SFN6cjhweVlEOFV1Q2Yyb0NLZ9IBgAFBVV95cUxOQTVhalN0X1BXd1ZxLUZRU0tmLVF6ZF9CNVMzQk16R1E4Wm9LN1Y3bExJekNDVXMxeFRUUWZJblRQQXZhOUlBMUtzbWQ0U3pGNngwS0hnU2EyQ1A0a19ZMFVPdTZ1clpxV2RrTFBrT2Z6OWNGMzV3a3NNakRaTllJaA?oc=5",
+    "published": "Wed, 30 Dec 2026 16:58:31 GMT",
+    "fetched_at": "2026-12-31 07:35:00",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "지정학 리스크"
+    ],
+    "keywords": [
+      "쿠바",
+      "전쟁권한",
+      "지정학적 리스크",
+      "미국 정치"
+    ],
+    "reason": "미국의 군사 행동과 관련된 행정부와 의회 간의 권한 공방은 대외 정책 불확실성을 높이고 글로벌 지정학적 긴장을 고조시켜 안전자산 선호 심리를 자극합니다.",
+    "action_point": "방산 및 안전자산 비중을 점검하고 지정학적 리스크 확산에 대비하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "국제유가, 중동긴장에도 미 재고 급증에 3% 안팎 급락 - MBC 뉴스",
+    "title_ko": "국제유가, 중동 긴장에도 미 재고 급증에 3% 안팎 급락",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YdFJnUFg1ZWJEUG5tNXlYaFdlMjNaRk83aElsMHg3Ty10NjZqYm55QXZaTkdpbGVQOE5fWjNaVVhCLUEwb0tjYldldG82dU8wenBycUlkdTJ3YmR6WkRaMUhicVpnVkZpUWNOOEE2SUs3cjBmZ2fSAXZBVV95cUxQNWIxMXQ5QzFoWjlmUXVWRkR5a1VoMWRSUEtsaTNUbGFObllXa1l2OXY1Mm9vWG9lTkh5dnhHS0djNGFHcXBiU2lwWUdnalU0ZjNLX19mWkdCU1VOSEc1M1JMYks0cVBZYndKa2lyb2w1ZlVOQzZB?oc=5",
+    "published": "Wed, 30 Dec 2026 21:14:46 GMT",
+    "fetched_at": "2026-12-31 07:35:13",
+    "sentiment": "호재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "항공",
+      "운송",
+      "화학"
+    ],
+    "keywords": [
+      "국제유가",
+      "미국 원유 재고",
+      "중동 긴장",
+      "인플레이션"
+    ],
+    "reason": "중동 지정학적 리스크에도 불구하고 미국 원유 재고가 급증하면서 유가가 하락해 인플레이션 압력을 완화시키는 요인으로 작용합니다.",
+    "action_point": "항공 및 운송 섹터의 비용 절감 수혜주를 매수 관점으로 주시하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "title_ko": "예측 시장 트레이더들, 2027년 금리 전망 두고 의견 엇갈려",
+    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    "published": "Wed, 30 Dec 2026 19:47:49 GMT",
+    "fetched_at": "2026-12-31 07:34:42",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "금융",
+      "채권"
+    ],
+    "keywords": [
+      "금리 전망",
+      "예측 시장",
+      "기준금리"
+    ],
+    "reason": "중장기 금리 경로에 대한 시장의 불확실성이 커지며 변동성을 자극할 수 있으나, 단기 정책 방향에 미치는 영향은 제한적이다.",
+    "action_point": "장기 채권 듀레이션 확대 전략을 보류하고 금리 스와프 및 연준 발언을 주시하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Google says the Gemini hack was material. It hasn’t said why",
+    "title_ko": "구글, 제미니 해킹 사태가 '중대 사안'이라고 밝혀... 이유는 미공개",
+    "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+    "published": "Wed, 30 Dec 2026 18:24:15 GMT",
+    "fetched_at": "2026-12-31 07:34:55",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "테크",
+      "소프트웨어",
+      "보안"
+    ],
+    "keywords": [
+      "구글",
+      "제미니",
+      "해킹",
+      "SEC"
+    ],
+    "reason": "알파벳이 AI 모델 관련 보안 침해를 SEC 공시를 통해 중대 사안으로 분류하면서, AI 기술 보안 리스크와 규제 준수 비용에 대한 우려가 확산될 수 있음.",
+    "action_point": "테크 및 AI 관련주의 단기 보안 리스크 모니터링 및 빅테크 포트폴리오 리스크 점검"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "미국인 58% “쿠바 공습 반대”… 민주 “돈줄 막아 트럼프 전쟁 제동” - 동아일보",
+    "title_ko": "미국인 58% “쿠바 공습 반대”… 민주 “돈줄 막아 트럼프 전쟁 제동”",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PQzR6dnh2UXhnZVlPVk1mZUNJSzRiZV9OS1RyUUxTUDIwNnB0S2NycHZVWnZqSGU4TFR5TFVkSXVBdzFXZTE0TFMyaEFMRnF2Y3pUM1hqRUFhYUpMZHVnYVNZWC10MThybEI0eUxKeXNCQkXSAWZBVV95cUxPR1VMVVhEbTZyUlF2UDRUdnQ0eVBfM2xfUEtiMnZBaVJoR0hNQ00xZ1M1QTA1T0RCa18zLUJxMEN6UkZXWm45azYzcDlrQ3NOWHpMTFJyazI2b0F5U2NWNWVWMURldmc?oc=5",
+    "published": "Wed, 30 Dec 2026 19:30:00 GMT",
+    "fetched_at": "2026-12-31 07:35:06",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "방위산업",
+      "정치/정책"
+    ],
+    "keywords": [
+      "트럼프",
+      "쿠바 공습",
+      "지정학적 리스크",
+      "미국 정치"
+    ],
+    "reason": "미국 행정부의 대외 군사 행동에 대한 국내 정치적 제동과 여론 반발이 부각되면서 극단적인 지정학적 확전 가능성은 제한될 것으로 분석됨.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[같이경제] 생산·투자 ‘기대’, 소비는 ‘한파’…명암 뚜렷 - KBS 뉴스",
+    "title_ko": "[같이경제] 생산·투자 ‘기대’, 소비는 ‘한파’…명암 뚜렷",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xeG1GcHoyREtOSlhtVWU2bkNTbDRYZUd5RlZLWU9yb0MxR293ZDdVbE0xM1FTQTBXcV9CX3NEbjJTcGJVa1VibnAtUFlhS0hzZVVGR1RFczc1WHZ2S2pfRHljdUxBdw?oc=5",
+    "published": "Wed, 30 Dec 2026 10:18:00 GMT",
+    "fetched_at": "2026-12-31 07:35:18",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "내수 소비",
+      "제조업",
+      "부동산"
+    ],
+    "keywords": [
+      "생산",
+      "투자",
+      "소비",
+      "내수경기"
+    ],
+    "reason": "제조업 및 투자 지표는 개선 조짐을 보이는 반면, 고물가·고금리 장기화로 인한 소비 침체가 지속되며 내수 양극화 심화가 예상됨.",
+    "action_point": "내수 중심 기업 비중을 축소하고 수출 주도형 우량주 위주로 포트폴리오를 재편하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단”",
+    "title_ko": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단”",
+    "link": "https://www.mk.co.kr/news/it/12246623",
+    "published": "Thu, 31 Dec 2026 07:00:00 +09:00",
+    "fetched_at": "2026-12-31 07:35:30",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "보안",
+      "소프트웨어",
+      "인공지능"
+    ],
+    "keywords": [
+      "앤트로픽",
+      "구글",
+      "해킹",
+      "사이버보안",
+      "AI"
+    ],
+    "reason": "AI 선도 기업들을 겨냥한 사이버 공격 시도가 잇따르며 관련 기술 탈취 우려가 커지고 있으나, 실질적인 침해 피해는 차단되어 거시경제적 영향은 제한적이다.",
+    "action_point": "글로벌 사이버 보안 섹터 관련주의 수혜 여부를 점검하고 비중을 유지하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+    "title_ko": "트럼프, 쿠바 정권 교체를 위해 베네수엘라 원유를 압박 수단으로 활용하는 방법",
+    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+    "published": "Wed, 30 Dec 2026 16:35:48 GMT",
+    "fetched_at": "2026-12-31 07:34:49",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "에너지",
+      "원자재",
+      "지정학"
+    ],
+    "keywords": [
+      "베네수엘라",
+      "쿠바",
+      "원유",
+      "지정학적 리스크"
+    ],
+    "reason": "미국의 대쿠바 압박 강화 및 베네수엘라 원유 공급 차단은 중남미 지정학적 긴장을 높이나 글로벌 원유 수급에 미치는 직접적 충격은 제한적입니다.",
+    "action_point": "해당 없음"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
@@ -2616,237 +2858,5 @@
     ],
     "reason": "중국 전기차 및 완성차 업체의 공격적인 디자인 유사 차량 출시와 가격 경쟁력이 서구 전통 완성차 업체의 유럽 시장 점유율을 위협하고 있습니다.",
     "action_point": "유럽 전통 완성차 기업의 비중을 축소하고 글로벌 경쟁력을 갖춘 중국 전기차 공급망 관련주를 주시하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "총궐기 후 탄핵규탄 확산 … 학생총회 소집 100건 넘어",
-    "title_ko": "총궐기 후 탄핵규탄 확산… 학생총회 소집 100건 넘어",
-    "link": "https://www.mk.co.kr/news/society/12243789",
-    "published": "Sun, 27 Dec 2026 19:01:57 +09:00",
-    "fetched_at": "2026-12-27 19:50:27",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "국내 정치",
-      "증권시장"
-    ],
-    "keywords": [
-      "탄핵소추",
-      "대학가",
-      "정치적 불확실성"
-    ],
-    "reason": "정치적 갈등과 사회적 혼란이 심화됨에 따라 국내 금융시장의 투자 심리가 위축되고 원화 자산의 변동성이 확대될 수 있습니다.",
-    "action_point": "국내 정치적 리스크 확대에 따른 원화 자산 변동성 주시"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "고금리·中 부동산 침체에 세계 실질 집값 4년째 하락",
-    "title_ko": "고금리·中 부동산 침체에 세계 실질 집값 4년째 하락",
-    "link": "https://www.mk.co.kr/news/world/12243783",
-    "published": "Sun, 27 Dec 2026 18:47:33 +09:00",
-    "fetched_at": "2026-12-27 19:50:32",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "부동산",
-      "건설",
-      "금융/은행"
-    ],
-    "keywords": [
-      "고금리",
-      "부동산 침체",
-      "실질 집값",
-      "국제결제은행"
-    ],
-    "reason": "글로벌 고금리와 중국의 부동산 침체가 맞물려 실질 주택가격이 4년 연속 하락하며 글로벌 경기 둔화 우려를 심화시키고 있습니다.",
-    "action_point": "글로벌 부동산 및 국내 건설·부동산 PF 관련 자산 비중을 축소하고 리스크 관리를 강화하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "1월 2일 신년 첫주말 직장상사와 만찬…소집한 사람 이름듣자 ‘납득’",
-    "title_ko": "이재용 삼성전자 회장, 1월 2일 주말 사장단 만찬 소집…새해 경영 전략 논의",
-    "link": "https://www.mk.co.kr/news/business/12243776",
-    "published": "Sun, 27 Dec 2026 18:26:16 +09:00",
-    "fetched_at": "2026-12-27 19:50:35",
-    "sentiment": "호재",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "IT",
-      "대기업집단"
-    ],
-    "keywords": [
-      "이재용",
-      "삼성전자",
-      "사장단회의",
-      "현장경영"
-    ],
-    "reason": "삼성그룹이 주말까지 반납하며 사장단 회의를 소집한 것은 엄중한 글로벌 경제 상황 속에서 신사업 발굴 및 반도체 초격차 회복을 위한 강력한 비상 경영 의지를 시사합니다.",
-    "action_point": "삼성전자 및 관련 반도체 소부장 밸류체인 기업의 연초 경영 전략 발표 주목"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-    "title_ko": "네타냐후 찬성 시위대, 이스라엘 경찰과 충돌 및 방화 발생",
-    "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
-    "published": "Sun, 27 Dec 2026 07:11:01 GMT",
-    "fetched_at": "2026-12-27 19:50:05",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "에너지"
-    ],
-    "keywords": [
-      "이스라엘",
-      "네타냐후",
-      "지정학적 리스크"
-    ],
-    "reason": "이스라엘 내부 정치적 불안과 시위 격화는 중동 지역 지정학적 긴장을 높이나, 글로벌 금융시장 전반에 미치는 직접적인 파급력은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "[단독] 투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
-    "title_ko": "[단독] 투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
-    "link": "https://www.mk.co.kr/news/business/12243792",
-    "published": "Sun, 27 Dec 2026 19:29:30 +09:00",
-    "fetched_at": "2026-12-27 19:50:24",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "IT서비스",
-      "보안"
-    ],
-    "keywords": [
-      "개인정보유출",
-      "LG CNS",
-      "투썸플레이스",
-      "사이버보안"
-    ],
-    "reason": "대형 IT 위탁사의 보안 사고로 인해 관련 기업의 신뢰도 하락 및 보안 규제 강화 가능성이 대두됨.",
-    "action_point": "LG CNS 관련 보안 리스크 점검 및 관련 IT 서비스 섹터 변동성 주시"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "대동 인수전에···인도 타페·美 플래티넘 참여 저울질",
-    "title_ko": "대동 인수전에 인도 타페·미국 플래티넘 참여 저울질",
-    "link": "https://www.mk.co.kr/news/business/12243787",
-    "published": "Sun, 27 Dec 2026 18:56:27 +09:00",
-    "fetched_at": "2026-12-27 19:50:30",
-    "sentiment": "호재",
-    "importance": 2,
-    "sectors": [
-      "기계",
-      "농기계",
-      "방산/기타"
-    ],
-    "keywords": [
-      "대동",
-      "인수전",
-      "타페",
-      "플래티넘",
-      "경영권"
-    ],
-    "reason": "국내 최대 농기계 업체 대동의 경영권 인수전에 글로벌 SI와 FI가 참여를 저울질하면서 기업 가치 상승 및 주가 변동성 확대 요인으로 작용할 전망입니다.",
-    "action_point": "대동 보유 주주의 단기 주가 변동성 활용 차익 실현 검토 및 M&A 진행 상황 주시"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’ - 스트레이트뉴스",
-    "title_ko": "[2027 경제전망] 반도체가 3.7% 성장 견인…고금리·고용 한파 ‘복병’",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnQW11bnhvRk9HUEhZRGltTXBIUGpsc19NTTVkUUp4Nzg1WDZCZDBnUm5PZ1hGaHE3czhpSWZ1am5VY3F1bzlqVlg0Ml84Q2xVbWxvemNENlhXYlV5cnl5SWpMN1czTmZYN011dXJJOHdRcjDSAXdBVV95cUxQYXFleUl0OC1oWGczNk1XcW9zSl82QUJyYkVNZ0c5SlZNYTgyN0lFT0NSZFlGcEdBLU9oQUlIbkNYYTVmdmpxSHhEeEozYUdzNXFFOEZ0TVFWaXpnLVU0eGxwZWJpbng4LWpxcWhtVDhraUFBYVJVcw?oc=5",
-    "published": "Sun, 27 Dec 2026 01:49:48 GMT",
-    "fetched_at": "2026-12-27 12:28:37",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "금융",
-      "부동산"
-    ],
-    "keywords": [
-      "경제전망",
-      "반도체",
-      "고금리",
-      "고용"
-    ],
-    "reason": "반도체 수출이 성장을 견인하겠으나 장기화된 고금리와 고용 둔화가 내수 회복을 제약하며 섹터별 차별화가 심화될 것임.",
-    "action_point": "내수 민감주 비중을 줄이고 수출 주도형 반도체 대형주 중심의 포트폴리오 재편을 검토하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 - KBC광주방송",
-    "title_ko": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdEdha0dWb1Z1YlhtUm4tTVBGa0Fzb3hqWnJlZUJxbTlZNDFjM3VPaU9weE94QXdoYXFwS0RidlI5S1hOaWdobkRleDcxd2ZvYTRTcjRzblY0NjRJSmRUOA?oc=5",
-    "published": "Sat, 26 Dec 2026 23:27:01 GMT",
-    "fetched_at": "2026-12-27 12:28:39",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "반도체",
-      "거시경제"
-    ],
-    "keywords": [
-      "한국 경제",
-      "성장률",
-      "반도체 호황"
-    ],
-    "reason": "반도체 호황에도 불구하고 민간 연구기관의 내년 경제성장률 전망치가 정부 공식 전망을 하회하여 내수 및 전반적 경기 회복 속도에 대한 신중론이 제기됨.",
-    "action_point": "내수 경기 민감주 비중을 축소하고 수출 주도형 대형주 중심의 포트폴리오를 유지하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다 - 연합인포맥스",
-    "title_ko": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZkN0R2tvZURzanJkcVNhYWN3WVZtZ0NKUm9ROGVaWVo2NnpHb19VUTZIUnNhLXR3QTJjVGJYWW1ST1A3WUJMcXc0Qk5IQzVVOFFvVXE0aW9HNWJ6REh2Z1F6RmRqbnVJdGtGekNJWU0?oc=5",
-    "published": "Sun, 27 Dec 2026 03:00:28 GMT",
-    "fetched_at": "2026-12-27 12:28:42",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "거시경제"
-    ],
-    "keywords": [
-      "한국은행",
-      "경제전망",
-      "통화정책"
-    ],
-    "reason": "한국은행의 경제전망 발표 일정 조정은 단순한 스케줄 변경으로 거시경제에 미치는 직접적인 실질적 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "하얗게 비명 지르는 바다… 엘니뇨와 기후위기에 무너지는 산호초 [기후 신호등] - 기후에너지데이터뱅크",
-    "title_ko": "하얗게 비명 지르는 바다… 엘니뇨와 기후위기에 무너지는 산호초 [기후 신호등]",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FdHQ2aU80cnZzbVNhWUIzajFfQVhZV05kRUJkYl9jMm9mS2h0eUZ6Y2I0SFNrcXVUdnNtNkhPOGJ2UXdHY213U3d5MUE0T1NoWU9TbjJHU0ZPTHlyNGc?oc=5",
-    "published": "Sun, 27 Dec 2026 01:10:02 GMT",
-    "fetched_at": "2026-12-27 12:28:45",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "농업",
-      "수산물",
-      "보험"
-    ],
-    "keywords": [
-      "엘니뇨",
-      "기후위기",
-      "산호초",
-      "해수온난화"
-    ],
-    "reason": "엘니뇨와 해수온난화 심화는 글로벌 해양 생태계 파괴뿐만 아니라 수산업 타격 및 기상 이변을 통한 농산물 공급망 불안을 야기할 수 있습니다.",
-    "action_point": "해당 없음"
   }
 ]

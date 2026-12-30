@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-31 01:43:12",
+  "generated_at_kst": "2026-12-31 07:36:36",
   "market_as_of": "2026-12-30",
   "method": "daily_return_pct_x_volume_ratio_20d",
   "is_actual_fund_flow": false,
@@ -7,37 +7,37 @@
     {
       "ticker": "QQQ",
       "name": "Nasdaq 100",
-      "pct": -0.5491101813433162,
-      "vol_ratio": 0.22610651166914358,
-      "flow_proxy": -0.12415738762554808
-    },
-    {
-      "ticker": "SPY",
-      "name": "S&P 500",
-      "pct": -0.6234162377535097,
-      "vol_ratio": 0.20676058079272935,
-      "flow_proxy": -0.12889790339353394
+      "pct": -0.754381971976945,
+      "vol_ratio": 0.7120187942624407,
+      "flow_proxy": -0.5371341421003467
     },
     {
       "ticker": "RSP",
       "name": "S&P 500 Equal Weight",
-      "pct": -0.6440798033667327,
-      "vol_ratio": 0.2152955405126434,
-      "flow_proxy": -0.1386675093991178
+      "pct": -0.9200478218215982,
+      "vol_ratio": 0.7826994663104855,
+      "flow_proxy": -0.7201209391198895
     },
     {
       "ticker": "SOXX",
       "name": "Semiconductor",
-      "pct": -1.2359760751957305,
-      "vol_ratio": 0.1934871447982229,
-      "flow_proxy": -0.23914548182853554
+      "pct": -1.5360390638950476,
+      "vol_ratio": 0.4924723613944685,
+      "flow_proxy": -0.7564567849905429
+    },
+    {
+      "ticker": "SPY",
+      "name": "S&P 500",
+      "pct": -0.9045640869538114,
+      "vol_ratio": 0.9758123902265423,
+      "flow_proxy": -0.8826848438034886
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
-      "pct": -1.4067072506898166,
-      "vol_ratio": 0.29353922985870495,
-      "flow_proxy": -0.412923763004145
+      "pct": -1.5492439692635382,
+      "vol_ratio": 0.8215992058104299,
+      "flow_proxy": -1.272857614753521
     }
   ]
 }
