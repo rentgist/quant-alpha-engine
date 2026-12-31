@@ -1,5 +1,196 @@
 [
   {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보]올해 소비자물가 상승률 2.7%···3년 만에 최고 - 경향신문",
+    "title_ko": "[속보] 올해 소비자물가 상승률 2.7%···3년 만에 최고",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxVXkyblNDeGdDRThhemI1UEpDeFZESkFVT0p5ZEhheWtaU19VVDZaZTRpZnZmT3hoSTZtREhDZGlSQ2ZNRTR3MEJ6WllqU05zckk0UWNzcFJCQdIBX0FVX3lxTE52WFEtaFhfN2NfU0cyT1YyWWJ5ajRNYzFVTlRUZm56OXhsX3c4aWt5dmw0YzV3YTFXV2xWN3lJQUtVVWlDOV9xVU1hZmpmblh4Z2wzR3pFOGVLX1EtQ0ZN?oc=5",
+    "published": "Wed, 30 Dec 2026 23:17:00 GMT",
+    "fetched_at": "2026-12-31 12:15:22",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "채권",
+      "은행",
+      "내소재",
+      "부동산"
+    ],
+    "keywords": [
+      "소비자물가",
+      "물가상승률",
+      "인플레이션",
+      "금리"
+    ],
+    "reason": "소비자물가 상승률이 3년 만에 최고치를 기록하면서 통화당국의 추가 긴축 압박 및 고금리 장기화 우려가 커져 채권 및 자산시장에 부담으로 작용합니다.",
+    "action_point": "채권 듀레이션을 축소하고 금리 인하 기대감을 낮춘 보수적 포트폴리오를 유지하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    "title_ko": "인도 인사이드 뉴스레터: 2013년 이후 최악의 금 가격 하락으로 인도의 급성장 중인 대출 산업이 위험에 처하다",
+    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+    "published": "Thu, 31 Dec 2026 00:24:13 GMT",
+    "fetched_at": "2026-12-31 12:15:09",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "금융",
+      "금속/광물",
+      "사모펀드"
+    ],
+    "keywords": [
+      "금 대출",
+      "인도 금융",
+      "그림자 금융",
+      "금 가격 하락"
+    ],
+    "reason": "최근 금값 급락으로 인도의 핵심 성장 동력인 금 기반 대출(Gold Loan) 시장의 부실화 위험이 커지며, 투자한 글로벌 대형 사모펀드와 금융사의 리스크가 확대될 수 있습니다.",
+    "action_point": "인도 금융 및 금 대출 관련 노출도가 높은 자산의 리스크 관리 점검"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+    "title_ko": "판사, 구글·메타·틱톡의 캘리포니아 청소년 소셜미디어 법안 차단 가처분 신청 기각",
+    "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+    "published": "Thu, 31 Dec 2026 00:40:17 GMT",
+    "fetched_at": "2026-12-31 12:15:14",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "빅테크",
+      "미디어/플랫폼"
+    ],
+    "keywords": [
+      "소셜미디어",
+      "규제",
+      "빅테크",
+      "캘리포니아"
+    ],
+    "reason": "미국 내 플랫폼 기업들에 대한 아동 보호 및 규제 리스크가 현실화되면서 빅테크 기업들의 법적 비용 증가와 수익성 둔화 압력이 커질 전망이다.",
+    "action_point": "빅테크 플랫폼 기업들의 규제 리스크에 따른 단기 변동성 확대에 유의하라."
+  },
+  {
+    "source": "CNBC_Finance",
+    "market": "US",
+    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "title_ko": "중국 에어택시 기업 이항, 스리랑카서 중국 외 최초 운항증명 획득",
+    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    "published": "Wed, 30 Dec 2026 23:13:14 GMT",
+    "fetched_at": "2026-12-31 12:15:01",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "항공",
+      "모빌리티",
+      "UAM"
+    ],
+    "keywords": [
+      "에어택시",
+      "이항",
+      "UAM",
+      "스리랑카"
+    ],
+    "reason": "중국 UAM(도심항공교통) 기업의 해외 진출 가속화는 관련 섹터의 글로벌 상용화 기대감을 높이나 매크로 전반에 미치는 영향은 제한적이다.",
+    "action_point": "UAM 및 드론 관련 테마주의 글로벌 확장세 주시"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+    "title_ko": "2026년 마지막 거래일을 맞아 투자자들의 피로감 속 주가지수 선물 보합세: 실시간 업데이트",
+    "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+    "published": "Thu, 31 Dec 2026 02:46:35 GMT",
+    "fetched_at": "2026-12-31 12:15:04",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "대형주",
+      "지수선물"
+    ],
+    "keywords": [
+      "S&P 500",
+      "나스닥",
+      "다우존스",
+      "연말 장세"
+    ],
+    "reason": "연말 차익실현 매물 출회와 거래량 감소로 주요 지수가 하락 마감하며 투자 심리가 위축된 상태다.",
+    "action_point": "연말 유동성 축소에 따른 변동성 확대를 대비해 신규 포트폴리오 확대를 유보하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "김경환 주금공 사장 “주택연금 20주년…적극적 제도개선으로 노후 안전판 자리매김”",
+    "title_ko": "김경환 주금공 사장 “주택연금 20주년…적극적 제도개선으로 노후 안전판 자리매김”",
+    "link": "https://www.mk.co.kr/news/economy/12246826",
+    "published": "Thu, 31 Dec 2026 12:14:42 +09:00",
+    "fetched_at": "2026-12-31 12:15:39",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "부동산",
+      "금융"
+    ],
+    "keywords": [
+      "주택연금",
+      "보금자리론",
+      "한국주택금융공사",
+      "부동산 정책"
+    ],
+    "reason": "주택연금 제도 개선 및 정책 모기지 공급은 고령층 현금 흐름과 주택 시장 안정에 기여하나, 거시경제 전반의 추세를 바꿀 만한 파급력은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "고령화가 기회로…생보협회, 연금·요양사업 키우고 수익 다변화",
+    "title_ko": "고령화가 기회로…생보협회, 연금·요양사업 키우고 수익 다변화",
+    "link": "https://www.mk.co.kr/news/economy/12246818",
+    "published": "Thu, 31 Dec 2026 11:37:30 +09:00",
+    "fetched_at": "2026-12-31 12:15:42",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "보험",
+      "헬스케어",
+      "금융"
+    ],
+    "keywords": [
+      "생명보험",
+      "고령화",
+      "연금",
+      "요양사업"
+    ],
+    "reason": "초고령화 사회 진입에 따른 생명보험사들의 연금 및 요양 사업 진출은 장기 성장 동력 확보와 수익 다변화에 긍정적입니다.",
+    "action_point": "보험 및 시니어 헬스케어 관련 금융주 수혜 여부 주시"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "이동철 여신협회장 “스테이블코인·AI 결제 새 성장동력으로”",
+    "title_ko": "이동철 여신협회장 “스테이블코인·AI 결제 새 성장동력으로”",
+    "link": "https://www.mk.co.kr/news/economy/12246815",
+    "published": "Thu, 31 Dec 2026 11:34:08 +09:00",
+    "fetched_at": "2026-12-31 12:15:45",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "금융",
+      "핀테크",
+      "IT/소프트웨어"
+    ],
+    "keywords": [
+      "여신금융협회",
+      "스테이블코인",
+      "AI 결제",
+      "규제 완화",
+      "망분리"
+    ],
+    "reason": "카드사의 스테이블코인 도입과 AI 결제 인프라 구축 추진은 장기적으로 핀테크 및 금융 섹터의 신사업 성장 동력으로 작용할 전망입니다.",
+    "action_point": "디지털 금융 및 AI 결제 관련 핀테크 수혜주 선별 매수 검토"
+  },
+  {
     "source": "CNBC_Finance",
     "market": "US",
     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -2667,196 +2858,5 @@
     ],
     "reason": "부동산 자산의 상하위 격차가 심화되면서 자산 불평등이 확대되고 있으나, 거시 경제 전반에 즉각적인 충격을 주는 지표는 아님.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "노무현 사위의 고언 “탄핵취소가 민주당이 가장 덜 상처입는 방법”",
-    "title_ko": "노무현 사위의 고언 “탄핵취소가 민주당이 가장 덜 상처입는 방법”",
-    "link": "https://www.mk.co.kr/news/politics/12243803",
-    "published": "Sun, 27 Dec 2026 21:13:19 +09:00",
-    "fetched_at": "2026-12-28 02:12:15",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치/정책",
-      "국내증시"
-    ],
-    "keywords": [
-      "탄핵취소",
-      "민주당",
-      "곽상언",
-      "정치적 불확실성"
-    ],
-    "reason": "정치적 갈등 심화 및 탄핵 관련 노선 갈등은 단기적으로 국내 정치 테마주 및 증시 전반의 투자 심리에 미미한 잡음으로 작용할 수 있습니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
-    "title_ko": "이재명 대통령, 한은 노조위원장 발언에 '세종 이전 이유 스스로 밝혀' 직격",
-    "link": "https://www.mk.co.kr/news/economy/12243798",
-    "published": "Sun, 27 Dec 2026 20:31:48 +09:00",
-    "fetched_at": "2026-12-28 02:12:18",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "공공기관"
-    ],
-    "keywords": [
-      "한국은행",
-      "세종 이전",
-      "이재명",
-      "한은 노조"
-    ],
-    "reason": "중앙은행의 물리적 이전 논란은 행정 효율성 차원의 이슈이나, 거시경제 지표나 통화정책 직접적인 변화를 야기하는 요인은 아님.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Israeli military kills Hezbollah commander, group says",
-    "title_ko": "이스라엘군의 공습으로 헤즈볼라 지휘관 사망",
-    "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-    "published": "Sun, 27 Dec 2026 07:53:10 GMT",
-    "fetched_at": "2026-12-27 19:50:08",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방산",
-      "에너지",
-      "항공"
-    ],
-    "keywords": [
-      "이스라엘",
-      "헤즈볼라",
-      "중동 리스크",
-      "지정학적 위기"
-    ],
-    "reason": "중동 지역의 지정학적 긴장이 고조되면서 국제 유가 변동성 확대 및 안전자산 선호 심리가 강화될 수 있습니다.",
-    "action_point": "방산주 비중 유지 및 원유 선물 가격 변동성 모니터링"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[포럼] 트럼프 전쟁과 우리의 대비 - 파이낸셜뉴스",
-    "title_ko": "[포럼] 트럼프 전쟁과 우리의 대비",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zcWRyMHdQTzJqV0xUNmFMY252Y2hHaTZDWTN6RUVlSllCdV85aHJUMGhTR01rdDZuSWoyOXVhX0tmVnAwTjlyV1hZdUxJSWxua0t1WFBUbHhXQQ?oc=5",
-    "published": "Sun, 27 Dec 2026 09:54:07 GMT",
-    "fetched_at": "2026-12-27 19:50:12",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "무역",
-      "환율",
-      "반도체"
-    ],
-    "keywords": [
-      "트럼프",
-      "무역전쟁",
-      "지정학 리스크",
-      "수출"
-    ],
-    "reason": "트럼프 행정부의 보호무역주의와 지정학적 리스크 심화는 대외 의존도가 높은 한국 경제와 수출 중심 기업들의 변동성을 확대시킵니다.",
-    "action_point": "미국 관세 정책에 민감한 수출 주도형 주식 비중을 축소하고 방어주 및 달러 자산 비중을 확대하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "푸틴 만난 러시아 기업인들 \"우크라 전쟁 2년 더\" - 조선일보",
-    "title_ko": "푸틴 만난 러시아 기업인들 \"우크라 전쟁 2년 더\"",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWZOaWNuTDZzU3dQOVViY0JKSi1VUEc1MmVNd2VZZUZBMWZHb2s0b3J6RWI2NFMzN3dfZjcxSWNXYVN3WU8tYzA4dE85MWpyTHY4MzdJLUI5LUt1SVJOSTd5ODRrYm15RHJiOXRoZ29ZQ2pOTFVURFRvRlNWLWN6N1VwY2lzUVlCRFhuZk9NMEdiSFJNZGs1UjNCMng4dw?oc=5",
-    "published": "Sun, 27 Dec 2026 05:43:47 GMT",
-    "fetched_at": "2026-12-27 19:50:16",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방산",
-      "에너지",
-      "원자재"
-    ],
-    "keywords": [
-      "푸틴",
-      "우크라이나 전쟁",
-      "지정학적 리스크",
-      "에너지 가격"
-    ],
-    "reason": "우크라이나 전쟁의 장기화 가능성이 시사됨에 따라 글로벌 공급망 불안 및 에너지·원자재 가격의 고물가 압력이 지속될 리스크가 확대됨.",
-    "action_point": "방산 및 원자재 관련 자산 비중을 유지하고 지정학적 리스크에 대비한 포트폴리오 헤지를 점검할 것."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[AI 인프라 전쟁] 'AI 은행' 엔비디아, 올해 93조원 투자 - 넘버스",
-    "title_ko": "[AI 인프라 전쟁] 'AI 은행' 엔비디아, 올해 93조원 투자",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTlpqLVBmS201emp3OE5CV0tXU29vazVxNE9FdDVUQjdJWDlaUmZLT1NjY0puV0NHZHNiUFlfUk9McFVjdmZVemFIR0RYWlFMVGs1OUplS202Q2FGMzVUNVBHNGdsU25CaVQw?oc=5",
-    "published": "Sun, 27 Dec 2026 07:21:41 GMT",
-    "fetched_at": "2026-12-27 19:50:19",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "AI 인프라",
-      "데이터센터"
-    ],
-    "keywords": [
-      "엔비디아",
-      "AI 투자",
-      "반도체 밸류체인"
-    ],
-    "reason": "엔비디아의 대규모 설비 투자는 글로벌 AI 인프라 수요가 여전히 견고함을 증명하며, 국내 반도체 및 장비 밸류체인에 실적 호재로 작용합니다.",
-    "action_point": "국내 AI 반도체 및 고대역폭메모리(HBM) 관련 핵심 공급망 기업의 비중을 유지하거나 확대하라."
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "李대통령 “집값 실질가치 이하까지 정부 개입 안 해…망국적 부동산투기 반드시 청산”",
-    "title_ko": "이재명 대통령 “집값 실질가치 이하까지 정부 개입 안 해…망국적 부동산투기 반드시 청산”",
-    "link": "https://www.mk.co.kr/news/realestate/12243770",
-    "published": "Sun, 27 Dec 2026 18:16:21 +09:00",
-    "fetched_at": "2026-12-27 19:50:38",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "건설",
-      "부동산",
-      "은행"
-    ],
-    "keywords": [
-      "부동산",
-      "가격 하락",
-      "시장 개입",
-      "투기 청산"
-    ],
-    "reason": "정부의 인위적 부양책 기대감이 소멸되면서 부동산 하방 압력이 커지고, 이는 관련 건설사 및 PF 대출을 보유한 금융권의 리스크로 전이될 수 있음.",
-    "action_point": "국내 부동산 관련 건설주 및 고위험 PF 노출 금융사의 비중을 축소하고 현금 비중을 확대하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-    "title_ko": "중국의 유사 자동차 공세로 서구 완성차 업체들이 양면전에 직면하다",
-    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-    "published": "Sun, 27 Dec 2026 06:00:01 GMT",
-    "fetched_at": "2026-12-27 19:50:03",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "자동차",
-      "완성차",
-      "2차전지"
-    ],
-    "keywords": [
-      "중국산 자동차",
-      "BYD",
-      "체리자동차",
-      "지식재산권",
-      "유럽 자동차 시장"
-    ],
-    "reason": "중국 전기차 및 완성차 업체의 공격적인 디자인 유사 차량 출시와 가격 경쟁력이 서구 전통 완성차 업체의 유럽 시장 점유율을 위협하고 있습니다.",
-    "action_point": "유럽 전통 완성차 기업의 비중을 축소하고 글로벌 경쟁력을 갖춘 중국 전기차 공급망 관련주를 주시하라."
   }
 ]
