@@ -2,6 +2,194 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "title_ko": "이란 전쟁은 2027년에 끝날까? 전문가들이 장기 대치를 보는 이유",
+    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "published": "Fri, 01 Jan 2027 08:05:30 GMT",
+    "fetched_at": "2027-01-01 18:01:21",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "운송",
+      "지정학"
+    ],
+    "keywords": [
+      "이란 전쟁",
+      "해상 봉쇄",
+      "지정학적 리스크",
+      "유가 변동성"
+    ],
+    "reason": "미국과 이란 간의 제재 및 해상 봉쇄 갈등이 장기화될 조짐을 보이면서 중동발 공급망 차질 우려와 원유 시장의 구조적 변동성이 확대되고 있습니다.",
+    "action_point": "에너지 및 방위산업 관련 자산의 비중을 유지하고 원유 수급 불안에 대비하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "새해 세계 경제도 ’트럼프 변수’…유가·증시 출렁 - 연합뉴스TV",
+    "title_ko": "새해 세계 경제도 '트럼프 변수'…유가·증시 출렁",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WWjNDaDdCNG1iSzdRWEZRY25ZaVZCemM2S19CWDBGVlpsUUh5QU56aTVrXzNwcEp4bWhUMnBva1F5a1pOdzQwOGRQaVUzWm9nUGE3b2tjX2pIczRYUUg3TEtpbFlMaTA?oc=5",
+    "published": "Fri, 01 Jan 2027 04:37:00 GMT",
+    "fetched_at": "2027-01-01 18:01:54",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "증권",
+      "환율",
+      "무역"
+    ],
+    "keywords": [
+      "트럼프 변수",
+      "유가",
+      "증시",
+      "세계 경제"
+    ],
+    "reason": "트럼프의 정책 불확실성이 글로벌 금융시장과 원유 시장의 변동성을 확대시키며 투자 심리를 위축시키고 있습니다.",
+    "action_point": "포트폴리오 내 변동성 대비 위험 자산 비중을 점검하고 방어주 위주로 재편하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\" - 연합뉴스",
+    "title_ko": "산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNld0UXBHSndHS2RjOTNqaUstbTNIOXJSSkstcVBicFpMODdPd3ZQOVNXcmlhVUU1NVlZM2NrRFNMUk9iQ0lLazd5YWVwSlgwY2ZMWXMtckdMN0HSAWBBVV95cUxPbFctcjZvMTZoZE80VS1mYnR0WHhHc2tDNGJGV0pRLS1wR2J0SXVld1IyV0JOWHBRZExLUkYyRzJWdzBBa1NMcXB0MzNfTzJXTWk4STNWSWt2ODBpSWpORlk?oc=5",
+    "published": "Fri, 01 Jan 2027 01:00:01 GMT",
+    "fetched_at": "2027-01-01 18:01:36",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "IT/반도체",
+      "경제일반"
+    ],
+    "keywords": [
+      "경제성장률",
+      "AI회의론",
+      "산업연구원"
+    ],
+    "reason": "올해 경제성장률 3.5% 전망은 긍정적이나, 글로벌 AI 수요 둔화 우려가 국내 주력 수출 섹터인 반도체에 하방 압력으로 작용할 수 있음.",
+    "action_point": "AI 반도체 관련주의 실적 가이던스와 수주 동향을 보수적으로 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "산업연구원장 “올해 한국 경제 3.5% 성장…반도체 편중은 과제” - 매일일보",
+    "title_ko": "산업연구원장 “올해 한국 경제 3.5% 성장…반도체 편중은 과제”",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sMzROSXpaa001d3duVmdzV0YtbmhxSDFPMV9wa2xhWk5wV3YwS0QzN2lSOE45RGR4OG02dzZNeG5XMW42TFVIQ3VXSWxsSEJCb25yWHdhTnMxaGxTOXJ5aDBkQW0?oc=5",
+    "published": "Fri, 01 Jan 2027 04:24:15 GMT",
+    "fetched_at": "2027-01-01 18:02:00",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "경제 전반"
+    ],
+    "keywords": [
+      "경제성장률",
+      "반도체 편중",
+      "산업연구원"
+    ],
+    "reason": "올해 한국 경제가 3.5% 성장할 것으로 전망되나 반도체 산업 의존도가 높아 대외 충격에 취약하다는 점이 지적됨.",
+    "action_point": "반도체 외 수출 주도형 대형주 및 내수주로 포트폴리오 다변화 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[초기술강국 α 알파코리아] 메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야",
+    "title_ko": "[초기술강국 알파코리아] 메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야",
+    "link": "https://www.mk.co.kr/news/economy/12247854",
+    "published": "Fri, 01 Jan 2027 17:36:36 +09:00",
+    "fetched_at": "2027-01-01 18:02:29",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "반도체",
+      "반도체 장비",
+      "소부장"
+    ],
+    "keywords": [
+      "차세대 후공정",
+      "메모리 반도체",
+      "수출"
+    ],
+    "reason": "사상 최대 수출 기록 속에서도 메모리 편중을 넘어선 차세대 후공정(패키징) 기술 확보가 한국 반도체 산업의 지속 가능성을 좌우할 핵심 과제로 대두됨.",
+    "action_point": "국내 반도체 포트폴리오 내 후공정 및 OSAT 관련 소부장 기업 비중 확대 검토"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[이재명 대통령 신년사] 실용 중심의 전략적 경제‧안보 외교 전개 - 재외동포신문",
+    "title_ko": "[이재명 대통령 신년사] 실용 중심의 전략적 경제‧안보 외교 전개",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MExaRm1Wa2RtQzA4RlQ1bHpkUXp4T1JhQkNDNmwwRkhSZ1lVcE5ac1hxOW5YRk5pWHpjcjNTTlJmZ2FZc2ZnV1BuT3FoWnJLUEFHZy1oWFVwa082TW5PbWJtM0ZGVmxQN1JJYg?oc=5",
+    "published": "Fri, 01 Jan 2027 07:37:35 GMT",
+    "fetched_at": "2027-01-01 18:01:31",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "방위산업",
+      "외교/정책",
+      "글로벌 무역"
+    ],
+    "keywords": [
+      "신년사",
+      "실용외교",
+      "경제안보"
+    ],
+    "reason": "대통령의 신년사에서 실용 중심의 경제 및 안보 외교를 강조했으나, 구체적인 정책 집행 방향이나 시장에 즉각적인 충격을 줄 실질적 수치가 부재하여 매크로 영향력은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+    "title_ko": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+    "link": "https://www.mk.co.kr/news/realestate/12247860",
+    "published": "Fri, 01 Jan 2027 17:46:40 +09:00",
+    "fetched_at": "2027-01-01 18:02:14",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "건설",
+      "부동산"
+    ],
+    "keywords": [
+      "재초환",
+      "재건축초과이익환수제",
+      "경기도",
+      "주택공급",
+      "부담금"
+    ],
+    "reason": "재건축초과이익환수제 부담금 산정의 불확실성이 커지면서 수도권 주요 재건축 사업의 지연 및 주택 공급 위축 우려가 증대됨.",
+    "action_point": "수도권 재건축 초기 단지 투자 비중을 축소하고 사업 진행 단계가 확실한 곳으로 선별 접근."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[초기술강국 α 알파코리아] 진대제 D램 신화 일군 'Mr. 반도체' … 박성현 AI칩 유니콘 이끄는 실력자",
+    "title_ko": "[초기술강국 알파코리아] 진대제 D램 신화 일군 'Mr. 반도체' … 박성현 AI칩 유니콘 이끄는 실력자",
+    "link": "https://www.mk.co.kr/news/business/12247855",
+    "published": "Fri, 01 Jan 2027 17:36:36 +09:00",
+    "fetched_at": "2027-01-01 18:02:34",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "반도체",
+      "AI"
+    ],
+    "keywords": [
+      "D램",
+      "AI칩",
+      "반도체",
+      "진대제",
+      "박성현"
+    ],
+    "reason": "한국 반도체 산업의 역사적 성과와 차세대 AI 반도체 유니콘 기업의 도약을 조명하는 기획 기사로, 단기 시장 영향력은 제한적이다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Trump hikes Canada auto tariffs to 35%",
     "title_ko": "트럼프, 캐나다산 자동차 관세 35%로 인상",
     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
@@ -2678,197 +2866,5 @@
     ],
     "reason": "미국의 군사적 개입과 지정학적 긴장 고조는 글로벌 안전자산 선호 심리를 자극하고 원유 가격 변동성을 확대하여 증시에 하방 압력으로 작용합니다.",
     "action_point": "위험자산 비중을 축소하고 원유 및 방산 등 안전·헷지 자산 보유를 확대하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]미, 쿠바 공습···트럼프 “공격용 드론·미사일 제거 완전히 성공적” - 경향신문",
-    "title_ko": "[속보]미, 쿠바 공습···트럼프 “공격용 드론·미사일 제거 완전히 성공적”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbndhNWJ2ajRaLTdLNWQ0V3RHYmxwMUp0dmszNWFMYjUwVHVNak9IcFpuZnRoOU5PWmxybTc3RFRjM1M0V19ta3k3WmZybnpvdjdBbWxXd2k2Z9IBX0FVX3lxTE1URGhzbjhuZEQtSGdBMzVkX29paVdudHRuSmR0TEhPQTRVNzh5S2MxN193ZjRjcU9pQWRQUGItbm52emswUDNocmpIQWxsWFlXcDY4YnVBd1dzMl8xR3B3?oc=5",
-    "published": "Mon, 28 Dec 2026 07:15:00 GMT",
-    "fetched_at": "2026-12-29 05:28:31",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "항공/해운"
-    ],
-    "keywords": [
-      "미국",
-      "쿠바",
-      "공습",
-      "지정학적 리스크"
-    ],
-    "reason": "미국의 군사적 실력 행사로 인한 중남미 지정학적 긴장 고조는 글로벌 위험 회피 심리를 자극하여 안전자산 선호와 유가 변동성을 확대할 수 있습니다.",
-    "action_point": "방산주 비중을 유지하고 원유 및 안전자산(달러, 금)의 포트폴리오 헤지 구성을 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[美 쿠바 공격] 불과 140㎞ 美 앞마당…스페인 전쟁부터 130년 갈등 - 연합뉴스 한민족센터",
-    "title_ko": "[미국 쿠바 공격] 불과 140㎞ 미국 앞마당…스페인 전쟁부터 130년 갈등",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVdmd6RlI1VTJ5Z0N5Uno2TTFIQThCaWdKckRBOTBieUNmall0eDlRTkJEY0sxNGpob1NQa1A1U1owT1ozd1dHYmdMS1Q0RDY2ZjVBcXVpQlJqQ3I4R3dodTEwdHFNa3lmMzFTVVB3MjJpLWE4?oc=5",
-    "published": "Mon, 28 Dec 2026 19:10:38 GMT",
-    "fetched_at": "2026-12-29 05:28:37",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "원자재"
-    ],
-    "keywords": [
-      "쿠바",
-      "지정학적 리스크",
-      "미국 앞마당",
-      "갈등"
-    ],
-    "reason": "미국 본토 인근인 쿠바와의 지정학적 긴장 고조는 글로벌 안보 불안을 자극하여 원유 공급 우려 및 방산주 수급에 직접적인 영향을 미칩니다.",
-    "action_point": "방산주 비중을 점검하고 안전자산 및 원자재 헤지 수단을 확보하라."
-  },
-  {
-    "source": "CNBC_Finance",
-    "market": "US",
-    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-    "title_ko": "AI 투자에서 유가 충격까지: 6개의 차트로 본 격동의 2026년",
-    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-    "published": "Mon, 28 Dec 2026 17:31:11 GMT",
-    "fetched_at": "2026-12-29 05:28:09",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "인공지능",
-      "에너지",
-      "금융"
-    ],
-    "keywords": [
-      "2026년 전망",
-      "AI 투자",
-      "유가 충격",
-      "통화정책 전환"
-    ],
-    "reason": "과거 2026년의 주식 랠리와 AI 트레이드, 유가 공급 차질, 통화정책 전환 등의 거시경제적 변곡점을 회고하는 내용으로 직접적인 실시간 시장 충격보다는 자산 배분의 시사점을 제공합니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 트럼프 “쿠바 보복 땐 전례 없는 압도적 공격” - KBS 뉴스",
-    "title_ko": "[속보] 트럼프 “쿠바 보복 땐 전례 없는 압도적 공격”",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IMml5cThCZXdIaXcxUkVoRFNIUTVwNmV2cmtxOEd1NjZ4eXBPV3V1ZlViVThaUmpiR05tS0pwOXVKbFhTMXBiLW1ROURMWkk2ZG80Mk9DMVRza3ZwODVoM3ZmeWdvUQ?oc=5",
-    "published": "Mon, 28 Dec 2026 14:56:00 GMT",
-    "fetched_at": "2026-12-29 05:28:20",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학적 리스크 관련주"
-    ],
-    "keywords": [
-      "트럼프",
-      "쿠바",
-      "보복",
-      "지정학적 리스크"
-    ],
-    "reason": "트럼프 당선인의 강경한 대외 정책 발언으로 중남미 지역의 지정학적 긴장감이 고조되며 글로벌 금융시장의 안전자산 선호 심리가 강화될 수 있습니다.",
-    "action_point": "방산 및 달러 등 안전자산 비중을 점검하고 지정학적 리스크 확산 여부를 주시하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적 - 연합뉴스",
-    "title_ko": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLbFpmbW85OFJ5UG5sYTZMNmZYWkF0TkY5eWR4MG5mMlZUVWUzd0s5RDZUZ0ttRFF0XzZJQ1BySXdod3VTUEJQUzEzQ3YxZ2IyNjBEQzFWMjk2MlHSAWBBVV95cUxOME45MHprOEg1aHZ1TV9LTjFoWXNlQkVkVU5hLVFHSFByUlE5cGRSSE55V1d1VW1rR0gtYXJ2ZVVVQUhlX29jY1lXSGFzNWhIRS1nREdhMXlsWm1UOUFpRjY?oc=5",
-    "published": "Mon, 28 Dec 2026 12:09:08 GMT",
-    "fetched_at": "2026-12-29 05:28:28",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "해운물류"
-    ],
-    "keywords": [
-      "미국",
-      "쿠바",
-      "지정학적 리스크",
-      "글로벌 경제"
-    ],
-    "reason": "미국의 쿠바 관련 군사적 조치는 중동 리스크와 달리 글로벌 공급망이나 원유 수급에 미치는 직접적 타격이 미미하여 거시경제적 파급력이 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "title_ko": "미국 투자자들, 인도 규제 타격 이후 자국 예측 시장으로 자금 집중",
-    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-    "published": "Mon, 28 Dec 2026 19:13:57 GMT",
-    "fetched_at": "2026-12-29 05:28:15",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "핀테크",
-      "대체 투자",
-      "온라인 게이밍"
-    ],
-    "keywords": [
-      "미국 투자자",
-      "예측 시장",
-      "규제",
-      "인도 게이밍"
-    ],
-    "reason": "인도 시장의 규제 불확실성으로 인해 자금이 미국 내 예측 시장 등 규제 친화적이고 새로운 대안 자산으로 이동하는 흐름을 보여줍니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "수출 세계4위·소득 5만불 시대…한국경제, 이제는 국민지갑이다 - 재외동포신문",
-    "title_ko": "수출 세계4위·소득 5만불 시대…한국경제, 이제는 국민지갑이다",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZmtncV9zbUt1Y3F2Vy0tRUFHM2FkWnRkRVNwVV83QmVmcklxOEZpdFFuNDlRX05ud21OTzdPci1UTG1TX3RQcXozTTB1VkNBd3pnNHR2QWY0OXk3UWNPSDVWQ3laM2NobnFuZQ?oc=5",
-    "published": "Mon, 28 Dec 2026 11:21:47 GMT",
-    "fetched_at": "2026-12-29 05:28:34",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "내수 소비재",
-      "유통",
-      "금융"
-    ],
-    "keywords": [
-      "내수경제",
-      "국민소득",
-      "수출",
-      "한국경제"
-    ],
-    "reason": "한국 경제의 거시적 성장을 평가하고 내수 중심의 경제 전환 필요성을 제기한 칼럼성 기사로, 단기 실물 시장에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "40대 김차장의 30년 뒤 모습? … 퇴직연금·연금저축·ISA ‘세 바구니’에 달려",
-    "title_ko": "40대 직장인의 30년 뒤 자산 형성은 퇴직연금·연금저축·ISA '세 바구니' 전략에 달려있다",
-    "link": "https://www.mk.co.kr/news/stock/12244198",
-    "published": "Tue, 29 Dec 2026 05:00:00 +09:00",
-    "fetched_at": "2026-12-29 05:28:43",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "자산관리"
-    ],
-    "keywords": [
-      "퇴직연금",
-      "연금저축",
-      "ISA",
-      "세제혜택",
-      "포트폴리오"
-    ],
-    "reason": "절세 계좌를 활용한 장기 투자가 복리 효과를 극대화하여 30년 뒤 은퇴 자산 규모를 크게 좌우한다는 구조적 중요성을 강조함.",
-    "action_point": "ISA와 연금저축계좌의 한도를 활용해 글로벌 지수형 상품으로 세제 혜택과 장기 복리 효과를 극대화하라."
   }
 ]
