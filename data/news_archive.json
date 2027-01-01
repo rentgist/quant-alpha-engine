@@ -1,5 +1,178 @@
 [
   {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+    "title_ko": "트럼프의 대규모 군사 타격 검토 속, 영국은 이란 주재 대사관 직원 철수",
+    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "published": "Fri, 01 Jan 2027 21:01:48 GMT",
+    "fetched_at": "2027-01-02 08:00:19",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공",
+      "안전자산"
+    ],
+    "keywords": [
+      "이란",
+      "트럼프",
+      "지정학적 리스크",
+      "중동",
+      "유가"
+    ],
+    "reason": "미국의 대이란 군사 타격 가능성 고조로 중동 지정학적 리스크가 극대화되며, 국제 유가 변동성 확대 및 글로벌 안전자산 선호 심리가 강화될 것임.",
+    "action_point": "원유 및 방산 관련주 비중을 점검하고 안전자산(달러, 금) 포트폴리오를 강화하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[속보] “이란 테헤란·제2도시 마슈하드서 폭발음” <AFP>",
+    "title_ko": "[속보] “이란 테헤란·제2도시 마슈하드서 폭발음” <AFP>",
+    "link": "https://www.mk.co.kr/news/world/12247919",
+    "published": "Sat, 02 Jan 2027 07:53:01 +09:00",
+    "fetched_at": "2027-01-02 08:00:52",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공/운송",
+      "안전자산"
+    ],
+    "keywords": [
+      "이란",
+      "중동 리스크",
+      "지정학적 위기",
+      "유가"
+    ],
+    "reason": "중동 지역 군사적 충돌 고조는 글로벌 공급망 차질 우려와 함께 국제유가 급등 및 안전자산 선호 심리를 자극하여 국내외 금융시장의 변동성을 극대화합니다.",
+    "action_point": "원유 및 방산 관련주 비중을 점검하고 안전자산(달러, 금) 보유 비율을 확대하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+    "title_ko": "[속보] 미군, 트럼프 지시에 이란 공습 개시",
+    "link": "https://www.mk.co.kr/news/world/12247917",
+    "published": "Sat, 02 Jan 2027 07:49:58 +09:00",
+    "fetched_at": "2027-01-02 08:00:57",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공",
+      "원자재"
+    ],
+    "keywords": [
+      "이란 공습",
+      "중동 리스크",
+      "지정학적 위기",
+      "유가 급등"
+    ],
+    "reason": "중동 지정학적 리스크의 급격한 고조로 인해 글로벌 원유 공급 차질 우려가 커지며 유가 급등과 안전자산 선호 심리가 강화될 것입니다.",
+    "action_point": "원유 및 방산 관련주 비중을 점검하고 안전자산(달러, 금) 중심의 포트폴리오 방어력을 강화하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "레임덕 벼랑끝 트럼프, 새해부터 또 전쟁카드 - 동아일보",
+    "title_ko": "레임덕 벼랑끝 트럼프, 새해부터 또 전쟁카드",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5",
+    "published": "Fri, 01 Jan 2027 18:50:10 GMT",
+    "fetched_at": "2027-01-02 08:00:28",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방산",
+      "에너지",
+      "지정학적 리스크 관련 자산"
+    ],
+    "keywords": [
+      "트럼프",
+      "레임덕",
+      "전쟁카드",
+      "지정학적 리스크"
+    ],
+    "reason": "정치적 위기를 타개하기 위한 트럼프의 강경 외교 및 군사적 긴장 고조는 글로벌 금융시장의 불확실성을 확대하고 안전자산 선호 심리를 자극합니다.",
+    "action_point": "방산 및 에너지 섹터의 헤지 성격 비중을 점검하고 안전자산(달러, 금) 비중을 유지하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
+    "title_ko": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
+    "link": "https://www.mk.co.kr/news/world/12247908",
+    "published": "Sat, 02 Jan 2027 06:50:35 +09:00",
+    "fetched_at": "2027-01-02 08:01:05",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "사이버보안",
+      "소프트웨어",
+      "방위산업"
+    ],
+    "keywords": [
+      "AI해킹",
+      "사이버보안",
+      "비상사태",
+      "인공지능"
+    ],
+    "reason": "AI를 악용한 사이버 공격 급증으로 공공 및 민간 부문의 보안 비용 지출 확대가 불가피하며, 이는 관련 기술 수요 증가로 이어질 전망입니다.",
+    "action_point": "사이버보안 관련 기술력을 보유한 우량 소프트웨어 및 보안 섹터 비중 확대 검토"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "라울 카스트로 “모든 장애물 극복할 것”…미국 공습 후 첫 공개 메시지",
+    "title_ko": "라울 카스트로 “모든 장애물 극복할 것”…미국 공습 후 첫 공개 메시지",
+    "link": "https://www.mk.co.kr/news/world/12247904",
+    "published": "Sat, 02 Jan 2027 06:25:42 +09:00",
+    "fetched_at": "2027-01-02 08:01:12",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "에너지",
+      "지정학 리스크",
+      "방산"
+    ],
+    "keywords": [
+      "라울 카스트로",
+      "미국 공습",
+      "쿠바",
+      "지정학적 리스크"
+    ],
+    "reason": "미국과 쿠바 간의 군사적 충돌 및 긴장 고조는 중남미 지역의 지정학적 불안을 심화시켜 원자재 및 글로벌 위험선호 심리에 부정적 영향을 미칩니다.",
+    "action_point": "중남미 지정학 리스크에 따른 원자재 및 환율 변동성 확대에 대비하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 中 자동차’에 신차로 맞불",
+    "title_ko": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 중국 자동차’에 신차로 맞불",
+    "link": "https://www.mk.co.kr/news/business/12247909",
+    "published": "Sat, 02 Jan 2027 06:50:36 +09:00",
+    "fetched_at": "2027-01-02 08:01:03",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "이차전지"
+    ],
+    "keywords": [
+      "현대차",
+      "기아",
+      "중국차",
+      "유럽시장",
+      "하이브리드",
+      "전기차"
+    ],
+    "reason": "중국 전기차 업체의 유럽 공세와 폭스바겐·닛산 등 글로벌 완성차업체의 가격 경쟁 심화로 현대차·기아의 수익성 방어력이 시험대에 올랐습니다.",
+    "action_point": "현대차·기아의 유럽 판매량 및 하이브리드 마진율 추이를 모니터링하되 포트폴리오 비중은 유지하세요."
+  },
+  {
     "source": "Maeil_Business",
     "market": "KR",
     "title": "쿠바만 때리긴 아쉬웠나…이란 공격작전 꺼내든 美·이스라엘",
@@ -2700,172 +2873,5 @@
     ],
     "reason": "미국의 쿠바 공습으로 지정학적 긴장감이 고조되었으나, 트럼프 행정부의 향후 정책 불확실성에도 불구하고 글로벌 금융시장의 즉각적인 충격은 제한적임.",
     "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "2027 경제정책방향 - 넓어진 녹색 지원, 커진 통상 리스크 - 법률신문",
-    "title_ko": "2027 경제정책방향 - 넓어진 녹색 지원, 커진 통상 리스크",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sZ3RXYlBEektNQUlwb3dVMWJvMFc2VUR2ZG9fWjRBcUlPVlNMbXFJUnF6QWkyUVg3RlhGUnFBNnR0eEl4cjNLcWFzZEpsLXhRNWhLU0JzcnJxd0ZXRWxkcGxCa080d05HaXJubWdB0gFyQVVfeXFMT3k5OGQtT1NEd3p3bnl6OUlpdHNKUkRHTzk3V2dKRHEtOUhIVEN6dXRReGF0alVLTDNNSVV1RUZmbElIa1FwTkJxVVN2OS1ITGYxTFFYc0J6dXNCcEM0OVh1NTZodTBaZm9CbVYxRlhyeTFB?oc=5",
-    "published": "Tue, 29 Dec 2026 05:28:05 GMT",
-    "fetched_at": "2026-12-29 20:51:29",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "신재생에너지",
-      "무역/상사",
-      "대외경제"
-    ],
-    "keywords": [
-      "2027 경제정책방향",
-      "녹색 지원",
-      "통상 리스크"
-    ],
-    "reason": "정부의 녹색산업 지원 확대는 관련 섹터에 호재이나, 대외 통상 리스크 확대는 수출 중심의 국내 거시경제에 부담으로 작용함.",
-    "action_point": "친환경 정책 수혜주를 선별하고 수출 비중이 높은 대형주에 대한 통상 리스크 모니터링을 강화하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로 - KDI 경제교육정보센터",
-    "title_ko": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Nbm5reTluOTFvVGRKTVpQTXVQN1dWWDlWcVBNRzk1aE5QS2ZCWG95TWtpVzBVVmxZbDFUenBLY0FRN0xEMHViNGZSOHctZkFzeWRXazBFcHM3aWFoQW9jSDRsbk4wbTN2UVZr?oc=5",
-    "published": "Tue, 29 Dec 2026 11:02:42 GMT",
-    "fetched_at": "2026-12-29 20:51:19",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "정유",
-      "화학"
-    ],
-    "keywords": [
-      "석유수급",
-      "비축유",
-      "석유최고가격제",
-      "에너지위기"
-    ],
-    "reason": "향후 에너지 수급 위기 발생 시 정부의 가격 통제 및 비축유 방출 등 정책적 개입 가능성을 시사하는 연구 보고서로, 중장기 원유 시장 및 관련 섹터의 정책 리스크를 점검하게 함.",
-    "action_point": "에너지 및 정유 섹터 투자 시 정부 규제 정책 변화 모니터링 강화"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일 - KBS 뉴스",
-    "title_ko": "[속보] 조 대법원장 탄핵심판 첫 재판 종료…1월 12일 2차 변론준비기일",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YR3hEVFVhTUg0d0tfQkVvcHRrT3lhSzFDVHJvN0ptZkhKRFVKWkRWdGpSWGRoNFNhRElKV3RXSGRBbUxlYm9HTVUtaXRSRlNYeWJRLWN0cFhsMEJUdHl6TWs5LVZZUQ?oc=5",
-    "published": "Tue, 29 Dec 2026 08:12:00 GMT",
-    "fetched_at": "2026-12-29 20:51:24",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치/정책",
-      "국내 금융시장"
-    ],
-    "keywords": [
-      "대법원장",
-      "탄핵심판",
-      "사법부"
-    ],
-    "reason": "사법부 수장의 탄핵 심판 진행은 정치적 불확실성을 높일 수 있으나, 거시경제 및 금융시장 자산 가격에 미치는 직접적인 실물 경제적 충격은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라” - 경향신문",
-    "title_ko": "[속보] 헌재, 조희대 측에 '이재명 사건 예외적 신속 기일지정 이유 밝혀달라' - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45OTBDVk5WaWhpc2E1c3lEQS05ZzhDZFRvZlhRazdteHJHWVVjR2NyUE5VanJhc1dLQXhGNGZqMXJERHU5blE4RGU4LWZJZGF6ckNzLXFvc2g3Z9IBX0FVX3lxTE9ENk5PU29HSkFDbzF3MGV3QUFva2YweWZZZE9BQnEyM1VWWnZnYWZoS2pueU9nSVVSd3NiRGRSdEVYUUF4cF9zcGxvc3duVWdFclQyYjF4TUI0MUowS0g4?oc=5",
-    "published": "Tue, 29 Dec 2026 07:36:00 GMT",
-    "fetched_at": "2026-12-29 20:51:27",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "정치",
-      "국내증시"
-    ],
-    "keywords": [
-      "헌재",
-      "조희대",
-      "이재명",
-      "사법 리스크"
-    ],
-    "reason": "국내 정치 및 사법 리스크와 관련된 뉴스로, 거시경제나 금융시장 전반에 미치는 직접적인 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
-    "title_ko": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
-    "link": "https://www.mk.co.kr/news/economy/12245420",
-    "published": "Tue, 29 Dec 2026 19:45:54 +09:00",
-    "fetched_at": "2026-12-29 20:51:38",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "소비재",
-      "유통",
-      "내수주"
-    ],
-    "keywords": [
-      "소득세",
-      "과세표준",
-      "스텔스 증세",
-      "실질소득",
-      "감세"
-    ],
-    "reason": "소득세 과세표준 상향 조정은 중하위 소득자의 세부담을 완화하여 가처분 소득을 소폭 증가시키나, 거시경제 및 금융시장에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "베네수엘라→이란→쿠바…궁지 몰린 트럼프 ‘전쟁 돌려막기’ - 중앙일보",
-    "title_ko": "베네수엘라→이란→쿠바…궁지 몰린 트럼프 ‘전쟁 돌려막기’",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3SEJjc3FEZFI2SEk2Z1NOMVAxTlNQQi1jcEZRcF96UEJNQmJabHdjeGcxRFpfMWNyZHN1ZkJaVFVucFJ1Qmdhdk9ick9PS3JGazAxSnF3?oc=5",
-    "published": "Mon, 28 Dec 2026 20:00:00 GMT",
-    "fetched_at": "2026-12-29 12:19:42",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "에너지",
-      "방위산업",
-      "원자재"
-    ],
-    "keywords": [
-      "지정학적 리스크",
-      "원유",
-      "트럼프",
-      "중동",
-      "베네수엘라"
-    ],
-    "reason": "미국의 대외 개입 확대 가능성이 높아지면서 지정학적 긴장감이 고조되고 국제유가 변동성과 방산 섹터의 변동성이 확대될 수 있습니다.",
-    "action_point": "에너지 및 방산 관련 자산의 변동성에 대비해 포트폴리오 리스크를 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "중국 \"또 무력 사용\" 비판 가세…국제사회 ‘공습’ 규탄 - JTBC",
-    "title_ko": "중국 '또 무력 사용' 비판 가세…국제사회 '공습' 규탄",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0QmxZMjR1ak15WllUUGVqU2NYdjlxbXhhR0ZOSTRjanZ4eUN3YUVTMmV3ZnhfdFRMWW16Q0dPeHJVYU1GbU5uM1BkaEdCSmFzdWJxZw?oc=5",
-    "published": "Mon, 28 Dec 2026 22:46:00 GMT",
-    "fetched_at": "2026-12-29 12:19:49",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "방산",
-      "에너지",
-      "원자재",
-      "지정학"
-    ],
-    "keywords": [
-      "중국",
-      "무력 사용",
-      "공습",
-      "지정학적 리스크"
-    ],
-    "reason": "중국의 가세로 중동 및 글로벌 지정학적 갈등이 확전 양상을 보이며 원자재 가격 변동성 확대와 위험자산 투자 심리 위축을 유발함.",
-    "action_point": "방산 및 에너지 섹터 비중을 유지하고 위험자산 비중을 일시적으로 축소하라."
   }
 ]
