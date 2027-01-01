@@ -1,5 +1,242 @@
 [
   {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "쿠바만 때리긴 아쉬웠나…이란 공격작전 꺼내든 美·이스라엘",
+    "title_ko": "쿠바만 때리긴 아쉬웠나…이란 공격작전 꺼내든 美·이스라엘",
+    "link": "https://www.mk.co.kr/news/world/12247893",
+    "published": "Fri, 01 Jan 2027 22:27:15 +09:00",
+    "fetched_at": "2027-01-02 02:50:25",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "원자재",
+      "채권"
+    ],
+    "keywords": [
+      "이란",
+      "이스라엘",
+      "미국",
+      "지정학적 리스크",
+      "국채금리"
+    ],
+    "reason": "미국과 이스라엘의 대(對)이란 공격 가능성 제기로 중동 지정학적 리스크가 고조되며 에너지 가격 변동성 확대 및 안전자산 선호 심리가 강화될 것입니다.",
+    "action_point": "원유 및 방산 관련 자산 비중을 점검하고 포트폴리오의 리스크 헤지를 강화하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "title_ko": "미 정보당국, 쿠바와 니카라과가 드론 체계를 중국에 의존하고 있다고 밝혀",
+    "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+    "published": "Fri, 01 Jan 2027 17:29:19 GMT",
+    "fetched_at": "2027-01-02 02:49:40",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "지정학",
+      "테크"
+    ],
+    "keywords": [
+      "미중갈등",
+      "쿠바",
+      "드론",
+      "지정학적 리스크"
+    ],
+    "reason": "미국과 중남미 간 지정학적 긴장이 고조되면서 글로벌 공급망 불안 및 지정학 리스크가 확대될 가능성이 있습니다.",
+    "action_point": "방산 및 지정학적 리스크 헤지 자산 비중 유지"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오 - 연합뉴스",
+    "title_ko": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbEo2dFAyWWFXR1pXcm1kUnIwTjhFbjBpRUZrVVVUemVDOUZwYWlrR1hSenR1eDlJTWwtaVgzNDF6a1ZNdUoyaFJ3NDdfVnRlMXNxQzVPRncyb2vSAWBBVV95cUxNY0dwVkJ1REdNbFQtTzVxVEIybU5PMm1ObGtNU0dKN09QczhUeGFfU2Y0ZWc1Z2VaZzhjbVc0cU9XQXFtQnNMT1F5Z2Fyb3RXMEZvck9DZGt6VHR0TmVkVTI?oc=5",
+    "published": "Fri, 01 Jan 2027 16:17:39 GMT",
+    "fetched_at": "2027-01-02 02:49:48",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "금융",
+      "에너지",
+      "기술주"
+    ],
+    "keywords": [
+      "AI",
+      "금융위기",
+      "유가붕괴",
+      "월가",
+      "비상시나리오"
+    ],
+    "reason": "AI 거품론에 따른 금융 시스템 리스크와 에너지 가격 급락 시나리오는 글로벌 증시 전반의 변동성을 극대화하고 안전자산 선호 심리를 자극할 수 있습니다.",
+    "action_point": "고위험 성장주 및 에너지 관련 자산 비중을 축소하고 현금 및 방어주 중심의 포트폴리오 재편을 검토하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "title_ko": "수십 년 만에 가장 강력한 엘니뇨, 2027년 해운 및 식품 가격 상승 유발 전망",
+    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "published": "Fri, 01 Jan 2027 05:01:01 GMT",
+    "fetched_at": "2027-01-02 02:49:34",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "농업",
+      "식품",
+      "해운/물류"
+    ],
+    "keywords": [
+      "엘니뇨",
+      "식품 가격",
+      "해운 운임",
+      "농산물 생산"
+    ],
+    "reason": "역대급 엘니뇨 현상으로 인한 작황 부진과 물류 차질이 2027년 글로벌 식품 인플레이션과 운임 상승을 압박할 가능성이 큼.",
+    "action_point": "농산물 ETF 및 글로벌 식품·해운 섹터의 인플레이션 헤지 수단 편입을 검토하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+    "title_ko": "중국 BYD, 경쟁 심화로 6년 만에 가장 부진한 판매 성장세 기록",
+    "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+    "published": "Fri, 01 Jan 2027 10:53:21 GMT",
+    "fetched_at": "2027-01-02 02:49:45",
+    "sentiment": "악재",
+    "importance": 3,
+    "sectors": [
+      "자동차",
+      "이차전지"
+    ],
+    "keywords": [
+      "BYD",
+      "중국 자동차",
+      "무역 장벽",
+      "해외 진출"
+    ],
+    "reason": "중국 최대 전기차 업체인 BYD의 성장세 둔화는 글로벌 전기차 시장의 가격 경쟁 심화와 주요국의 무역 장벽 강화가 실질적 타격을 주고 있음을 시사한다.",
+    "action_point": "중국 전기차 및 관련 배터리 공급망 기업의 투자 비중을 축소하고 실적 둔화 여부를 모니터링하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
+    "title_ko": "2027 포항경제 전망 기상 '구름'...이차전지에 반등 기대",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1cTg2QmVZNFd6UWJzV3pDWnE3T084QUxJYnQ1NGJHNzNZQi1CNURDU1ozckJxR0ZfbERSNEFHXzI0MTdmWmFHZWpNeUI4MUlyY2ItSGh3cU9SUQ?oc=5",
+    "published": "Fri, 01 Jan 2027 11:55:00 GMT",
+    "fetched_at": "2027-01-02 02:49:56",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "이차전지",
+      "지역경제"
+    ],
+    "keywords": [
+      "포항경제",
+      "이차전지",
+      "2027전망"
+    ],
+    "reason": "특정 지역 경제의 장기 전망과 특정 섹터(이차전지)의 반등 기대를 다룬 지역 뉴스로, 거시경제나 국내 전체 증시에 미치는 직접적 영향은 제한적임.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[동아시론/안세영]양 떼만큼 겹겹인 경제 파고… 30년 전 외환위기 잊었나 - 동아일보",
+    "title_ko": "[동아시론/안세영] 양 떼만큼 겹겹인 경제 파고… 30년 전 외환위기 잊었나",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeDU1dmZKMlVTUnNPaDZsTFlrMkhsaW9IWTdJNHhkSkk1LUNERDB3NUtBdVdVcjloMEZrR1VsWmx2b3drNnlKU3o1c0ltdWVzWnZQMkMyMFpoTkxkbmI4dnZZd2JBMGVCRE9xNEN2NXE4ckhsX3fSAWZBVV95cUxOTktrUm1uZXQ0WWFPcWFDSi13cVZvTEZab3A2ZnU4WVU0aXlFcmpVR3pwR0VjTTIxM21iYkhESXl2T2loY2FhSkE4R1RoTDI3dU51a0kzUFVQcDhfb0dxM2pzdHNLdWc?oc=5",
+    "published": "Fri, 01 Jan 2027 14:15:00 GMT",
+    "fetched_at": "2027-01-02 02:50:04",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "거시경제",
+      "금융",
+      "원화환율"
+    ],
+    "keywords": [
+      "외환위기",
+      "경제 파고",
+      "복합 위기",
+      "환율"
+    ],
+    "reason": "과거 외환위기를 상기하며 대내외 복합 경제 위기에 대한 경각심을 촉구하는 칼럼으로, 직접적인 시장 충격보다는 심리적 경고 성격이 강함.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[사설] 외환위기 30년, 일찍 터뜨린 ‘샴페인의 저주’ 잊지 말아야 - 조선일보",
+    "title_ko": "[사설] 외환위기 30년, 일찍 터뜨린 ‘샴페인의 저주’ 잊지 말아야",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2N2MXotSFB2ZmRMaS02cG5mdXJCZDBsVlpMZ21vamtILU1GVlJEa0xLaWxZRXh6bkNFWlg0MndrUzB1Zi00MW1kVGg3TXhySEJXaExUV3dHdzBUcWo5S09ybDl5aHlXOTB3ZEVQdHpMVHdPOEN4X1RtX3lsWkJGSWRZSkd2dw?oc=5",
+    "published": "Fri, 01 Jan 2027 15:20:00 GMT",
+    "fetched_at": "2027-01-02 02:50:12",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "거시경제",
+      "금융",
+      "정책"
+    ],
+    "keywords": [
+      "외환위기",
+      "샴페인의 저주",
+      "거시경제",
+      "재정건전성"
+    ],
+    "reason": "과거 외환위기의 교훈을 상기시키며 대내외 경제 리스크 관리와 재정 건전성의 중요성을 강조하는 사설로, 직접적인 단기 시장 충격보다는 장기적 정책 기조에 영향을 미칩니다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "테슬라, 기습 가격인상 … 모델Y·3 최대 170만원↑",
+    "title_ko": "테슬라, 기습 가격인상… 모델Y·3 최대 170만원↑",
+    "link": "https://www.mk.co.kr/news/business/12247896",
+    "published": "Fri, 01 Jan 2027 22:55:53 +09:00",
+    "fetched_at": "2027-01-02 02:50:18",
+    "sentiment": "호재",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "이차전지"
+    ],
+    "keywords": [
+      "테슬라",
+      "가격인상",
+      "전기차"
+    ],
+    "reason": "전기차 선두 업체의 가격 인상은 마진 방어 및 수요 회복 신호로 해석될 수 있어 관련 밸류체인에 긍정적입니다.",
+    "action_point": "테슬라 관련 2차전지 부품주 실적 개선 여부 점검."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
+    "title_ko": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
+    "link": "https://www.mk.co.kr/news/business/12247889",
+    "published": "Fri, 01 Jan 2027 20:51:34 +09:00",
+    "fetched_at": "2027-01-02 02:50:30",
+    "sentiment": "악재",
+    "importance": 2,
+    "sectors": [
+      "자동차",
+      "이차전지"
+    ],
+    "keywords": [
+      "테슬라",
+      "전기차 가격인상",
+      "보조금 축소",
+      "모델Y"
+    ],
+    "reason": "새해 테슬라 차량 가격 인상과 정부 보조금 축소가 맞물려 국내 전기차 소비자의 구매 부담이 가중되며 관련 섹터 단기 수요 둔화 우려가 커짐.",
+    "action_point": "국내 전기차 및 배터리 관련 부품주 단기 수요 위축 여부 모니터링 후 보수적 접근"
+  },
+  {
     "source": "CNBC_World",
     "market": "GLOBAL",
     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
@@ -2630,241 +2867,5 @@
     ],
     "reason": "중국의 가세로 중동 및 글로벌 지정학적 갈등이 확전 양상을 보이며 원자재 가격 변동성 확대와 위험자산 투자 심리 위축을 유발함.",
     "action_point": "방산 및 에너지 섹터 비중을 유지하고 위험자산 비중을 일시적으로 축소하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    "title_ko": "이란 전쟁이 암호화폐를 시험하다: 두바이와 비트코인의 대응 결과",
-    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    "published": "Tue, 29 Dec 2026 00:21:14 GMT",
-    "fetched_at": "2026-12-29 12:19:24",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "암호화폐",
-      "핀테크",
-      "에너지"
-    ],
-    "keywords": [
-      "이란 전쟁",
-      "두바이",
-      "비트코인",
-      "지정학적 리스크"
-    ],
-    "reason": "지정학적 충격 속에서 암호화폐 시장의 회복력을 보여주었으나, 향후 유가 변동과 제재 조치에 따라 변동성 확대 가능성이 존재합니다.",
-    "action_point": "암호화폐 자산 비중을 유지하되 지정학적 리스크에 따른 변동성 확대를 대비하십시오."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "핵전쟁 위기 겪었던 미국·쿠바…트럼프 공습에 11년 만에 단교 - 전남일보|진일보",
-    "title_ko": "핵전쟁 위기 겪었던 미국·쿠바…트럼프 공습에 11년 만에 단교",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCaktHWTZMQzRxMlVzQ0xOdDhOT2NMMVlBQ1lpQjk0WXJoVEhvV2VfV0V2d0EtOXhJekVTNi0wN0o1RnhpdHFKWmpHY01nX3Bpa1FZTkdrdml1MDFmX2NBUDNkcjBuc2RXMnoxNDA3RQ?oc=5",
-    "published": "Tue, 29 Dec 2026 02:31:50 GMT",
-    "fetched_at": "2026-12-29 12:20:01",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방산",
-      "지정학적 리스크"
-    ],
-    "keywords": [
-      "트럼프",
-      "쿠바",
-      "단교",
-      "지정학적 리스크"
-    ],
-    "reason": "미국과 쿠바의 단교 및 지정학적 긴장 고조는 중남미 지역 불안정을 가중시키고 글로벌 정치 리스크를 확대시킵니다.",
-    "action_point": "지정학적 리스크 확대에 따른 방산 섹터 단기 수혜 여부 점검"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-    "title_ko": "아메리칸항공, FAA의 운항 금지 조치에 따라 최소 1월 2일까지 쿠바 노선 운항 중단",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-    "published": "Tue, 29 Dec 2026 01:13:25 GMT",
-    "fetched_at": "2026-12-29 12:19:22",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "항공",
-      "여행"
-    ],
-    "keywords": [
-      "아메리칸항공",
-      "쿠바",
-      "FAA",
-      "운항 중단"
-    ],
-    "reason": "특정 항공사의 국소적인 노선 중단 이슈로 글로벌 거시경제나 금융시장 전체에 미치는 영향은 제한적이다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-    "title_ko": "2026년 마지막 거래주 시작한 뉴욕증시, 주요 지수 하락 마감 속 S&P 500 선물 보합세",
-    "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-    "published": "Tue, 29 Dec 2026 01:46:31 GMT",
-    "fetched_at": "2026-12-29 12:19:28",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "대형주",
-      "주식 전반"
-    ],
-    "keywords": [
-      "S&P 500",
-      "연말 장세",
-      "증시 하락"
-    ],
-    "reason": "연말 거래량이 줄어든 휴일 단축 주간에 주요 지수가 하락 출발했으나, 방향성이 뚜렷하지 않아 매크로 전반에 미치는 영향은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[美 쿠바 공격] 한때 핵전쟁 위기까지…혁명 이후 67년 악연(종합) - 연합뉴스",
-    "title_ko": "[미국 쿠바 공격] 한때 핵전쟁 위기까지…혁명 이후 67년 악연",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45aUtRSHc5NG9sMUFCc092RDVJbmJmWEktV0NFVlYxQXZKNGtNbDRBYjdaOERwSk1TdFhQc0gyZzRIQndMSXBOOXFOS2xnUDNrVm9NOXU0MnJHMWvSAWBBVV95cUxOb2VnTDN5UHdXRldtcy1OcGw2NVFnQ1lJN3pnVGxCRXgzaTBLZk8taFVabEtwVzVPanZVM3d0VWdBTTFxTFA5TEZhdGxjenNFRVNGLVZrOVZLWnZGYlBVVE0?oc=5",
-    "published": "Tue, 29 Dec 2026 01:54:58 GMT",
-    "fetched_at": "2026-12-29 12:19:35",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "방산",
-      "에너지"
-    ],
-    "keywords": [
-      "미국",
-      "쿠바",
-      "지정학적 리스크",
-      "핵전쟁 위기"
-    ],
-    "reason": "미국과 쿠바 간의 지정학적 긴장 고조는 중남미 지역 불안정성을 높이고 원유 공급 우려 및 안전자산 선호 심리를 자극할 수 있습니다.",
-    "action_point": "지정학적 리스크 확대에 따른 유가 변동성을 주시하고 방산주 비중을 점검하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 이 대통령 \"균형발전에 나라운명…역사적 사명감으로 역량 집중\" - 연합뉴스TV",
-    "title_ko": "[속보] 이 대통령 \"균형발전에 나라운명…역사적 사명감으로 역량 집중\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42Mlc5M2NuZXprR1hvMUI3dFJ3dnZZdWNlVVJmX0wyWnhSN0xJRTRhTExOQUJ2a3QtdzR5a2NQNEVhTFB1ZGRKNnVoWUpEU0Z0MjV4R3RHcktYYmNSWE1UNHpBM0xnRUE?oc=5",
-    "published": "Tue, 29 Dec 2026 01:12:00 GMT",
-    "fetched_at": "2026-12-29 12:19:56",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "건설",
-      "부동산",
-      "지방 인프라"
-    ],
-    "keywords": [
-      "균형발전",
-      "지방 투자",
-      "인프라"
-    ],
-    "reason": "정부의 국가 균형발전 정책 강화 시사로, 향후 지방 인프라 및 부동산 관련 정책적 변화가 예상되나 거시경제적 파급효과는 단기적으로 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "美 쿠바 공습에도… 국제 금융시장 영향 제한적 - 조선일보",
-    "title_ko": "美 쿠바 공습에도… 국제 금융시장 영향 제한적",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUZybmUxM3dkZl9NVGtMeGxGN3QyZzUtY1hqc2I4YnhRWlBoTnkzLVJyLUJ5ZG1mclY4WXBxcFF3RVlQbXV6NVh3T1FsN3pVd0I3T01LNllDcjNLV0R1OElLZ0RGcExVRWlvTWpDWVZVZzY1SVdnajN2WXpyV0Jnc3dGZjhCUTkyR1o3UFZn?oc=5",
-    "published": "Tue, 29 Dec 2026 00:34:00 GMT",
-    "fetched_at": "2026-12-29 12:20:04",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "지정학",
-      "국제금융"
-    ],
-    "keywords": [
-      "미국",
-      "쿠바",
-      "공습",
-      "금융시장"
-    ],
-    "reason": "미국의 쿠바 공습이라는 지정학적 이벤트가 발생했으나, 시장에 미치는 파급 효과와 실질적인 경제적 영향은 제한적인 수준에 그침.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데",
-    "title_ko": "ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데",
-    "link": "https://www.mk.co.kr/news/stock/12244943",
-    "published": "Tue, 29 Dec 2026 11:30:52 +09:00",
-    "fetched_at": "2026-12-29 12:20:18",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "자산운용",
-      "증권"
-    ],
-    "keywords": [
-      "ETF",
-      "개인투자자",
-      "자금 이동",
-      "미국 지수",
-      "머니마켓"
-    ],
-    "reason": "개인투자자들의 ETF 자금이 상반기 AI 반도체에서 하반기 미국 지수 및 머니마켓 등으로 이동하며 단기 수급 변동성이 확대되고 있음.",
-    "action_point": "개인 수급이 집중되는 미국 지수형 ETF와 MMF 등 단기 자금 시장 흐름을 주시하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "title_ko": "트럼프, 미국의 쿠바 타격 이후 쿠바가 '우리 본토에 직접적 위협'이었다고 밝혀",
-    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    "published": "Mon, 28 Dec 2026 18:11:48 GMT",
-    "fetched_at": "2026-12-29 05:28:12",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "지정학 리스크 관련 자산"
-    ],
-    "keywords": [
-      "트럼프",
-      "쿠바",
-      "미국 군사작전",
-      "지정학적 리스크",
-      "원자재"
-    ],
-    "reason": "미국의 쿠바 군사 타격과 추가 행동 가능성은 카리브해 및 중남미 지역의 지정학적 긴장을 급격히 고도시켜 글로벌 금융 시장의 안전자산 선호 심리를 자극하고 원유 가격 변동성을 확대할 수 있습니다.",
-    "action_point": "방산주 비중을 점검하고 안전자산(달러, 금) 및 에너지 섹터 중심의 포트폴리오 방어력을 강화하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\" - 연합뉴스TV",
-    "title_ko": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\"",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQ180cHR1TVlyeFdCZV9VX05KZElVb1ZvR2FseXR6Ump1Y2ZCYlk4eXdWSTByb19YV2dpdjdBYWdwVGRWV1BWeGZhU2VYV1lfWTAweHhBem1raDNlNmUzUGFUQjhLMnc?oc=5",
-    "published": "Mon, 28 Dec 2026 07:13:00 GMT",
-    "fetched_at": "2026-12-29 05:28:24",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "항공/해운",
-      "글로벌 증시"
-    ],
-    "keywords": [
-      "트럼프",
-      "쿠바",
-      "공습",
-      "지정학적 리스크"
-    ],
-    "reason": "미국의 군사적 개입과 지정학적 긴장 고조는 글로벌 안전자산 선호 심리를 자극하고 원유 가격 변동성을 확대하여 증시에 하방 압력으로 작용합니다.",
-    "action_point": "위험자산 비중을 축소하고 원유 및 방산 등 안전·헷지 자산 보유를 확대하라."
   }
 ]
