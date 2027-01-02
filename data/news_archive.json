@@ -2,6 +2,328 @@
   {
     "source": "CNBC_World",
     "market": "GLOBAL",
+    "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+    "title_ko": "트럼프, '미국의 완전한 승리' 거둘 때까지 이란과의 전쟁 지속될 것",
+    "link": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+    "published": "Sat, 02 Jan 2027 16:47:40 GMT",
+    "fetched_at": "2027-01-03 02:15:38",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "해운/물류"
+    ],
+    "keywords": [
+      "이란 전쟁",
+      "트럼프",
+      "지정학적 리스크",
+      "원유 공급"
+    ],
+    "reason": "중동 지정학적 리스크가 장기화될 경우 유가 급등과 글로벌 인플레이션 압력이 재부각되며 금융시장 전반의 변동성을 확대시킬 것",
+    "action_point": "에너지 및 방산 섹터 비중을 유지하고 원유 가격 추이에 따른 인플레이션 헤지 자산을 점검하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 트럼프 \"이란 전쟁기계 파괴까지 작전 계속‥오래 안 걸릴 것\" - MBC 뉴스",
+    "title_ko": "[속보] 트럼프 \"이란 전쟁기계 파괴까지 작전 계속… 오래 안 걸릴 것\"",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2eVBZTks4VmliSUlZdHJsY1AxZW5wTU1yVldMX1Y1Z25paXlkem9XTmdkbUdmaFFid19CWW15MWx5TU82V0tCTWtGZVFEVDNTMkMwLUF6YUtneks2ekVpOWFkV3hGLXBHSGM3UG52aGFMTUpaNkHSAXZBVV95cUxPUkhWOURlaE9UUnBtbHFjTVJSc2txckw2WDh6em9heGJSODBycDJfZzZzb2lxa1ByelY5UnhtWGVBRS1DMjdRUXIxNGh5Tm1ycktuSXRHNFdKR2tWMmF0d0JGZWhNUzJCVDFNWWZWRU5hWkk5eXlB?oc=5",
+    "published": "Sat, 02 Jan 2027 14:53:03 GMT",
+    "fetched_at": "2027-01-03 02:15:59",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "해운/물류"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "중동 리스크",
+      "지정학적 위기",
+      "원유"
+    ],
+    "reason": "미국과 이란 간의 무력 충돌 장기화 우려는 중동발 원유 공급 차질과 글로벌 인플레이션 압력을 높여 위험자산 회피 심리를 자극합니다.",
+    "action_point": "방산주 비중을 유지하고 원유 선물 및 안전자산 비중 확대를 검토하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "트럼프 \"이란 전쟁기계 파괴 때까지 공격…오래 안 걸릴 것\" - 연합뉴스TV",
+    "title_ko": "트럼프 \"이란 전쟁기계 파괴 때까지 공격…오래 안 걸릴 것\"",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUllKMlVEd1pHN0c0UzhpenRQVW5NdWRvZHVrUmRhS2hOdnA3Y19jNkgxQ1lIOXVkLVBLekhrTTJ0alpoalhfUF9MRVlGbzZOMFpkUW92SjBfbkZFVUN3UXR1YmpZWUE?oc=5",
+    "published": "Sat, 02 Jan 2027 15:28:00 GMT",
+    "fetched_at": "2027-01-03 02:16:03",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공",
+      "해운"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "전쟁",
+      "지정학적 리스크",
+      "원유"
+    ],
+    "reason": "중동 지역의 지정학적 긴장 고조는 국제유가 변동성을 확대하고 글로벌 인플레이션 압력을 자극하여 금융시장 전반의 리스크 회피 심리를 강화합니다.",
+    "action_point": "원유 및 방산 관련 자산 비중을 점검하고 안전자산(달러, 금) 보유 확대를 검토하라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "트럼프 \"이란 공습 규모, 지난해 2월 첫 공격 압도\"...이란 전쟁 기계 파괴까지 작전 계속 - JTBC",
+    "title_ko": "트럼프 \"이란 공습 규모, 지난해 2월 첫 공격 압도\"...이란 전쟁 기계 파괴까지 작전 계속",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sTmE3NFhqVGZsQ1NSRURaVjRpYWNad2U4SlZ6TmVRckR3NDhYR2ZiOEx2LVFWZFpibXR3V2ROeG5ZWEM1Q0I2SDlCM25FOEVwLXoxMA?oc=5",
+    "published": "Sat, 02 Jan 2027 16:18:00 GMT",
+    "fetched_at": "2027-01-03 02:16:12",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "항공",
+      "원자재"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "공습",
+      "지정학적 리스크",
+      "원유"
+    ],
+    "reason": "미국의 대규모 이란 공습 지속은 중동 지정학적 리스크를 극대화하여 국제유가 급등 및 글로벌 공급망 불안을 유발할 위험이 큼.",
+    "action_point": "방산 및 에너지 섹터 비중을 확대하고 고환율 수혜 자산 중심의 포트폴리오 방어력 강화."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "공중엔 B-1·해상엔 항모 2척…“이란 표적 1000개 이상타격”",
+    "title_ko": "공중엔 B-1·해상엔 항모 2척…“이란 표적 1000개 이상 타격”",
+    "link": "https://www.mk.co.kr/news/world/12248078",
+    "published": "Sun, 03 Jan 2027 01:22:38 +09:00",
+    "fetched_at": "2027-01-03 02:16:20",
+    "sentiment": "악재",
+    "importance": 5,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "항공",
+      "원자재"
+    ],
+    "keywords": [
+      "미국",
+      "이스라엘",
+      "이란",
+      "항모",
+      "지정학적 리스크"
+    ],
+    "reason": "중동 지역의 전면전 가능성 대두로 국제 유가 변동성 확대 및 글로벌 금융시장 내 안전자산 선호 심리가 급격히 강화될 것임.",
+    "action_point": "원유 및 방산 관련 자산 비중을 확대하고 안전자산 중심으로 포트폴리오 방어력을 높여라."
+  },
+  {
+    "source": "GoogleNews_Korea",
+    "market": "KR",
+    "title": "[속보] 백악관 “이란 최고지도자 생사 확인에 시간 필요” - KBS 뉴스",
+    "title_ko": "[속보] 백악관 “이란 최고지도자 생사 확인에 시간 필요”",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtcUxlSHlzREJHTHVaS01MQ3NZb1FYbW5qX2Vza1diSjJ1SGNSYXBGejMxd1VWNVQxUlVaX2pjTEF0WjhObUVXZkxvTVdHZ0E1VGlKaUFrSHJCaTYxSTZMZ0ZDSTE5UQ?oc=5",
+    "published": "Sat, 02 Jan 2027 15:44:00 GMT",
+    "fetched_at": "2027-01-03 02:16:10",
+    "sentiment": "중립",
+    "importance": 4,
+    "sectors": [
+      "에너지",
+      "방위산업",
+      "환율"
+    ],
+    "keywords": [
+      "백악관",
+      "이란",
+      "지정학적 리스크",
+      "중동 정세"
+    ],
+    "reason": "중동 지역의 정치적 불확실성이 고조되며 국제 유가 및 안전자산 선호 심리에 단기적 변동성을 유발할 수 있습니다.",
+    "action_point": "원유 및 방산 관련 자산의 변동성을 주시하되, 과도한 추격 매수는 자제하라."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "트럼프 “美민주당이 이란의 희망”…탄핵 추진 맹비난",
+    "title_ko": "트럼프 “美민주당이 이란의 희망”…탄핵 추진 맹비난",
+    "link": "https://www.mk.co.kr/news/world/12248077",
+    "published": "Sun, 03 Jan 2027 00:55:43 +09:00",
+    "fetched_at": "2027-01-03 02:16:23",
+    "sentiment": "악재",
+    "importance": 4,
+    "sectors": [
+      "방위산업",
+      "에너지",
+      "항공",
+      "지정학 리스크 관련주"
+    ],
+    "keywords": [
+      "트럼프",
+      "이란",
+      "탄핵",
+      "재공습",
+      "지정학적 리스크"
+    ],
+    "reason": "미국의 이란 재공습과 국내 정치적 탄핵 이슈가 맞물리면서 중동 지정학적 리스크가 고조되고 글로벌 원유 시장 및 금융시장의 변동성이 확대될 가능성이 큽니다.",
+    "action_point": "원유 및 방산 관련주 비중을 유지하고 안전자산 선호 심리에 따른 포트폴리오 변동성을 점검하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+    "title_ko": "테슬라, 4분기 51만 1천 대 및 2026년 연간 184만 대 인도량 기록",
+    "link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+    "published": "Sat, 02 Jan 2027 14:44:45 GMT",
+    "fetched_at": "2027-01-03 02:15:42",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "자동차",
+      "이차전지",
+      "전기차"
+    ],
+    "keywords": [
+      "테슬라",
+      "인도량",
+      "전기차 경쟁",
+      "중국 시장"
+    ],
+    "reason": "테슬라의 인도량이 시장 기대치를 반영하며 전기차 시장 내 경쟁 심화와 중국 내 수요 둔화 우려를 지속시키고 있어 관련 섹터에 중립적인 영향을 미칩니다.",
+    "action_point": "전기차 및 2차전지 관련주 밸류에이션 점검 및 비중 유지"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+    "title_ko": "버크셔 해서웨이, 2026년 4년 만에 최대 격차로 S&P 500 수익률 상회",
+    "link": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+    "published": "Sat, 02 Jan 2027 16:18:39 GMT",
+    "fetched_at": "2027-01-03 02:15:50",
+    "sentiment": "호재",
+    "importance": 3,
+    "sectors": [
+      "금융",
+      "지주사",
+      "가치주"
+    ],
+    "keywords": [
+      "버크셔 해서웨이",
+      "그렉 아벨",
+      "S&P 500",
+      "가치투자"
+    ],
+    "reason": "그렉 아벨 체제 첫해 버크셔 해서웨이가 시장 수익률을 크게 상회하며 가치주와 대형 지주사 모델의 저력을 증명함.",
+    "action_point": "우량 가치주 및 현금 창출력이 검증된 대형 지주사 중심의 포트폴리오 방어력 점검."
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“상급지 갈아타기, 난 포기할란다”…집값 올라도 대출 막히자 ‘한숨’",
+    "title_ko": "“상급지 갈아타기, 난 포기할란다”…집값 올라도 대출 막히자 ‘한숨’",
+    "link": "https://www.mk.co.kr/news/economy/12248070",
+    "published": "Sat, 02 Jan 2027 22:04:55 +09:00",
+    "fetched_at": "2027-01-03 02:16:41",
+    "sentiment": "중립",
+    "importance": 3,
+    "sectors": [
+      "부동산",
+      "은행/금융"
+    ],
+    "keywords": [
+      "대출규제",
+      "상급지 갈아타기",
+      "서울 아파트값",
+      "자산 양극화"
+    ],
+    "reason": "강화된 대출 규제로 인해 하위 자산 계층의 상급지 이동이 제한되면서 부동산 시장 내 거래가 위축되고 자산 계층 간 이동이 심화되고 있다.",
+    "action_point": "서울 상급지 고가 주택 중심의 똘똘한 한 채 전략을 유지하고 레버리지 축소에 대비하라."
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
+    "title": "Domain experts: How industry experience can help you land your dream AI job",
+    "title_ko": "도메인 전문가들: 산업 경험이 꿈의 AI 일자리를 잡는 데 도움이 되는 방법",
+    "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    "published": "Sat, 02 Jan 2027 05:01:01 GMT",
+    "fetched_at": "2027-01-03 02:15:52",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "인공지능",
+      "소프트웨어",
+      "고용"
+    ],
+    "keywords": [
+      "AI 스타트업",
+      "도메인 지식",
+      "엔지니어링",
+      "채용 시장"
+    ],
+    "reason": "AI 시장이 순수 기술 개발을 넘어 특정 산업의 실무 경험을 갖춘 융합형 인재 채용으로 다변화되고 있음을 시사한다.",
+    "action_point": "해당 없음"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "“카드로 이렇게 많이 긁었다고?”…대구·부산·수원 5만원 중 1만원은 의료비",
+    "title_ko": "대구·부산·수원 등 주요 도시 카드 소비 중 의료비 비중 20% 상회",
+    "link": "https://www.mk.co.kr/news/economy/12248074",
+    "published": "Sat, 02 Jan 2027 22:29:44 +09:00",
+    "fetched_at": "2027-01-03 02:16:28",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "헬스케어",
+      "제약·바이오",
+      "내수 소비재"
+    ],
+    "keywords": [
+      "의료비",
+      "카드 소비",
+      "고령화",
+      "내수 트렌드"
+    ],
+    "reason": "주요 지방 거점 도시에서 의료비 지출 비중이 급증하며 인구 고령화에 따른 필수 소비 구조 변화를 시사하나, 거시경제 전반에 미치는 충격은 제한적이다.",
+    "action_point": "헬스케어 및 시니어 산업 관련 종목의 구조적 성장세 수혜 여부 점검"
+  },
+  {
+    "source": "Maeil_Business",
+    "market": "KR",
+    "title": "창업 3년도 안 됐는데 ‘1000억 뭉칫돈’…초기 스타트업에 관심 몰린 이유",
+    "title_ko": "창업 3년도 안 됐는데 ‘1000억 뭉칫돈’…초기 스타트업에 관심 몰린 이유",
+    "link": "https://www.mk.co.kr/news/business/12248072",
+    "published": "Sat, 02 Jan 2027 22:25:29 +09:00",
+    "fetched_at": "2027-01-03 02:16:32",
+    "sentiment": "중립",
+    "importance": 2,
+    "sectors": [
+      "벤처캐피탈",
+      "AI",
+      "로봇",
+      "딥테크"
+    ],
+    "keywords": [
+      "스타트업",
+      "AI",
+      "로봇",
+      "투자금",
+      "딥테크"
+    ],
+    "reason": "AI와 로봇 등 딥테크 분야의 초기 스타트업으로 자금이 집중되나 벤처 생태계 전반의 양극화가 심화되는 양상이다.",
+    "action_point": "유망 AI·로봇 초기 스타트업 및 관련 벤처캐피탈(VC) 펀딩 동향 모니터링"
+  },
+  {
+    "source": "CNBC_World",
+    "market": "GLOBAL",
     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
     "title_ko": "미국과 이스라엘의 대이란 공습 재개로 중동 전역 항공편 차질",
     "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
@@ -2595,315 +2917,5 @@
     ],
     "reason": "명품 브랜드의 핵심 자산인 VVIP 고객을 비하한 발언으로 구찌의 브랜드 가치 훼손 및 실적 부진 장기화 우려가 심화됨.",
     "action_point": "케어링 및 관련 럭셔리 섹터 주식 비중 축소 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "침묵하는 젤렌스키…뒷전으로 밀리는 우크라 전쟁 - 연합뉴스TV",
-    "title_ko": "침묵하는 젤렌스키…뒷전으로 밀리는 우크라 전쟁",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tM1ZBT2U5TEh0aE5QVGlabFZfaEloSlR4WmlmUWIwbGlKZ1FTSjRpVTN6VDNJY0tBa3Z3ejNXUmYtQ3ZlbEdKaURteTlMRkc0SXZTYVpISEJrUnJnTTUwT2M0eF9aWmM?oc=5",
-    "published": "Wed, 30 Dec 2026 09:41:00 GMT",
-    "fetched_at": "2026-12-31 01:41:59",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "건설/인프라"
-    ],
-    "keywords": [
-      "우크라이나 전쟁",
-      "젤렌스키",
-      "지정학적 리스크"
-    ],
-    "reason": "우크라이나 전쟁 관련 지정학적 긴장감이 완화되거나 시장의 관심에서 멀어지면서 관련 테마주의 변동성이 축소될 수 있습니다.",
-    "action_point": "방산 및 우크라이나 재건 관련주의 단기 모멘텀 약화에 따른 비중 조절 검토"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "[올해의 10대 뉴스 : 국제]베네수·이란·쿠바…미국의 끝없는 전쟁 - 경향신문",
-    "title_ko": "[올해의 10대 뉴스 : 국제] 베네수엘라·이란·쿠바…미국의 끝없는 전쟁",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fLWVGbExCdVE3ZEFDemIzQnoyOWRqbERQMXlGSzBadHJ0MExpOTFHQUEwQnltb0RKeHNyNE56MVNvYjJvNENtdzN3eW0zZ1hyclpYQWRORE9wdw?oc=5",
-    "published": "Wed, 30 Dec 2026 11:59:00 GMT",
-    "fetched_at": "2026-12-31 01:42:04",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "에너지",
-      "방위산업"
-    ],
-    "keywords": [
-      "지정학적 리스크",
-      "미국 외교정책",
-      "에너지 안보"
-    ],
-    "reason": "기존에 지속되던 미국의 대외 제재 및 지정학적 갈등을 회고하는 성격의 기사로, 실질적인 글로벌 공급망이나 금융시장에 새로운 충격을 주지 않음.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "한여름밤 꿈처럼 사라진 9천피 … 외국인, 232조원 던지고 대탈출",
-    "title_ko": "한여름밤 꿈처럼 사라진 9천피… 외국인, 232조원 던지고 대탈출",
-    "link": "https://www.mk.co.kr/news/stock/12246298",
-    "published": "Wed, 30 Dec 2026 17:42:38 +09:00",
-    "fetched_at": "2026-12-30 17:50:38",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "반도체",
-      "금융",
-      "증권"
-    ],
-    "keywords": [
-      "코스피",
-      "외국인 순매도",
-      "AI 반도체",
-      "증시 변동성"
-    ],
-    "reason": "AI 반도체 랠리 이후 급격한 외국인 자금 이탈과 변동성 확대는 국내 증시의 펀더멘털 신뢰도를 훼손하고 원화 약세 압력을 가중시킵니다.",
-    "action_point": "국내 주식 비중을 축소하고 현금 및 달러 자산 중심의 방어적 포트폴리오로 재편하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "title_ko": "연준 의사록 공개를 앞두고 1월 추가 인상 우려 반영하며 국채 금리 소폭 상승",
-    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "published": "Wed, 30 Dec 2026 07:49:43 GMT",
-    "fetched_at": "2026-12-30 17:49:33",
-    "sentiment": "악재",
-    "importance": 4,
-    "sectors": [
-      "채권",
-      "은행",
-      "성장주"
-    ],
-    "keywords": [
-      "미국 국채 금리",
-      "연방준비제도",
-      "FOMC 의사록",
-      "기준금리"
-    ],
-    "reason": "연준의 매파적 기조 경계감으로 국채 금리가 상승하며 증시 내 성장주 밸류에이션 부담이 가중됨.",
-    "action_point": "성장주 비중을 조절하고 금리 변동성에 대비해 채권 듀레이션을 축소하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-    "title_ko": "오라클, 브로드컴으로부터 최대 157억 달러 규모의 OpenAI용 칩 조달 추진",
-    "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-    "published": "Wed, 30 Dec 2026 06:23:11 GMT",
-    "fetched_at": "2026-12-30 17:49:40",
-    "sentiment": "호재",
-    "importance": 4,
-    "sectors": [
-      "반도체",
-      "AI/테크",
-      "클라우드"
-    ],
-    "keywords": [
-      "오라클",
-      "브로드컴",
-      "OpenAI",
-      "엔비디아",
-      "커스텀 칩"
-    ],
-    "reason": "오라클이 브로드컴의 맞춤형 칩을 도입해 OpenAI에 공급할 경우, 엔비디아 중심의 AI 칩 독점 구조가 완화되고 AI 인프라 공급망이 다변화될 것입니다.",
-    "action_point": "브로드컴 등 AI 반도체 밸류체인 다변화 수혜주 비중 확대 검토"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-    "title_ko": "트럼프, '쿠바 독재에 대한 인내는 무제한이 아니다' 경고... UN 사무총장은 미군의 공습 비판",
-    "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-    "published": "Wed, 30 Dec 2026 06:07:04 GMT",
-    "fetched_at": "2026-12-30 17:49:17",
-    "sentiment": "중립",
-    "importance": 3,
-    "sectors": [
-      "에너지",
-      "지정학 리스크 관련주",
-      "방위산업"
-    ],
-    "keywords": [
-      "트럼프",
-      "쿠바",
-      "지정학적 리스크",
-      "UN"
-    ],
-    "reason": "미국의 쿠바 관련 강경 발언과 지정학적 긴장 고조는 중남미 지역의 불확실성을 높이나, 글로벌 거시경제에 미치는 직접적 충격은 제한적입니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "미 쿠바 공격으로 러시아가 득 본다?···“푸틴 전쟁 정당성 제공과 국제사회의 러·우 전쟁 관심 분산” - 경향신문",
-    "title_ko": "미 쿠바 공격으로 러시아가 득 본다?···“푸틴 전쟁 정당성 제공과 국제사회의 러·우 전쟁 관심 분산”",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVU1NV2ZncDdyRlEtNS1pOUpCSzNzNmpGMEtZLVc4ZUFZRi1INHk3TWg2Y0NKOFA3UWN1MFZueDJHMjBLYjluT0IydW5STlJBcDdrcmJNUldvZ9IBX0FVX3lxTE5ZZnIxaUdwTHR1VVdqWWZYclBaZ1hMTTd3U0NMS1VsamMyS215b2VndFpqbVBqYUtEbG9kRjA0OUdJWGx6ZnAxSWJpVU9YTHhmb2o0OTRfSTQtMjVLdmJv?oc=5",
-    "published": "Wed, 30 Dec 2026 07:06:00 GMT",
-    "fetched_at": "2026-12-30 17:49:53",
-    "sentiment": "악재",
-    "importance": 3,
-    "sectors": [
-      "방위산업",
-      "에너지",
-      "원자재"
-    ],
-    "keywords": [
-      "지정학적 리스크",
-      "러우전쟁",
-      "쿠바",
-      "원자재 가격"
-    ],
-    "reason": "미국의 쿠바 관련 군사적 긴장 고조는 러시아의 우크라이나 전쟁 명분 강화 및 국제사회 관심 분산을 초래하여 지정학적 리스크를 전반적으로 확대시킵니다.",
-    "action_point": "방산 및 에너지 섹터의 헤지 비중을 유지하고 지정학적 리스크 확산에 대비하라."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-    "title_ko": "클로드 데스크톱 프라이버시 논란, 앤스로픽의 안전성 강조에 타격",
-    "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-    "published": "Wed, 30 Dec 2026 04:37:33 GMT",
-    "fetched_at": "2026-12-30 17:49:19",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "인공지능",
-      "소프트웨어",
-      "빅테크"
-    ],
-    "keywords": [
-      "앤스로픽",
-      "클로드",
-      "개인정보",
-      "AI 안전성"
-    ],
-    "reason": "AI 기업의 프라이버시 침해 논란은 규제 강화와 소비자 신뢰 하락으로 이어져 관련 섹터 투자 심리에 단기적 부담으로 작용합니다.",
-    "action_point": "AI 소프트웨어 및 플랫폼 기업의 규제 리스크 모니터링 강화"
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-    "title_ko": "2027년 비트코인 대담한 전망 등장 — 2만 5천 달러에서 15만 달러까지",
-    "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-    "published": "Wed, 30 Dec 2026 06:44:35 GMT",
-    "fetched_at": "2026-12-30 17:49:22",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "가상자산",
-      "핀테크"
-    ],
-    "keywords": [
-      "비트코인",
-      "가격 전망",
-      "매크로",
-      "보안 이슈"
-    ],
-    "reason": "보안 우려와 매크로 요인으로 인해 2026년 가상자산 시장이 부진했던 가운데, 2027년을 향한 극단적인 가격 전망이 엇갈리며 변동성 장세가 예고됨.",
-    "action_point": "가상자산 포트폴리오 비중을 위험 감수 성향에 맞게 철저히 통제하고 변동성 확대에 대비하라."
-  },
-  {
-    "source": "GoogleNews_Korea",
-    "market": "KR",
-    "title": "中관영매체, 10대 국제뉴스 선정하며 시진핑 띄우고 美패권 비판 - 연합뉴스",
-    "title_ko": "中관영매체, 10대 국제뉴스 선정하며 시진핑 띄우고 美패권 비판",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EalZSeUd4dmpuTWEyZjZLc2VuMHM4LVAwdkJ4bkFnZnhIMEZKY3RLOFFYenhGaVVPdjZReGk4UXZLVXJEcmdxb3NDN0VLSGxiX3JxOUFrbEIySm_SAWBBVV95cUxNd1hCZk1ERW1IUnNJWC1FelJMQm9DTTJBSExBaTdmZ1pDLXlOaFdkQ3VlMnBBWEVvclB4LVpMTGFVTGN3NHR5SXpqSExUbEJVOWdCeWVZNHBpeEJ2RVZOLWs?oc=5",
-    "published": "Wed, 30 Dec 2026 07:38:27 GMT",
-    "fetched_at": "2026-12-30 17:50:00",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "국제정치",
-      "외교"
-    ],
-    "keywords": [
-      "중국",
-      "시진핑",
-      "미국 패권",
-      "관영매체"
-    ],
-    "reason": "미·중 간 이념적 갈등이 지속되고 있음을 보여주나, 기존의 외교적 수사 반복으로 금융 시장에 미치는 직접적인 실물 충격은 제한적임.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "JP모건, M&A 재무자문 '왕좌'… 회계 삼일, 법률 김앤장 1위",
-    "title_ko": "JP모건, M&A 재무자문 '왕좌'… 회계 삼일, 법률 김앤장 1위",
-    "link": "https://www.mk.co.kr/news/stock/12246303",
-    "published": "Wed, 30 Dec 2026 17:43:50 +09:00",
-    "fetched_at": "2026-12-30 17:50:26",
-    "sentiment": "중립",
-    "importance": 2,
-    "sectors": [
-      "금융",
-      "증권",
-      "M&A"
-    ],
-    "keywords": [
-      "JP모건",
-      "M&A",
-      "투자은행",
-      "삼일회계법인",
-      "김앤장"
-    ],
-    "reason": "글로벌 M&A 시장에서 외국계 IB의 역할이 부각되며 대기업의 해외 투자 및 구조조정 관련 자문 수요가 증가하고 있음을 시사합니다.",
-    "action_point": "해당 없음"
-  },
-  {
-    "source": "Maeil_Business",
-    "market": "KR",
-    "title": "동학·서학개미 둘다 울린 '단종레'",
-    "title_ko": "동학·서학개미 둘다 울린 '단종레'",
-    "link": "https://www.mk.co.kr/news/stock/12246299",
-    "published": "Wed, 30 Dec 2026 17:42:38 +09:00",
-    "fetched_at": "2026-12-30 17:50:41",
-    "sentiment": "악재",
-    "importance": 2,
-    "sectors": [
-      "금융투자",
-      "ETF"
-    ],
-    "keywords": [
-      "단일종목 레버리지",
-      "ETF",
-      "서학개미",
-      "동학개미",
-      "수익률 부진"
-    ],
-    "reason": "단일종목 레버리지 ETF의 높은 변동성과 부진한 성과가 투자자들의 손실을 확대하며 고위험 상품에 대한 경계감을 높이고 있음.",
-    "action_point": "고위험 단일종목 레버리지 ETF 포트폴리오 편입 비중 즉각 축소."
-  },
-  {
-    "source": "CNBC_World",
-    "market": "GLOBAL",
-    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-    "title_ko": "트럼프의 쿠바 타격 발언이 중국의 대만 침공 계획에 시사하는 바",
-    "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-    "published": "Tue, 29 Dec 2026 21:31:47 GMT",
-    "fetched_at": "2026-12-30 10:00:54",
-    "sentiment": "악재",
-    "importance": 5,
-    "sectors": [
-      "방위산업",
-      "반도체",
-      "글로벌 지수"
-    ],
-    "keywords": [
-      "트럼프",
-      "대만",
-      "중국",
-      "수출 통제",
-      "지정학적 리스크"
-    ],
-    "reason": "미·중 갈등이 지정학적 충돌 국면으로 심화될 가능성이 커지며 글로벌 공급망 리스크와 안전자산 선호 심리가 급격히 강화될 것입니다.",
-    "action_point": "중국 및 대만 관련 익스포저를 축소하고 방산 및 달러 등 안전자산 비중을 확대하십시오."
   }
 ]
